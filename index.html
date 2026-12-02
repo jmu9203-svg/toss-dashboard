@@ -300,6 +300,16 @@
     </div>
   </div>
 
+  <!-- Compact Macro Market Regime & Buy Score Cutoff Strip -->
+  <div id="marketRegimeBar" style="background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 12px; padding: 9px 14px; margin-bottom: 14px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; font-size: 12px;">
+    <div style="display: flex; align-items: center; gap: 6px; flex-wrap: wrap;">
+      <span style="color: var(--text-sub); font-weight: 700; font-size: 11.5px;">🌐 시장 상태</span>
+      <span id="regimeKrChip" style="font-weight: 700; padding: 2px 8px; border-radius: 6px; font-size: 11.5px; background: rgba(16,185,129,0.14); color: #34d399; border: 1px solid rgba(16,185,129,0.32);">🇰🇷 조회 중 · --점</span>
+      <span id="regimeUsChip" style="font-weight: 700; padding: 2px 8px; border-radius: 6px; font-size: 11.5px; background: rgba(16,185,129,0.14); color: #34d399; border: 1px solid rgba(16,185,129,0.32);">🇺🇸 조회 중 · --점</span>
+    </div>
+    <span id="regimeMacroNote" style="font-size: 11px; color: var(--text-muted);">거시 레짐별 커트라인 자동 적용</span>
+  </div>
+
   <div class="filter-tabs" role="tablist" aria-label="토스 계좌 보기 필터">
     <button type="button" class="tab-btn active" role="tab" aria-selected="true" onclick="setFilter('ALL', this)">전체 종목</button>
     <button type="button" class="tab-btn" role="tab" aria-selected="false" onclick="setFilter('PLAN', this)">🤖 자율매매 규칙</button>
@@ -965,7 +975,54 @@
       if (header) header.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
     }
 
+    function renderMarketRegimeBar(regimeData) {
+      const krChip = document.getElementById('regimeKrChip');
+      const usChip = document.getElementById('regimeUsChip');
+      const noteEl = document.getElementById('regimeMacroNote');
+      if (!krChip || !usChip) return;
+      const applyChip = (el, flag, info) => {
+        if (!info || !info.short_label) {
+          el.textContent = `${flag} 지표 대기 · 75점`;
+          el.style.color = '#94a3b8';
+          el.style.background = 'rgba(148,163,184,0.12)';
+          el.style.borderColor = 'rgba(148,163,184,0.3)';
+          return;
+        }
+        el.textContent = `${flag} ${info.short_label} · ${info.cutoff_text || '--'}`;
+        if (!info.buy_allowed || info.regime === 'CRASH_LOCK' || info.regime === 'CRASH_LOCKDOWN') {
+          el.style.color = '#f85149';
+          el.style.background = 'rgba(248,81,73,0.16)';
+          el.style.borderColor = 'rgba(248,81,73,0.4)';
+        } else if (info.regime === 'BEAR_CAUTION') {
+          el.style.color = '#fbbf24';
+          el.style.background = 'rgba(245,158,11,0.15)';
+          el.style.borderColor = 'rgba(245,158,11,0.38)';
+        } else {
+          el.style.color = '#34d399';
+          el.style.background = 'rgba(16,185,129,0.14)';
+          el.style.borderColor = 'rgba(16,185,129,0.32)';
+        }
+      };
+      const kr = regimeData?.kr || null;
+      const us = regimeData?.us || null;
+      applyChip(krChip, '🇰🇷', kr);
+      applyChip(usChip, '🇺🇸', us);
+      if (noteEl) {
+        const ref = kr || us || {};
+        const tags = Array.isArray(ref.macro_stress_tags) ? ref.macro_stress_tags : (Array.isArray(us?.macro_stress_tags) ? us.macro_stress_tags : []);
+        const vix = ref.vix ?? us?.vix;
+        if (tags.length > 0) {
+          noteEl.textContent = `매크로: ${tags.join(' · ')}`;
+        } else if (vix !== null && vix !== undefined) {
+          noteEl.textContent = `VIX ${Number(vix).toFixed(1)} · 거시 커트라인 연동`;
+        } else {
+          noteEl.textContent = '거시 레짐별 커트라인 자동 적용';
+        }
+      }
+    }
+
     function renderData(d) {
+      renderMarketRegimeBar(d.market_regime);
       document.getElementById('accountNoTag').textContent = '계좌: ' + (d.account_no || '17601069723');
       if (d.battery) {
         const bShort = '🔋 ' + (d.battery.includes(' ') ? d.battery.split(' ')[0] : d.battery);
