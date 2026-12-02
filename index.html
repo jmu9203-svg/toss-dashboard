@@ -868,6 +868,14 @@
 
 
     function renderTossModelChips(models, consensus) {
+      const isQuantGuardOnly = Array.isArray(models) && models.length > 0 && models.every(m => String(m.provider || '').startsWith('QuantGuard'));
+      if (isQuantGuardOnly || String(consensus || '').includes('정량 사전필터')) {
+        return `
+          <div style="background: rgba(245, 158, 11, 0.08); border: 1px solid rgba(245, 158, 11, 0.25); border-radius: 8px; padding: 7px 10px; margin: 8px 0;">
+            <span style="font-size: 11px; font-weight: 700; color: #fcd34d;">⚡ 정량 사전필터 즉시 관망 · AI 호출 생략 (쿼터 절감)</span>
+          </div>
+        `;
+      }
       if (!models || models.length === 0) return '';
       const chipsHtml = models.map(m => {
         let mColor = '#e3b341';
