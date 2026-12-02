@@ -867,7 +867,7 @@
     }
 
 
-    function renderTossModelChips(models, consensus) {
+    function renderTossModelChips(models, consensus, decisionEngine) {
       const isQuantGuardOnly = Array.isArray(models) && models.length > 0 && models.every(m => String(m.provider || '').startsWith('QuantGuard'));
       if (isQuantGuardOnly || String(consensus || '').includes('정량 사전필터')) {
         return `
@@ -877,14 +877,36 @@
         `;
       }
       if (!models || models.length === 0) return '';
+      const isExtractor = Boolean(
+        decisionEngine === 'QUANT_DECIDES'
+        || models.some(m => m && (m.catalyst_score !== undefined || m.fatal_risk !== undefined || m.decision === '통과' || m.decision === '악재거부'))
+      );
       const chipsHtml = models.map(m => {
-        let mColor = '#e3b341';
-        if ((m.decision || '').includes('매수') || (m.decision || '').includes('추매')) mColor = '#3fb950';
-        else if ((m.decision || '').includes('매도')) mColor = '#f85149';
-
         let icon = '🏛️';
         if (m.provider === 'Groq') icon = '⚡';
         else if (m.provider === 'Meta') icon = '🌐';
+
+        if (isExtractor) {
+          const isVeto = Boolean(m.fatal_risk || String(m.decision || '').includes('거부'));
+          const catRaw = (m.catalyst_score !== undefined && m.catalyst_score !== null)
+            ? Number(m.catalyst_score)
+            : (typeof m.score === 'number' ? Math.max(-5, Math.min(5, Math.round((m.score - 75) / 3))) : 0);
+          const catVal = Number.isFinite(catRaw) ? catRaw : 0;
+          const mColor = isVeto ? '#f85149' : (catVal > 0 ? '#3fb950' : (catVal < 0 ? '#fbbf24' : '#94a3b8'));
+          const rightHtml = isVeto
+            ? '🚨 악재거부'
+            : `촉매 ${catVal > 0 ? '+' : ''}${catVal}점 <span style="font-size: 10px; font-weight: 600;">· 통과</span>`;
+          return `
+            <div style="background: rgba(0,0,0,0.3); border: 1px solid rgba(255,255,255,0.08); border-radius: 6px; padding: 4px 8px; font-size: 11px; display: flex; justify-content: space-between; align-items: center;">
+              <span style="color: #c9d1d9;">${icon} ${escapeHtml(m.provider)}</span>
+              <span style="color: ${mColor}; font-weight: 700;">${rightHtml}</span>
+            </div>
+          `;
+        }
+
+        let mColor = '#e3b341';
+        if ((m.decision || '').includes('매수') || (m.decision || '').includes('추매')) mColor = '#3fb950';
+        else if ((m.decision || '').includes('매도')) mColor = '#f85149';
 
         return `
           <div style="background: rgba(0,0,0,0.3); border: 1px solid rgba(255,255,255,0.08); border-radius: 6px; padding: 4px 8px; font-size: 11px; display: flex; justify-content: space-between; align-items: center;">
@@ -894,10 +916,12 @@
         `;
       }).join('');
 
+      const headerTitle = isExtractor ? '🤖 2사 AI 악재거부권·촉매 검증' : '🤖 초고속 2사 듀얼 AI 앙상블';
+
       return `
         <div style="background: rgba(139, 92, 246, 0.08); border: 1px solid rgba(139, 92, 246, 0.25); border-radius: 8px; padding: 8px 10px; margin: 8px 0;">
           <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px;">
-            <span style="font-size: 11px; font-weight: 700; color: #c4b5fd;">🤖 초고속 2사 듀얼 AI 앙상블</span>
+            <span style="font-size: 11px; font-weight: 700; color: #c4b5fd;">${headerTitle}</span>
             <span style="font-size: 10px; color: #8b949e;">· ${escapeHtml(consensus || '2사 합의')}</span>
           </div>
           <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 6px;">
@@ -1292,6 +1316,11 @@
           const auditText = rec.audit_badge || `🧮 5대 팩트 정량 ${rec.quant_score || rec.ai_score}점 ↔ 🤖 2대 AI 앙상블 ${rec.ai_score}점`;
           const tipBorderColor = isBuy ? '#3fb950' : (isWarn ? '#f85149' : '#e3b341');
 
+          const isQuantDecidesRec = (rec.decision_engine === 'QUANT_DECIDES');
+          const recBadgeLabel = isQuantDecidesRec
+            ? `🧮 퀀트 최종판정: ${escapeHtml(rec.ai_score)}점 (${escapeHtml(rec.badge)})`
+            : `✨ 퀀트·AI 종합: ${escapeHtml(rec.ai_score)}점 (${escapeHtml(rec.badge)})`;
+
           return `
             <div class="holding-card">
               <div class="holding-top">
@@ -1310,10 +1339,10 @@
               </div>
 
               <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px; margin: 6px 0 2px 0;">
-                <span class="ai-badge ${badgeClass}">✨ 퀀트·AI 종합: ${escapeHtml(rec.ai_score)}점 (${escapeHtml(rec.badge)})</span>
+                <span class="ai-badge ${badgeClass}">${recBadgeLabel}</span>
                 <span style="font-size: 10px; color: #8b949e; background: rgba(255,255,255,0.06); padding: 2px 7px; border-radius: 6px; font-weight: 500;">🕒 AI 분석: ${escapeHtml(rec.checked_at || d.updated_at || '최근')}</span>
               </div>
-              ${renderTossModelChips(rec.ai_models, rec.consensus)}
+              ${renderTossModelChips(rec.ai_models, rec.consensus, rec.decision_engine)}
               <div style="display: flex; justify-content: space-between; align-items: center; font-size: 11px; margin-top: 4px; padding: 5px 10px; background: ${auditBg}; border-radius: 6px; border: 1px solid ${auditBorder};">
                 <span style="color: ${auditTextColor}; font-weight: 600;">${escapeHtml(auditText)}</span>
               </div>
