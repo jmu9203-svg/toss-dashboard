@@ -6,13 +6,13 @@
   <meta http-equiv="Pragma" content="no-cache">
   <meta http-equiv="Expires" content="0">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  <title>토스 중·장기 투자 운용 대시보드</title>
+  <title>토스 중장기 운용 대시보드</title>
   <link rel="apple-touch-icon" sizes="180x180" href="toss-apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="32x32" href="toss-favicon.png">
   <link rel="icon" type="image/png" sizes="192x192" href="toss-icon-192.png">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="apple-mobile-web-app-title" content="토스 중·장기">
+  <meta name="apple-mobile-web-app-title" content="토스 중장기">
   <meta name="theme-color" content="#0b101b">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
   <style>
@@ -157,17 +157,10 @@
     .action-tip-text { color: var(--text-main); font-weight: 500; }
     .action-reason { color: var(--text-sub); font-size: 11px; margin-top: 4px; }
 
-    /* Indicator Pills & Framed Quant Factor Tiles */
+    /* Indicator Pills */
     .indicator-row { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; padding-top: 10px; border-top: 1px solid rgba(255,255,255,0.06); }
     .indicator-pill { background: var(--pill-bg); border-radius: 6px; padding: 4px 8px; font-size: 12px; color: var(--text-sub); display: flex; gap: 4px; }
     .pill-val { color: var(--text-main); font-weight: 600; }
-    .quant-factor-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 7px; margin-top: 10px; padding-top: 10px; border-top: 1px solid rgba(255,255,255,0.06); }
-    .quant-factor-tile { background: rgba(11, 15, 23, 0.72); border: 1px solid rgba(148, 163, 184, 0.18); border-radius: 8px; padding: 7px 9px; display: flex; flex-direction: column; gap: 3px; min-width: 0; }
-    .quant-factor-label { font-size: 10.5px; color: var(--text-muted); font-weight: 600; letter-spacing: -0.1px; }
-    .quant-factor-val { font-size: 11.5px; color: var(--text-main); font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-variant-numeric: tabular-nums; }
-    @media (max-width: 480px) {
-      .quant-factor-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    }
 
     /* Footer Info */
     .footer { text-align: center; color: var(--text-sub); font-size: 12px; padding: 24px 0 16px 0; border-top: 1px solid var(--card-border); margin-top: 24px; }
@@ -192,7 +185,7 @@
 
   <div class="header">
     <div class="title-group">
-      <h1>토스 중·장기 투자 운용 <span class="toss-tag">퀀트 자율</span></h1>
+      <h1>토스 중장기 운용 <span class="toss-tag">퀀트 자율</span></h1>
       <p>토스증권(17601069723) · 한·미 우량주 코어·추세 중장기 퀀트 자율 운용 (삼전·하닉 수동전용)</p>
     </div>
     <div style="display: flex; gap: 6px; align-items: center; flex-wrap: wrap;">
@@ -900,124 +893,6 @@
     }
 
 
-    function _compactTossFlowFallback(rawFlow, isUs) {
-      const s = String(rawFlow || '').trim();
-      if (isUs) return (!s || s.includes('확인 중') || s.includes('분석 중')) ? '글로벌 기관' : s.slice(0, 22);
-      if (!s || s.includes('확인 중') || s.includes('분석 중') || s.includes('조회 대기')) return '수급 대기';
-      const fmtSigned = (numStr) => {
-        const v = Math.round(Number(String(numStr).replace(/,/g, '')) || 0);
-        const sign = v > 0 ? '+' : (v < 0 ? '-' : '');
-        const av = Math.abs(v);
-        if (av >= 10000) return `${sign}${(av / 10000).toFixed(1)}만`;
-        if (av >= 1000) return `${sign}${(av / 1000).toFixed(1)}천`;
-        return `${sign}${av.toLocaleString()}`;
-      };
-      const mf = s.match(/외(?:국)?인\s*([+-]?[0-9,]+)/);
-      const mi = s.match(/기관\s*([+-]?[0-9,]+)/);
-      if (mf || mi) {
-        const pts = [];
-        if (mf) pts.push(`외 ${fmtSigned(mf[1])}`);
-        if (mi) pts.push(`기 ${fmtSigned(mi[1])}`);
-        return pts.join(' · ');
-      }
-      return s.replace(/최근\([^)]*\)\s*순매수:\s*/, '').replace(/\s*\|.*$/, '').trim().slice(0, 22) || '수급 대기';
-    }
-
-    function renderTossQuantFactors(it, isManualLocked) {
-      const sym = normSym(it.symbol);
-      if (['SGOV', 'BIL', 'USFR', 'SHV'].includes(sym)) {
-        return `
-          <div class="quant-factor-grid">
-            <div class="quant-factor-tile"><span class="quant-factor-label">유형</span><span class="quant-factor-val" style="color:#34d399;">초단기 국채 파킹</span></div>
-            <div class="quant-factor-tile"><span class="quant-factor-label">RSI (14)</span><span class="quant-factor-val" style="color:#34d399;">금리 파킹 (무관)</span></div>
-            <div class="quant-factor-tile"><span class="quant-factor-label">자동 매도</span><span class="quant-factor-val" style="color:#34d399;">영구 보호 제외</span></div>
-            <div class="quant-factor-tile"><span class="quant-factor-label">운용</span><span class="quant-factor-val" style="color:#94a3b8;">매수 대기 자금</span></div>
-          </div>
-        `;
-      }
-
-      const qf = (it.quant_factors && typeof it.quant_factors === 'object') ? it.quant_factors : {};
-      const tile = (label, valHtml) => `<div class="quant-factor-tile"><span class="quant-factor-label">${label}</span><span class="quant-factor-val">${valHtml}</span></div>`;
-
-      // 1) 20일선 (MA20)
-      let ma20Html = '<span style="color:var(--text-muted);">--</span>';
-      if (qf.above_ma20 !== null && qf.above_ma20 !== undefined) {
-        const gapTxt = (qf.ma20_gap_pct !== null && qf.ma20_gap_pct !== undefined)
-          ? ` (${qf.ma20_gap_pct >= 0 ? '+' : ''}${Number(qf.ma20_gap_pct).toFixed(1)}%)`
-          : '';
-        ma20Html = qf.above_ma20
-          ? `<span style="color:#34d399;">상회${escapeHtml(gapTxt)}</span>`
-          : `<span style="color:#f87171;">하회${escapeHtml(gapTxt)}</span>`;
-      }
-
-      // 2) 추세 배열 (MA20 vs MA60)
-      let trendHtml = '<span style="color:var(--text-muted);">--</span>';
-      if (qf.ma20_above_ma60 !== null && qf.ma20_above_ma60 !== undefined) {
-        trendHtml = qf.ma20_above_ma60
-          ? '<span style="color:#34d399;">정배열 (20≥60)</span>'
-          : '<span style="color:#fbbf24;">역배열 (20&lt;60)</span>';
-      }
-
-      // 3) Wilder RSI (14)
-      const rsiRaw = (qf.rsi !== null && qf.rsi !== undefined) ? Number(qf.rsi) : (it.rsi !== null && it.rsi !== undefined ? Number(it.rsi) : null);
-      let rsiHtml = '<span style="color:var(--text-muted);">--</span>';
-      if (rsiRaw !== null && !isNaN(rsiRaw)) {
-        if (rsiRaw <= 30) rsiHtml = `<span style="color:#34d399;">${rsiRaw.toFixed(1)} (과매도)</span>`;
-        else if (rsiRaw >= 70) rsiHtml = `<span style="color:#f87171;">${rsiRaw.toFixed(1)} (과열)</span>`;
-        else rsiHtml = `<span>${rsiRaw.toFixed(1)} (중립)</span>`;
-      }
-
-      // 4) 수급 (외인·기관)
-      const flowTxt = String(qf.flow_short || _compactTossFlowFallback(it.investor_summary, it.marketCountry === 'US')).trim();
-      const flowHtml = `<span>${escapeHtml(flowTxt)}</span>`;
-
-      // 5) 변동성 · 손익선
-      let riskHtml = '<span style="color:var(--text-muted);">--</span>';
-      if (isManualLocked) {
-        riskHtml = '<span style="color:#fbbf24;">수동전용 (제외)</span>';
-      } else if (it.auto_sell_protected === true || qf.is_protected === true) {
-        riskHtml = '<span style="color:#34d399;">영구보호 (제외)</span>';
-      } else {
-        const atrPart = (qf.atr_pct !== null && qf.atr_pct !== undefined) ? `ATR ${Number(qf.atr_pct).toFixed(1)}%` : '';
-        const slPart = (qf.hard_stop_pct !== null && qf.hard_stop_pct !== undefined) ? `${Number(qf.hard_stop_pct).toFixed(1)}` : '';
-        const tpPart = (qf.target_tp_pct !== null && qf.target_tp_pct !== undefined) ? `+${Number(qf.target_tp_pct).toFixed(1)}%` : '';
-        if (atrPart && slPart && tpPart) {
-          riskHtml = `<span>${escapeHtml(atrPart)} · ${escapeHtml(slPart)}/${escapeHtml(tpPart)}</span>`;
-        } else if (atrPart) {
-          riskHtml = `<span>${escapeHtml(atrPart)}</span>`;
-        } else if (slPart && tpPart) {
-          riskHtml = `<span>손절 ${escapeHtml(slPart)} · 익절 ${escapeHtml(tpPart)}</span>`;
-        }
-      }
-
-      // 6) 퀀트 · AI촉매
-      const qScore = (qf.quant_score !== null && qf.quant_score !== undefined) ? qf.quant_score : it.quant_score;
-      const catScore = (qf.ai_catalyst_score !== null && qf.ai_catalyst_score !== undefined) ? qf.ai_catalyst_score : it.ai_catalyst_score;
-      const isFatal = Boolean(qf.ai_fatal_risk || it.ai_fatal_risk);
-      let qCatHtml = '<span style="color:var(--text-sub);">관제 중</span>';
-      if (isFatal) {
-        qCatHtml = '<span style="color:#f87171;">🚨 악재경고</span>';
-      } else if (qScore !== null && qScore !== undefined) {
-        const cNum = Number(catScore || 0);
-        const cTxt = (catScore !== null && catScore !== undefined) ? ` · 촉매 ${cNum >= 0 ? '+' : ''}${cNum}` : '';
-        const cColor = cNum > 0 ? '#34d399' : (cNum < 0 ? '#f87171' : 'var(--text-main)');
-        qCatHtml = `<span style="color:${cColor};">정량 ${escapeHtml(qScore)}점${escapeHtml(cTxt)}</span>`;
-      } else if (qf.vol_ratio_pct !== null && qf.vol_ratio_pct !== undefined) {
-        qCatHtml = `<span>거래량 ${Math.round(Number(qf.vol_ratio_pct))}%</span>`;
-      }
-
-      return `
-        <div class="quant-factor-grid">
-          ${tile('20일선 (MA20)', ma20Html)}
-          ${tile('추세 배열', trendHtml)}
-          ${tile('RSI (14)', rsiHtml)}
-          ${tile('수급 (외인·기관)', flowHtml)}
-          ${tile('변동성 · 손익선', riskHtml)}
-          ${tile('퀀트 · AI촉매', qCatHtml)}
-        </div>
-      `;
-    }
-
     function renderTossModelChips(models, consensus, decisionEngine) {
       const isQuantGuardOnly = Array.isArray(models) && models.length > 0 && models.every(m => String(m.provider || '').startsWith('QuantGuard'));
       if (isQuantGuardOnly || String(consensus || '').includes('정량 사전필터')) {
@@ -1200,9 +1075,7 @@
       if (baseSet || tradeCnt > 0) {
         const parts = [];
         if (baseSet) {
-          const baseVal = baseUsd !== 0 ? `${fmtKrw(baseKrw)}·${fmtUsd(baseUsd)}` : fmtKrw(baseKrw);
-          const baseNote = String(rp.baseline_note || '').trim();
-          parts.push(baseNote ? `과거기준 ${baseVal} (${baseNote})` : `과거기준 ${baseVal}`);
+          parts.push('과거기준 ' + (baseUsd !== 0 ? `${fmtKrw(baseKrw)}·${fmtUsd(baseUsd)}` : fmtKrw(baseKrw)));
         }
         const botValTxt = botUsd !== 0 ? `${fmtKrw(botKrw)}·${fmtUsd(botUsd)}` : fmtKrw(botKrw);
         parts.push(`봇매도 ${botValTxt} (${tradeCnt}건 · ${winCnt}승 ${lossCnt}패)`);
@@ -1741,7 +1614,16 @@
             </div>
             ${(isManualLocked || it.auto_sell_protected === true) ? '' : renderTossModelChips(it.ai_models, it.consensus, it.decision_engine)}
 
-            ${renderTossQuantFactors(it, isManualLocked)}
+            <div class="action-tip-box">
+              <div class="action-tip-title">💡 실전 행동 팁</div>
+              <div class="action-tip-text">${escapeHtml(actionTip)}</div>
+              <div class="action-reason">📌 ${escapeHtml(reasonText)}</div>
+            </div>
+
+            <div class="indicator-row">
+              <div class="indicator-pill">Wilder RSI (14): <span class="pill-val">${['SGOV', 'BIL', 'USFR', 'SHV'].includes(it.symbol) ? '<span style="color:#34d399;font-weight:600;">초단기 국채 (변동 없음)</span>' : (it.rsi !== null && it.rsi !== undefined ? `<span class="${it.rsi <= 30 ? 'rsi-oversold' : (it.rsi >= 70 ? 'rsi-overbought' : '')}">${it.rsi} ${it.rsi <= 30 ? '(과매도 🟢)' : (it.rsi >= 70 ? '(과열 ⚠️)' : '(중립)')}</span>` : '--')}</span></div>
+              <div class="indicator-pill">수급: <span class="pill-val">${escapeHtml(it.investor_summary || '분석 중')}</span></div>
+            </div>
           </div>
         `;
       }).join('');
