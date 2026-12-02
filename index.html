@@ -6,13 +6,13 @@
   <meta http-equiv="Pragma" content="no-cache">
   <meta http-equiv="Expires" content="0">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  <title>토스 중장기 운용 대시보드</title>
+  <title>토스 중·장기 투자 운용 대시보드</title>
   <link rel="apple-touch-icon" sizes="180x180" href="toss-apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="32x32" href="toss-favicon.png">
   <link rel="icon" type="image/png" sizes="192x192" href="toss-icon-192.png">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="apple-mobile-web-app-title" content="토스 중장기">
+  <meta name="apple-mobile-web-app-title" content="토스 중·장기">
   <meta name="theme-color" content="#0b101b">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
   <style>
@@ -185,7 +185,7 @@
 
   <div class="header">
     <div class="title-group">
-      <h1>토스 중장기 운용 <span class="toss-tag">퀀트 자율</span></h1>
+      <h1>토스 중·장기 투자 운용 <span class="toss-tag">퀀트 자율</span></h1>
       <p>토스증권(17601069723) · 한·미 우량주 코어·추세 중장기 퀀트 자율 운용 (삼전·하닉 수동전용)</p>
     </div>
     <div style="display: flex; gap: 6px; align-items: center; flex-wrap: wrap;">
@@ -1075,7 +1075,9 @@
       if (baseSet || tradeCnt > 0) {
         const parts = [];
         if (baseSet) {
-          parts.push('과거기준 ' + (baseUsd !== 0 ? `${fmtKrw(baseKrw)}·${fmtUsd(baseUsd)}` : fmtKrw(baseKrw)));
+          const baseVal = baseUsd !== 0 ? `${fmtKrw(baseKrw)}·${fmtUsd(baseUsd)}` : fmtKrw(baseKrw);
+          const baseNote = String(rp.baseline_note || '').trim();
+          parts.push(baseNote ? `과거기준 ${baseVal} (${baseNote})` : `과거기준 ${baseVal}`);
         }
         const botValTxt = botUsd !== 0 ? `${fmtKrw(botKrw)}·${fmtUsd(botUsd)}` : fmtKrw(botKrw);
         parts.push(`봇매도 ${botValTxt} (${tradeCnt}건 · ${winCnt}승 ${lossCnt}패)`);
