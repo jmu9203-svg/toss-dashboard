@@ -257,41 +257,46 @@
     </div>
   </div>
 
-  <!-- Portfolio Health & Strategy Summary (Integrated Compact Card) -->
-  <div class="strategy-card" id="portfolioHealthCard" style="border-left: 3px solid #10b981;">
-    <div class="strategy-header">
-      <span class="strategy-title">🎯 포트폴리오 밸런스 &amp; B-플랜 지침</span>
-      <span id="healthGradeBadge" style="font-size: 11px; font-weight: 700; background: rgba(16,185,129,0.15); color: #34d399; border: 1px solid rgba(16,185,129,0.3); padding: 2px 7px; border-radius: 6px;">진단 중...</span>
-    </div>
-    
-    <div id="healthDiagnoses" style="font-size: 12px; color: #93c5fd; line-height: 1.5; margin-bottom: 8px;">
-      포트폴리오 자산 배분 상태 분석 중...
-    </div>
-
-    <div class="strategy-grid" id="cashMasterPlanCard">
-      <div class="strategy-col">
-        <div class="strategy-col-header">
-          <span class="strategy-col-title" id="mpKrwTitle">국내 원화 지침</span>
-          <span class="strategy-col-verdict" id="mpKrwVerdict">계산 중...</span>
-        </div>
-        <div class="strategy-col-desc" id="mpKrwDetail">
-          보유 종목 및 감시 종목 타점을 분석 중입니다...
-        </div>
-      </div>
-      <div class="strategy-col">
-        <div class="strategy-col-header">
-          <span class="strategy-col-title" id="mpUsdTitle" style="color: #34d399;">해외 달러 지침</span>
-          <span class="strategy-col-verdict" id="mpUsdVerdict" style="color: #34d399;">계산 중...</span>
-        </div>
-        <div class="strategy-col-desc" id="mpUsdDetail">
-          미국 배당주 및 빅테크 일정을 분석 중입니다...
-        </div>
-      </div>
+  <!-- Portfolio Health & Strategy Summary (Collapsed by Default, Click to Expand) -->
+  <div class="strategy-card" id="portfolioHealthCard" style="border-left: 3px solid #10b981; padding: 11px 14px;">
+    <div class="strategy-header" id="portfolioHealthHeader" onclick="togglePortfolioHealth()" role="button" tabindex="0" aria-expanded="false" aria-controls="portfolioHealthBody" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();togglePortfolioHealth();}" style="margin-bottom: 0; cursor: pointer; user-select: none;" title="클릭하여 포트폴리오 밸런스 및 운용 지침 펼치기/접기">
+      <span class="strategy-title">🎯 포트폴리오 밸런스 &amp; 운용 지침</span>
+      <span style="display: inline-flex; align-items: center; gap: 6px;">
+        <span id="healthGradeBadge" style="font-size: 11px; font-weight: 700; background: rgba(16,185,129,0.15); color: #34d399; border: 1px solid rgba(16,185,129,0.3); padding: 2px 7px; border-radius: 6px;">진단 중...</span>
+        <span id="healthToggleArrow" style="font-size: 11px; color: var(--text-sub); margin-left: 2px;">▾</span>
+      </span>
     </div>
 
-    <div class="strategy-footer">
-      <span id="healthPrescription">자산 배분 분석 중...</span>
-      <span>🛡️ 원화 100만원·달러 $150 안전 하한선 가드 가동</span>
+    <div id="portfolioHealthBody" style="display: none; margin-top: 10px; padding-top: 10px; border-top: 1px solid rgba(255,255,255,0.06); animation: slideDown 0.2s ease;">
+      <div id="healthDiagnoses" style="font-size: 12px; color: #93c5fd; line-height: 1.5; margin-bottom: 8px;">
+        포트폴리오 자산 배분 상태 분석 중...
+      </div>
+
+      <div class="strategy-grid" id="cashMasterPlanCard">
+        <div class="strategy-col">
+          <div class="strategy-col-header">
+            <span class="strategy-col-title" id="mpKrwTitle">국내 원화 지침</span>
+            <span class="strategy-col-verdict" id="mpKrwVerdict">계산 중...</span>
+          </div>
+          <div class="strategy-col-desc" id="mpKrwDetail">
+            보유 종목 및 감시 종목 타점을 분석 중입니다...
+          </div>
+        </div>
+        <div class="strategy-col">
+          <div class="strategy-col-header">
+            <span class="strategy-col-title" id="mpUsdTitle" style="color: #34d399;">해외 달러 지침</span>
+            <span class="strategy-col-verdict" id="mpUsdVerdict" style="color: #34d399;">계산 중...</span>
+          </div>
+          <div class="strategy-col-desc" id="mpUsdDetail">
+            미국 배당주 및 빅테크 일정을 분석 중입니다...
+          </div>
+        </div>
+      </div>
+
+      <div class="strategy-footer">
+        <span id="healthPrescription">자산 배분 분석 중...</span>
+        <span>🛡️ 원화 100만원·달러 $150 안전 하한선 가드 가동</span>
+      </div>
     </div>
   </div>
 
@@ -947,6 +952,17 @@
       const isHidden = (wb.style.display === 'none' || getComputedStyle(wb).display === 'none');
       wb.style.display = isHidden ? 'flex' : 'none';
       if (arrow) arrow.textContent = isHidden ? '▴' : '▾';
+    }
+
+    function togglePortfolioHealth() {
+      const body = document.getElementById('portfolioHealthBody');
+      const arrow = document.getElementById('healthToggleArrow');
+      const header = document.getElementById('portfolioHealthHeader');
+      if (!body) return;
+      const isHidden = (body.style.display === 'none' || getComputedStyle(body).display === 'none');
+      body.style.display = isHidden ? 'block' : 'none';
+      if (arrow) arrow.textContent = isHidden ? '▴' : '▾';
+      if (header) header.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
     }
 
     function renderData(d) {
