@@ -6,13 +6,13 @@
   <meta http-equiv="Pragma" content="no-cache">
   <meta http-equiv="Expires" content="0">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  <title>토스증권 AI 실전계좌 대시보드</title>
+  <title>토스 중장기 운용 대시보드</title>
   <link rel="apple-touch-icon" sizes="180x180" href="toss-apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="32x32" href="toss-favicon.png">
   <link rel="icon" type="image/png" sizes="192x192" href="toss-icon-192.png">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="apple-mobile-web-app-title" content="토스 AI">
+  <meta name="apple-mobile-web-app-title" content="토스 중장기">
   <meta name="theme-color" content="#0b101b">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
   <style>
@@ -78,6 +78,10 @@
     .pnl-row { display: flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 700; flex-wrap: wrap; }
     .profit-text { color: var(--profit); }
     .loss-text { color: var(--loss); }
+    .realized-pnl-box { background: rgba(11, 15, 23, 0.55); border: 1px solid rgba(255,255,255,0.07); border-radius: 10px; padding: 10px 12px; margin-top: 12px; display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .realized-pnl-label { font-size: 12px; font-weight: 700; color: var(--text-main); }
+    .realized-pnl-sub { font-size: 11px; color: var(--text-sub); margin-top: 2px; }
+    .realized-pnl-val { font-size: 14.5px; font-weight: 800; font-variant-numeric: tabular-nums; }
     
     .stat-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--card-border); }
     .rsi-oversold { color: #34d399 !important; font-weight: 700 !important; }
@@ -173,16 +177,16 @@
 <body>
   <!-- Top Family Navigation (Unified 4 Sites) -->
   <div class="nav-tabs">
-    <a href="https://jmu9203-svg.github.io/kis-dashboard/" class="nav-tab-item">💼 한투 운용</a>
-    <a href="https://jmu9203-svg.github.io/toss-dashboard/" class="nav-tab-item active">💙 토스 운용</a>
+    <a href="https://jmu9203-svg.github.io/kis-dashboard/" class="nav-tab-item">💼 한투 단기</a>
+    <a href="https://jmu9203-svg.github.io/toss-dashboard/" class="nav-tab-item active">💙 토스 중장기</a>
     <a href="https://jmu9203-svg.github.io/dividend-calendar/" class="nav-tab-item">📅 배당 관리</a>
     <a href="https://jmu9203-svg.github.io/system-architecture/" class="nav-tab-item">🧠 전략 백서</a>
   </div>
 
   <div class="header">
     <div class="title-group">
-      <h1>토스 실전 운용 <span class="toss-tag">AI 자율</span></h1>
-      <p>토스증권 실전 계좌(17601069723) · 한·미 우량주 퀀트+AI 자율매매 v3.1 (삼전·하닉 수동전용 · 정배열/전량트레일링 강화)</p>
+      <h1>토스 중장기 운용 <span class="toss-tag">퀀트 자율</span></h1>
+      <p>토스증권(17601069723) · 한·미 우량주 코어·추세 중장기 퀀트 자율 운용 (삼전·하닉 수동전용)</p>
     </div>
     <div style="display: flex; gap: 6px; align-items: center; flex-wrap: wrap;">
       <div class="status-badge" style="background: var(--pill-bg); border: 1px solid var(--card-border); color: var(--text-main);">
@@ -234,8 +238,15 @@
     </div>
     <div class="total-eval" id="totalEval">--원</div>
     <div class="pnl-row" id="pnlRow">
-      <span id="pnlAmt">--원</span>
-      <span id="pnlPct">(--%)</span>
+      <span id="pnlAmt">평가손익 --원</span>
+      <span id="pnlPct">(--% | 현재 보유)</span>
+    </div>
+    <div class="realized-pnl-box" id="realizedPnlBox">
+      <div>
+        <div class="realized-pnl-label">💰 누적 실현수익 (확정)</div>
+        <div class="realized-pnl-sub" id="realizedPnlSub">봇 자동매도 누적 집계</div>
+      </div>
+      <div class="realized-pnl-val" id="realizedPnlAmt">0원</div>
     </div>
     <div class="stat-grid">
       <div class="stat-item">
@@ -1021,6 +1032,62 @@
       }
     }
 
+    function renderRealizedPnl(d) {
+      const amtEl = document.getElementById('realizedPnlAmt');
+      const subEl = document.getElementById('realizedPnlSub');
+      if (!amtEl || !subEl) return;
+
+      const fmtKrw = (v) => {
+        const n = Math.round(Number(v || 0));
+        return (n > 0 ? '+' : '') + n.toLocaleString() + '원';
+      };
+      const fmtUsd = (v) => {
+        const n = Number(v || 0);
+        const sign = n > 0 ? '+' : (n < 0 ? '-' : '');
+        return sign + '$' + Math.abs(n).toFixed(2);
+      };
+
+      const rp = (d.realized_pnl && typeof d.realized_pnl === 'object') ? d.realized_pnl : {};
+      const totKrw = Math.round(Number(rp.total_krw || 0));
+      const totUsd = Number(rp.total_usd || 0);
+      const totEquiv = Math.round(Number(rp.total_krw_equiv ?? totKrw));
+      const baseSet = Boolean(rp.baseline_set);
+      const baseKrw = Math.round(Number(rp.baseline_krw || 0));
+      const baseUsd = Number(rp.baseline_usd || 0);
+      const botKrw = Math.round(Number(rp.bot_krw || 0));
+      const botUsd = Number(rp.bot_usd || 0);
+      const tradeCnt = Math.round(Number(rp.trade_count || 0));
+      const winCnt = Math.round(Number(rp.win_count || 0));
+      const lossCnt = Math.round(Number(rp.loss_count || 0));
+
+      amtEl.textContent = totUsd !== 0 ? `${fmtKrw(totKrw)} · ${fmtUsd(totUsd)}` : fmtKrw(totKrw);
+      if (totEquiv > 0) {
+        amtEl.className = 'realized-pnl-val profit-text';
+        amtEl.style.color = '';
+      } else if (totEquiv < 0) {
+        amtEl.className = 'realized-pnl-val loss-text';
+        amtEl.style.color = '';
+      } else {
+        amtEl.className = 'realized-pnl-val';
+        amtEl.style.color = 'var(--text-sub)';
+      }
+
+      if (baseSet || tradeCnt > 0) {
+        const parts = [];
+        if (baseSet) {
+          parts.push('과거기준 ' + (baseUsd !== 0 ? `${fmtKrw(baseKrw)}·${fmtUsd(baseUsd)}` : fmtKrw(baseKrw)));
+        }
+        const botValTxt = botUsd !== 0 ? `${fmtKrw(botKrw)}·${fmtUsd(botUsd)}` : fmtKrw(botKrw);
+        parts.push(`봇매도 ${botValTxt} (${tradeCnt}건 · ${winCnt}승 ${lossCnt}패)`);
+        if (totUsd !== 0) {
+          parts.push(`원화환산 약 ${fmtKrw(totEquiv)}`);
+        }
+        subEl.textContent = parts.join(' · ');
+      } else {
+        subEl.textContent = '봇 매도 자동 누적 · 과거 내역은 텔레그램 /toss_realized 로 등록';
+      }
+    }
+
     function renderData(d) {
       renderMarketRegimeBar(d.market_regime);
       document.getElementById('accountNoTag').textContent = '계좌: ' + (d.account_no || '17601069723');
@@ -1164,14 +1231,28 @@
       const usdPchs = d.tot_pchs_usd || 0;
       const totRate = d.tot_rate || 0;
       const krwPnl = d.pnl_krw || 0;
+      const usdPnl = Number(d.pnl_usd || 0);
+      const hasHoldings = (krwEval > 0 || usdEval > 0 || krwPchs > 0 || usdPchs > 0);
+      const hasUsd = (usdEval > 0 || usdPnl !== 0);
 
       document.getElementById('totalEval').textContent = krwEval.toLocaleString() + '원 + $' + usdEval.toFixed(2);
       
       const pnlEl = document.getElementById('pnlRow');
-      const isProfit = totRate >= 0;
-      pnlEl.className = 'pnl-row ' + (isProfit ? 'profit-text' : 'loss-text');
-      document.getElementById('pnlAmt').textContent = (krwPnl >= 0 ? '+' : '') + krwPnl.toLocaleString() + '원';
-      document.getElementById('pnlPct').textContent = '(' + (totRate >= 0 ? '+' : '') + totRate.toFixed(2) + '%)';
+      const krwPart = (krwPnl >= 0 ? '+' : '') + Math.round(krwPnl).toLocaleString() + '원';
+      const usdPart = (usdPnl >= 0 ? '+' : '-') + '$' + Math.abs(usdPnl).toFixed(2);
+      if (hasHoldings) {
+        const isProfit = totRate >= 0;
+        pnlEl.className = 'pnl-row ' + (isProfit ? 'profit-text' : 'loss-text');
+        pnlEl.style.color = '';
+        document.getElementById('pnlAmt').textContent = '평가손익 ' + (hasUsd ? `${krwPart} · ${usdPart}` : krwPart);
+        document.getElementById('pnlPct').textContent = '(' + (totRate >= 0 ? '+' : '') + totRate.toFixed(2) + '% | 현재 보유)';
+      } else {
+        pnlEl.className = 'pnl-row';
+        pnlEl.style.color = 'var(--text-sub)';
+        document.getElementById('pnlAmt').textContent = '평가손익 0원';
+        document.getElementById('pnlPct').textContent = '(0.00% | 보유 종목 없음)';
+      }
+      renderRealizedPnl(d);
 
       document.getElementById('krwStockInfo').textContent = krwEval.toLocaleString() + '원 (' + krwPchs.toLocaleString() + '원)';
       document.getElementById('usdStockInfo').textContent = '$' + usdEval.toFixed(2) + ' ($' + usdPchs.toFixed(2) + ')';
@@ -1520,7 +1601,7 @@
 
             <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px; margin: 6px 0 2px 0;">
               <div style="display: flex; align-items: center; gap: 6px; flex-wrap: wrap;">
-                <span class="ai-badge ${badgeClass}">🎯 AI 판정: ${escapeHtml(decision)} (${escapeHtml(score)}점)</span>
+                <span class="ai-badge ${badgeClass}">${it.decision_engine === 'QUANT_DECIDES' ? `⚡ 퀀트 최종판정: ${escapeHtml(decision)} (${escapeHtml(score)}점)` : `🎯 AI 판정: ${escapeHtml(decision)} (${escapeHtml(score)}점)`}</span>
                 ${isManualLocked
                   ? '<span class="mp-protect-pill" style="background: rgba(245,158,11,0.18); color: #fbbf24; border: 1px solid rgba(245,158,11,0.45);">🔒 수동전용 잠금 (봇 불간섭)</span>'
                   : (it.auto_sell_protected === true
@@ -1529,9 +1610,9 @@
                       ? '<span class="mp-protect-pill" style="background: rgba(148,163,184,0.16); color: #94a3b8; border: 1px solid rgba(148,163,184,0.35);">🔹 소수점 제외</span>'
                       : '<span class="mp-protect-pill" style="background: rgba(139,92,246,0.16); color: #c4b5fd; border: 1px solid rgba(139,92,246,0.35);">⚡ ATR 자율관리</span>'))}
               </div>
-              <span style="font-size: 10px; color: #8b949e; background: rgba(255,255,255,0.06); padding: 2px 7px; border-radius: 6px; font-weight: 500;">🕒 AI 분석: ${escapeHtml(it.checked_at || d.updated_at || '최근')}</span>
+              <span style="font-size: 10px; color: #8b949e; background: rgba(255,255,255,0.06); padding: 2px 7px; border-radius: 6px; font-weight: 500;">🕒 분석: ${escapeHtml(it.checked_at || d.updated_at || '최근')}</span>
             </div>
-            ${renderTossModelChips(it.ai_models, it.consensus)}
+            ${(isManualLocked || it.auto_sell_protected === true) ? '' : renderTossModelChips(it.ai_models, it.consensus, it.decision_engine)}
 
             <div class="action-tip-box">
               <div class="action-tip-title">💡 실전 행동 팁</div>
