@@ -530,6 +530,122 @@
       `;
     }
 
+    function renderTossRecQuantFactors(rec) {
+      const qf = (rec && rec.quant_factors && typeof rec.quant_factors === 'object') ? rec.quant_factors : {};
+      const rsn = String((rec && rec.rationale) || '');
+      const tile = (label, valHtml) => `<div class="quant-factor-tile"><span class="quant-factor-label">${label}</span><span class="quant-factor-val">${valHtml}</span></div>`;
+
+      // 1) 20일선 (MA20)
+      const ma20Ref = Number((qf.ma20 != null ? qf.ma20 : rec.ma20) || 0);
+      const pxRef = Number(rec.lastPrice || 0);
+      let gapPct = qf.ma20_gap_pct;
+      if ((gapPct === null || gapPct === undefined) && ma20Ref > 0 && pxRef > 0) {
+        gapPct = ((pxRef - ma20Ref) / ma20Ref) * 100;
+      }
+      let aboveMa20 = qf.above_ma20;
+      if ((aboveMa20 === null || aboveMa20 === undefined) && ma20Ref > 0 && pxRef > 0) {
+        aboveMa20 = pxRef >= ma20Ref;
+      }
+      let ma20Html = '<span style="color:var(--text-muted);">--</span>';
+      if (aboveMa20 !== null && aboveMa20 !== undefined) {
+        const gTxt = (gapPct !== null && gapPct !== undefined && !isNaN(Number(gapPct)))
+          ? ` (${Number(gapPct) >= 0 ? '+' : ''}${Number(gapPct).toFixed(1)}%)`
+          : '';
+        ma20Html = aboveMa20
+          ? `<span style="color:#34d399;">상회${escapeHtml(gTxt)}</span>`
+          : `<span style="color:#f87171;">하회${escapeHtml(gTxt)}</span>`;
+      }
+
+      // 2) 추세 배열 (MA20 vs MA60)
+      const ma20Over60 = (qf.ma20_above_ma60 !== null && qf.ma20_above_ma60 !== undefined)
+        ? qf.ma20_above_ma60
+        : rec.ma20_above_ma60;
+      let trendHtml = '<span style="color:var(--text-muted);">--</span>';
+      if (ma20Over60 !== null && ma20Over60 !== undefined) {
+        trendHtml = ma20Over60
+          ? '<span style="color:#34d399;">정배열 (20≥60)</span>'
+          : '<span style="color:#fbbf24;">역배열 (20&lt;60)</span>';
+      }
+
+      // 3) RSI (14)
+      const rsiRaw = (qf.rsi !== null && qf.rsi !== undefined) ? Number(qf.rsi) : (rec.rsi !== null && rec.rsi !== undefined ? Number(rec.rsi) : null);
+      let rsiHtml = '<span style="color:var(--text-muted);">--</span>';
+      if (rsiRaw !== null && !isNaN(rsiRaw)) {
+        if (rsiRaw <= 35) rsiHtml = `<span style="color:#34d399;">${rsiRaw.toFixed(1)} (과매도)</span>`;
+        else if (rsiRaw >= 68) rsiHtml = `<span style="color:#f87171;">${rsiRaw.toFixed(1)} (과열)</span>`;
+        else rsiHtml = `<span>${rsiRaw.toFixed(1)} (안정)</span>`;
+      }
+
+      // 4) 진입 · 거래량
+      const isUs = rec.marketCountry === 'US';
+      let engLbl = qf.engine_status;
+      if (!engLbl) {
+        if (isUs) engLbl = rec.breakout_20d ? '20일 돌파' : '20일 돌파 대기';
+        else engLbl = rec.kr_breakout_valid ? '돌파 A' : (rec.kr_pullback_valid ? '눌림 B' : '돌파 대기');
+      }
+      const volPct = (qf.vol_ratio_pct !== null && qf.vol_ratio_pct !== undefined) ? Number(qf.vol_ratio_pct) : (rec.vol_ratio_pct !== null && rec.vol_ratio_pct !== undefined ? Number(rec.vol_ratio_pct) : null);
+      const hasWick = Boolean(qf.wick_penalty || rsn.includes('윗꼬리'));
+      let volNote = '';
+      if (hasWick) volNote = ' · 윗꼬리(-4)';
+      else if (volPct !== null && !isNaN(volPct) && volPct > 0) volNote = ` · 거래량 ${Math.round(volPct)}%`;
+      else if (rsn.includes('거래량 실종')) volNote = ' · 거래량 실종';
+      else if (rsn.includes('거래량 부족')) volNote = ' · 거래량 부족';
+      const engActive = (engLbl === '돌파 A' || engLbl === '눌림 B' || engLbl === '20일 돌파');
+      const engColor = hasWick ? '#fbbf24' : (engActive ? '#34d399' : 'var(--text-main)');
+      const engHtml = `<span style="color:${engColor};">${escapeHtml(engLbl + volNote)}</span>`;
+
+      // 5) 수급 · 상대강도
+      let flowTxt = String(qf.flow_short || '').trim();
+      if (!flowTxt) {
+        if (isUs) flowTxt = '글로벌 기관';
+        else if (rsn.includes('쌍끌이')) flowTxt = '외인·기관 쌍끌이';
+        else if (rsn.includes('메이저 수급')) flowTxt = '메이저 유입';
+        else if (rsn.includes('동반 순매도')) flowTxt = '외인·기관 매도';
+        else if (rsn.includes('기관 5일 순매수')) flowTxt = '기관 유입';
+        else if (rsn.includes('외국인 5일 순매수')) flowTxt = '외국인 유입';
+        else flowTxt = '수급 중립';
+      }
+      let rsVal = (qf.rs_alpha_pct !== null && qf.rs_alpha_pct !== undefined) ? Number(qf.rs_alpha_pct) : (rec.rs_alpha_pct !== null && rec.rs_alpha_pct !== undefined ? Number(rec.rs_alpha_pct) : null);
+      if ((rsVal === null || isNaN(rsVal)) && rsn) {
+        const rsM = rsn.match(/RS\s*상대강도\(([+-]?[0-9.]+)%p/);
+        if (rsM) rsVal = Number(rsM[1]);
+      }
+      const rsPart = (rsVal !== null && !isNaN(rsVal)) ? ` · RS ${rsVal >= 0 ? '+' : ''}${rsVal.toFixed(1)}%p` : '';
+      const flowRsColor = (rsVal !== null && !isNaN(rsVal) && rsVal >= 4.0) ? '#34d399' : 'var(--text-main)';
+      const flowRsHtml = `<span style="color:${flowRsColor};">${escapeHtml(flowTxt + rsPart)}</span>`;
+
+      // 6) 퀀트 · AI촉매
+      const hasFatal = Boolean(qf.ai_fatal_risk || rec.ai_fatal_risk || qf.dart_risk || rec.dart_risk);
+      const hasEarn = Boolean(qf.earn_imminent || rec.earn_imminent);
+      const hasChase = Boolean(qf.chasing_risk || rec.chasing_risk);
+      let qCatHtml = '';
+      if (hasFatal) {
+        qCatHtml = '<span style="color:#f87171;">🚨 악재·공시 차단</span>';
+      } else if (hasEarn) {
+        qCatHtml = '<span style="color:#fbbf24;">🚨 실적임박 (-8)</span>';
+      } else if (hasChase) {
+        qCatHtml = '<span style="color:#fbbf24;">🚨 급등·과열 차단</span>';
+      } else {
+        const qPts = Number(qf.quant_score ?? rec.quant_score ?? rec.q_score ?? rec.ai_score ?? 0);
+        const catPts = Number(qf.ai_catalyst_score ?? rec.ai_catalyst_score ?? 0);
+        const reqPts = Number(qf.req_buy_threshold ?? rec.req_buy_threshold ?? 75);
+        const totPts = Number(rec.ai_score ?? (qPts + catPts));
+        const passCol = totPts >= reqPts ? '#34d399' : 'var(--text-main)';
+        qCatHtml = `<span style="color:${passCol};">정량 ${qPts} · 촉매 ${catPts >= 0 ? '+' : ''}${catPts} (기준 ${reqPts})</span>`;
+      }
+
+      return `
+        <div class="quant-factor-grid">
+          ${tile('20일선 (MA20)', ma20Html)}
+          ${tile('추세 배열', trendHtml)}
+          ${tile('RSI (14)', rsiHtml)}
+          ${tile('진입 · 거래량', engHtml)}
+          ${tile('수급 · 상대강도', flowRsHtml)}
+          ${tile('퀀트 · AI촉매', qCatHtml)}
+        </div>
+      `;
+    }
+
     function renderTossModelChips(models, consensus, decisionEngine) {
       const isQuantGuardOnly = Array.isArray(models) && models.length > 0 && models.every(m => String(m.provider || '').startsWith('QuantGuard'));
       if (isQuantGuardOnly || String(consensus || '').includes('정량 사전필터')) {
@@ -1095,17 +1211,18 @@
           const isWarn = rec.badge && (rec.badge.includes('이견') || rec.badge.includes('과열') || rec.badge.includes('실적발표') || rec.badge.includes('거부'));
           const badgeClass = isBuy ? 'badge-buy' : (isWarn ? 'badge-sell' : 'badge-hold');
 
-          const isAuditPass = rec.audit_status === 'PASS';
-          const isAuditWarn = rec.audit_status === 'WARN_GAP';
-          const auditBg = isAuditPass ? 'rgba(63, 185, 80, 0.08)' : (isAuditWarn ? 'rgba(248, 81, 73, 0.08)' : 'rgba(210, 153, 34, 0.08)');
-          const auditBorder = isAuditPass ? 'rgba(63, 185, 80, 0.3)' : (isAuditWarn ? 'rgba(248, 81, 73, 0.35)' : 'rgba(210, 153, 34, 0.3)');
-          const auditTextColor = isAuditPass ? '#3fb950' : (isAuditWarn ? '#f85149' : '#e3b341');
-          const auditText = rec.audit_badge || `🧮 5대 팩트 정량 ${rec.quant_score || rec.ai_score}점 ↔ 🤖 2대 AI 앙상블 ${rec.ai_score}점`;
-          const tipBorderColor = isBuy ? '#3fb950' : (isWarn ? '#f85149' : '#e3b341');
+          const recPx = Number(rec.lastPrice || 0);
+          const recPriceStr = recPx > 0
+            ? (isKr ? Math.round(recPx).toLocaleString() + '원' : '$' + recPx.toFixed(2))
+            : '--';
+          const recChg = Number(rec.change_pct || 0);
+          const recChgUp = recChg >= 0;
+          const recChgStr = (recChgUp ? '+' : '') + recChg.toFixed(2) + '%';
+          const recChgColor = recChgUp ? 'var(--profit)' : 'var(--loss)';
 
           const isQuantDecidesRec = (rec.decision_engine === 'QUANT_DECIDES');
           const recBadgeLabel = isQuantDecidesRec
-            ? `🧮 퀀트 최종판정: ${escapeHtml(rec.ai_score)}점 (${escapeHtml(rec.badge)})`
+            ? `⚡ 퀀트 최종판정: ${escapeHtml(rec.ai_score)}점 (${escapeHtml(rec.badge)})`
             : `✨ 퀀트·AI 종합: ${escapeHtml(rec.ai_score)}점 (${escapeHtml(rec.badge)})`;
 
           return `
@@ -1118,27 +1235,21 @@
                     <span class="stock-name">${escapeHtml(rec.name)}</span>
                     <span class="stock-code">${escapeHtml(rec.symbol)}</span>
                   </div>
-                  <div class="stock-qty" style="color: var(--toss-blue); font-weight: 600; margin-top: 4px;">🏷️ ${escapeHtml(rec.sector)}</div>
+                  <div class="stock-qty" style="color: var(--toss-blue); font-weight: 600; margin-top: 4px;">🏷️ ${escapeHtml(rec.sector)} · ${escapeHtml(rec.theme_tag)}</div>
                 </div>
                 <div class="stock-val-box">
-                  <span style="background: rgba(49, 130, 246, 0.15); color: #58a6ff; font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 6px;">${escapeHtml(rec.theme_tag)}</span>
+                  <div class="stock-cur-price">${recPriceStr}</div>
+                  <div class="stock-pnl" style="color: ${recChgColor};">${recChgStr}</div>
                 </div>
               </div>
 
               <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px; margin: 6px 0 2px 0;">
                 <span class="ai-badge ${badgeClass}">${recBadgeLabel}</span>
-                <span style="font-size: 10px; color: #8b949e; background: rgba(255,255,255,0.06); padding: 2px 7px; border-radius: 6px; font-weight: 500;">🕒 AI 분석: ${escapeHtml(rec.checked_at || d.updated_at || '최근')}</span>
+                <span style="font-size: 10px; color: #8b949e; background: rgba(255,255,255,0.06); padding: 2px 7px; border-radius: 6px; font-weight: 500;">🕒 분석: ${escapeHtml(rec.checked_at || d.updated_at || '최근')}</span>
               </div>
               ${renderTossModelChips(rec.ai_models, rec.consensus, rec.decision_engine)}
-              <div style="display: flex; justify-content: space-between; align-items: center; font-size: 11px; margin-top: 4px; padding: 5px 10px; background: ${auditBg}; border-radius: 6px; border: 1px solid ${auditBorder};">
-                <span style="color: ${auditTextColor}; font-weight: 600;">${escapeHtml(auditText)}</span>
-              </div>
 
-              <div class="action-tip-box" style="border-left-color: ${tipBorderColor}; margin-top: 10px;">
-                <div class="action-tip-title" style="color: ${tipBorderColor};">💡 AI 감시 판정 근거 & 포트폴리오 보완 효과</div>
-                <div class="action-tip-text">${escapeHtml(rec.rationale)}</div>
-                <div class="action-reason" style="color: #58a6ff; font-weight: 600; margin-top: 6px;">📌 토스 앱 실전 팁: ${escapeHtml(rec.action_tip)}</div>
-              </div>
+              ${renderTossRecQuantFactors(rec)}
             </div>
           `;
         }).join('');
@@ -1234,7 +1345,7 @@
 
             <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px; margin: 6px 0 2px 0;">
               <div style="display: flex; align-items: center; gap: 6px; flex-wrap: wrap;">
-                <span class="ai-badge ${badgeClass}">${it.decision_engine === 'QUANT_DECIDES' ? `⚡ 퀀트 최종판정: ${escapeHtml(decision)} (${escapeHtml(score)}점)` : `🎯 AI 판정: ${escapeHtml(decision)} (${escapeHtml(score)}점)`}</span>
+                <span class="ai-badge ${badgeClass}">${it.decision_engine === 'QUANT_DECIDES' ? `⚡ 퀀트 최종판정: ${escapeHtml(score)}점 (${escapeHtml(decision)})` : `🎯 AI 판정: ${escapeHtml(score)}점 (${escapeHtml(decision)})`}</span>
                 ${isManualLocked
                   ? '<span class="mp-protect-pill" style="background: rgba(245,158,11,0.18); color: #fbbf24; border: 1px solid rgba(245,158,11,0.45);">🔒 수동전용 잠금 (봇 불간섭)</span>'
                   : (it.auto_sell_protected === true
