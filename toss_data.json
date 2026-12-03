@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 11:30:28",
+  "updated_at": "2026-12-03 11:31:09",
   "account_no": "17601069723",
   "battery": "100% (⚡ 완충됨)",
   "tot_rate": 0.0,
@@ -9,7 +9,7 @@
   "mkt_val_usd": 0.0,
   "tot_pchs_usd": 0.0,
   "pnl_usd": 0.0,
-  "fx_rate": 1319.5,
+  "fx_rate": 1319.4,
   "realized_pnl": {
     "source": "toss_ledger",
     "baseline_set": true,
@@ -25,8 +25,8 @@
     "trade_count": 0,
     "win_count": 0,
     "loss_count": 0,
-    "fx_rate": 1319.5,
-    "updated_at": "2026-12-03 11:30:28"
+    "fx_rate": 1319.4,
+    "updated_at": "2026-12-03 11:31:09"
   },
   "krw_cash": 3000000,
   "usd_cash": 300.0,
@@ -48,7 +48,7 @@
       "ai_score": 68,
       "ai_action_tip": "퀀트 관제 홀딩",
       "ai_reason": "치명적 악재 없음",
-      "checked_at": "2026-12-03 11:30:28",
+      "checked_at": "2026-12-03 11:31:09",
       "decision_engine": "QUANT_DECIDES",
       "quant_score": 66,
       "ai_catalyst_score": 2,
