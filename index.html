@@ -414,8 +414,12 @@
 
     function _compactTossFlowFallback(rawFlow, isUs) {
       const s = String(rawFlow || '').trim();
-      if (isUs) return (!s || s.includes('확인 중') || s.includes('분석 중')) ? '글로벌 기관' : s.slice(0, 22);
-      if (!s || s.includes('확인 중') || s.includes('분석 중') || s.includes('조회 대기')) return '수급 대기';
+      if (isUs || s.includes('미국 증시') || s.includes('글로벌 ETF') || s.includes('글로벌 기관')) {
+        return '미국장 (미제공)';
+      }
+      const waitKws = ['확인 중', '분석 중', '조회 대기', '추적 중', '미지원', '지연', '실패', '미보유', '없음'];
+      if (!s || waitKws.some(k => s.includes(k))) return '수급 대기';
+      if (/^외\s|^기\s/.test(s)) return s;
       const fmtSigned = (numStr) => {
         const v = Math.round(Number(String(numStr).replace(/,/g, '')) || 0);
         const sign = v > 0 ? '+' : (v < 0 ? '-' : '');
@@ -432,7 +436,9 @@
         if (mi) pts.push(`기 ${fmtSigned(mi[1])}`);
         return pts.join(' · ');
       }
-      return s.replace(/최근\([^)]*\)\s*순매수:\s*/, '').replace(/\s*\|.*$/, '').trim().slice(0, 22) || '수급 대기';
+      const cleaned = s.replace(/(?:최근|당일)\([^)]*\)\s*순매수:\s*/, '').replace(/\s*\|.*$/, '').trim();
+      if (!cleaned) return '수급 대기';
+      return cleaned.length > 16 ? (cleaned.slice(0, 15) + '…') : cleaned;
     }
 
     function renderTossQuantFactors(it, isManualLocked) {
@@ -480,7 +486,7 @@
       }
 
       // 4) 수급 (외인·기관)
-      const flowTxt = String(qf.flow_short || _compactTossFlowFallback(it.investor_summary, it.marketCountry === 'US')).trim();
+      const flowTxt = _compactTossFlowFallback(qf.flow_short || it.investor_summary, it.marketCountry === 'US');
       const flowHtml = `<span>${escapeHtml(flowTxt)}</span>`;
 
       // 5) 변동성 · 손익선
@@ -595,10 +601,13 @@
       const engHtml = `<span style="color:${engColor};">${escapeHtml(engLbl + volNote)}</span>`;
 
       // 5) 수급 · 상대강도
-      let flowTxt = String(qf.flow_short || '').trim();
-      if (!flowTxt) {
-        if (isUs) flowTxt = '글로벌 기관';
-        else if (rsn.includes('쌍끌이')) flowTxt = '외인·기관 쌍끌이';
+      let flowTxt = '';
+      if (isUs) {
+        flowTxt = '미국장 (미제공)';
+      } else if (qf.flow_short) {
+        flowTxt = _compactTossFlowFallback(qf.flow_short, false);
+      } else {
+        if (rsn.includes('쌍끌이')) flowTxt = '외인·기관 쌍끌이';
         else if (rsn.includes('메이저 수급')) flowTxt = '메이저 유입';
         else if (rsn.includes('동반 순매도')) flowTxt = '외인·기관 매도';
         else if (rsn.includes('기관 5일 순매수')) flowTxt = '기관 유입';
@@ -1054,7 +1063,7 @@
         document.getElementById('mpKrwVerdict').textContent = `🤖 원화 100만 원 안전 하한선 · v3.1 자율 운용 대기`;
         document.getElementById('mpKrwDetail').innerHTML = `• 현재 원화 예수금 <b>${kCash.toLocaleString()}원</b> 중 100만 원 안전 하한선 초과 여력만 국내 100선(MA20≥MA60 · <b>Quant-Decides + 2사 AI 악재거부권·촉매±5점</b>) 통과 종목에 최대 50만 원 온주 분할 매수합니다.<br>• <b>삼성전자(005930)·SK하이닉스(000660)</b>는 수동전용 3중 잠금으로 봇이 자동 개입하지 않습니다.`;
         document.getElementById('mpUsdVerdict').textContent = `🇺🇸 달러 \$150 하한선 · 미국 30선 돌파 자율 대기`;
-        document.getElementById('mpUsdDetail').innerHTML = `• 영구 보호 코어(<b>360750·KO·SCHD·SGOV</b>)는 자동 매도·손절에서 제외됩니다.<br>• 달러 예수금 <b>$${uCash.toFixed(2)}</b> 중 $150 하한선 초과 구간(1회 최대 $500 · ATR 역비중)에서 미국 30선 20일 돌파 + <b>Quant-Decides</b> 통과 종목을 온주로 자율 매수합니다.`;
+        document.getElementById('mpUsdDetail').innerHTML = `• 영구 보호 코어(<b>SCHD·SGOV</b>)는 자동 매도·손절에서 제외됩니다.<br>• 달러 예수금 <b>$${uCash.toFixed(2)}</b> 중 $150 하한선 초과 구간(1회 최대 $500 · ATR 역비중)에서 미국 30선 20일 돌파 + <b>Quant-Decides</b> 통과 종목을 온주로 자율 매수합니다.`;
       }
 
       const hList = document.getElementById('holdingsList');
@@ -1293,8 +1302,8 @@
           reasonText = `[🔒 수동전용 잠금 작동] ${it.name || it.symbol}(${normSym(it.symbol)})은(는) 대표님 수동 운용 전용 종목으로 잠금 설정되어 봇이 자동 추매·익절·손절에 일절 개입하지 않습니다.`;
         }
 
-        // 배당주/파킹/지수코어 ETF (KO, SCHD, SGOV, 360750) 매도 차단 프론트엔드 안전망
-        if (!isManualLocked && ['KO', 'SCHD', 'SGOV', '360750'].includes(normSym(it.symbol)) && decision.includes('매도')) {
+        // 배당/파킹 코어 ETF (SCHD, SGOV) 매도 차단 프론트엔드 안전망 (360750·KO는 자율매매 허용)
+        if (!isManualLocked && ['SCHD', 'SGOV'].includes(normSym(it.symbol)) && decision.includes('매도')) {
           decision = '홀딩 관망';
           score = 65;
           actionTip = '마스터플랜 v3.1 영구 보호 종목입니다. 자동 매도/손절 없이 계속 홀딩하세요.';
