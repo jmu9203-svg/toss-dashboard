@@ -554,13 +554,13 @@
       } else {
         const atrPart = (qf.atr_pct !== null && qf.atr_pct !== undefined) ? `ATR ${Number(qf.atr_pct).toFixed(1)}%` : '';
         const slPart = (qf.hard_stop_pct !== null && qf.hard_stop_pct !== undefined) ? `${Number(qf.hard_stop_pct).toFixed(1)}` : '';
-        const tpPart = (qf.target_tp_pct !== null && qf.target_tp_pct !== undefined) ? `+${Number(qf.target_tp_pct).toFixed(1)}` : '';
+        const tpPart = (qf.target_tp_pct !== null && qf.target_tp_pct !== undefined) ? `+${Number(qf.target_tp_pct).toFixed(1)}%` : '';
         if (atrPart && slPart && tpPart) {
-          riskHtml = `<span>${escapeHtml(atrPart)} (${escapeHtml(slPart)}/${escapeHtml(tpPart)})</span>`;
+          riskHtml = `<span>${escapeHtml(atrPart)} · ${escapeHtml(slPart)}/${escapeHtml(tpPart)}</span>`;
         } else if (atrPart) {
           riskHtml = `<span>${escapeHtml(atrPart)}</span>`;
         } else if (slPart && tpPart) {
-          riskHtml = `<span>${escapeHtml(slPart)}/${escapeHtml(tpPart)}%</span>`;
+          riskHtml = `<span>손절 ${escapeHtml(slPart)} · 익절 ${escapeHtml(tpPart)}</span>`;
         }
       }
 
@@ -701,7 +701,7 @@
       }
       let riskHtml = '<span style="color:var(--text-muted);">--</span>';
       if (atrNum !== null && !isNaN(atrNum) && atrNum > 0 && slNum !== null && tpNum !== null) {
-        riskHtml = `<span>ATR ${atrNum.toFixed(1)}% (${slNum.toFixed(1)}/+${tpNum.toFixed(1)})</span>`;
+        riskHtml = `<span>ATR ${atrNum.toFixed(1)}% · ${slNum.toFixed(1)}/+${tpNum.toFixed(1)}%</span>`;
       } else if (atrNum !== null && !isNaN(atrNum) && atrNum > 0) {
         riskHtml = `<span>ATR ${atrNum.toFixed(1)}%</span>`;
       }
@@ -709,7 +709,6 @@
       // 9) 실적·공시 · 판정
       const hasFatal = Boolean(qf.ai_fatal_risk || rec.ai_fatal_risk);
       const hasDart = Boolean(qf.dart_risk || rec.dart_risk);
-      const hasNewsRisk = Boolean(qf.news_risk || rec.audit_status === 'HOLD_EVENT_RISK' || (rec.badge && rec.badge.includes('중대 악재')));
       const hasEarn = Boolean(qf.earn_imminent || rec.earn_imminent);
       const hasChase = Boolean(qf.chasing_risk || rec.chasing_risk);
       let qCatHtml = '';
@@ -717,8 +716,6 @@
         qCatHtml = '<span style="color:#f87171;">🚨 AI악재 차단</span>';
       } else if (hasDart) {
         qCatHtml = '<span style="color:#f87171;">🚨 DART공시 차단</span>';
-      } else if (hasNewsRisk) {
-        qCatHtml = '<span style="color:#f87171;">🚨 뉴스악재 차단</span>';
       } else if (hasEarn) {
         const ddTxt = (qf.earn_dday !== null && qf.earn_dday !== undefined) ? `D-${qf.earn_dday}` : '임박 (-8)';
         qCatHtml = `<span style="color:#fbbf24;">⏳ 실적 ${escapeHtml(ddTxt)}</span>`;
@@ -1309,15 +1306,9 @@
             ? '<span class="country-tag country-kr">🇰🇷 국내</span>' 
             : '<span class="country-tag country-us">🇺🇸 미국</span>';
 
-          const bTxt = String(rec.badge || '');
-          const isWarn = Boolean(
-            bTxt.includes('차단') || bTxt.includes('악재') || bTxt.includes('🚨')
-            || bTxt.includes('이견') || bTxt.includes('과열') || bTxt.includes('실적발표')
-            || bTxt.includes('거부') || bTxt.includes('경고')
-            || ['HOLD_EVENT_RISK', 'HOLD_DART_OVERHANG', 'VETO_AI_FATAL_RISK'].includes(String(rec.audit_status || ''))
-          );
-          const isBuy = Boolean(!isWarn && bTxt.includes('매수') && !bTxt.includes('차단') && !bTxt.includes('금지'));
-          const badgeClass = isWarn ? 'badge-sell' : (isBuy ? 'badge-buy' : 'badge-hold');
+          const isBuy = rec.badge && rec.badge.includes('매수');
+          const isWarn = rec.badge && (rec.badge.includes('이견') || rec.badge.includes('과열') || rec.badge.includes('실적발표') || rec.badge.includes('거부'));
+          const badgeClass = isBuy ? 'badge-buy' : (isWarn ? 'badge-sell' : 'badge-hold');
 
           const recPx = Number(rec.lastPrice || 0);
           const recPriceStr = recPx > 0
@@ -1425,8 +1416,8 @@
         }
 
         let badgeClass = 'badge-hold';
-        if (decision.includes('매도') || decision.includes('차단') || decision.includes('악재')) badgeClass = 'badge-sell';
-        else if (decision.includes('추매') || decision.includes('매수')) badgeClass = 'badge-buy';
+        if (decision.includes('추매') || decision.includes('매수')) badgeClass = 'badge-buy';
+        else if (decision.includes('매도')) badgeClass = 'badge-sell';
 
         const countryBadge = it.marketCountry === 'KR' 
           ? '<span class="country-tag country-kr">🇰🇷 국내</span>' 
