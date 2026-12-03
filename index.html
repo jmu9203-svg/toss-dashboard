@@ -414,8 +414,12 @@
 
     function _compactTossFlowFallback(rawFlow, isUs) {
       const s = String(rawFlow || '').trim();
-      if (isUs) return (!s || s.includes('확인 중') || s.includes('분석 중')) ? '글로벌 기관' : s.slice(0, 22);
-      if (!s || s.includes('확인 중') || s.includes('분석 중') || s.includes('조회 대기')) return '수급 대기';
+      if (isUs || s.includes('미국 증시') || s.includes('글로벌 ETF') || s.includes('글로벌 기관')) {
+        return '미국장 (미제공)';
+      }
+      const waitKws = ['확인 중', '분석 중', '조회 대기', '추적 중', '미지원', '지연', '실패', '미보유', '없음'];
+      if (!s || waitKws.some(k => s.includes(k))) return '수급 대기';
+      if (/^외\s|^기\s/.test(s)) return s;
       const fmtSigned = (numStr) => {
         const v = Math.round(Number(String(numStr).replace(/,/g, '')) || 0);
         const sign = v > 0 ? '+' : (v < 0 ? '-' : '');
@@ -432,7 +436,9 @@
         if (mi) pts.push(`기 ${fmtSigned(mi[1])}`);
         return pts.join(' · ');
       }
-      return s.replace(/최근\([^)]*\)\s*순매수:\s*/, '').replace(/\s*\|.*$/, '').trim().slice(0, 22) || '수급 대기';
+      const cleaned = s.replace(/(?:최근|당일)\([^)]*\)\s*순매수:\s*/, '').replace(/\s*\|.*$/, '').trim();
+      if (!cleaned) return '수급 대기';
+      return cleaned.length > 16 ? (cleaned.slice(0, 15) + '…') : cleaned;
     }
 
     function renderTossQuantFactors(it, isManualLocked) {
@@ -480,7 +486,7 @@
       }
 
       // 4) 수급 (외인·기관)
-      const flowTxt = String(qf.flow_short || _compactTossFlowFallback(it.investor_summary, it.marketCountry === 'US')).trim();
+      const flowTxt = _compactTossFlowFallback(qf.flow_short || it.investor_summary, it.marketCountry === 'US');
       const flowHtml = `<span>${escapeHtml(flowTxt)}</span>`;
 
       // 5) 변동성 · 손익선
@@ -595,10 +601,13 @@
       const engHtml = `<span style="color:${engColor};">${escapeHtml(engLbl + volNote)}</span>`;
 
       // 5) 수급 · 상대강도
-      let flowTxt = String(qf.flow_short || '').trim();
-      if (!flowTxt) {
-        if (isUs) flowTxt = '글로벌 기관';
-        else if (rsn.includes('쌍끌이')) flowTxt = '외인·기관 쌍끌이';
+      let flowTxt = '';
+      if (isUs) {
+        flowTxt = '미국장 (미제공)';
+      } else if (qf.flow_short) {
+        flowTxt = _compactTossFlowFallback(qf.flow_short, false);
+      } else {
+        if (rsn.includes('쌍끌이')) flowTxt = '외인·기관 쌍끌이';
         else if (rsn.includes('메이저 수급')) flowTxt = '메이저 유입';
         else if (rsn.includes('동반 순매도')) flowTxt = '외인·기관 매도';
         else if (rsn.includes('기관 5일 순매수')) flowTxt = '기관 유입';
