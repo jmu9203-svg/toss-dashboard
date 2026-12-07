@@ -6,13 +6,13 @@
   <meta http-equiv="Pragma" content="no-cache">
   <meta http-equiv="Expires" content="0">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  <title>토스 중·장기 투자 운용 대시보드</title>
+  <title>토스 단기 스윙 운용 대시보드</title>
   <link rel="apple-touch-icon" sizes="180x180" href="toss-apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="32x32" href="toss-favicon.png">
   <link rel="icon" type="image/png" sizes="192x192" href="toss-icon-192.png">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="apple-mobile-web-app-title" content="토스 중·장기">
+  <meta name="apple-mobile-web-app-title" content="토스 스윙">
   <meta name="theme-color" content="#0b101b">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
   <style>
@@ -156,6 +156,7 @@
     .action-tip-title { font-weight: 700; color: var(--toss-blue); margin-bottom: 2px; display: flex; align-items: center; gap: 4px; }
     .action-tip-text { color: var(--text-main); font-weight: 500; }
     .action-reason { color: var(--text-sub); font-size: 11px; margin-top: 4px; }
+    .rec-reason-line { background: rgba(148, 163, 184, 0.08); border-left: 3px solid var(--toss-blue); padding: 7px 10px; border-radius: 0 8px 8px 0; margin: 8px 0 4px 0; font-size: 11.5px; color: var(--text-main); line-height: 1.45; }
 
     /* Indicator Pills & Framed Quant Factor Tiles */
     .indicator-row { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; padding-top: 10px; border-top: 1px solid rgba(255,255,255,0.06); }
@@ -185,16 +186,16 @@
 <body>
   <!-- Top Family Navigation (Unified 4 Sites) -->
   <div class="nav-tabs">
-    <a href="https://jmu9203-svg.github.io/kis-dashboard/" class="nav-tab-item">💼 한투 단기</a>
-    <a href="https://jmu9203-svg.github.io/toss-dashboard/" class="nav-tab-item active">💙 토스 중장기</a>
+    <a href="https://jmu9203-svg.github.io/kis-dashboard/" class="nav-tab-item">💼 한투 ETF</a>
+    <a href="https://jmu9203-svg.github.io/toss-dashboard/" class="nav-tab-item active">💙 토스 스윙</a>
     <a href="https://jmu9203-svg.github.io/dividend-calendar/" class="nav-tab-item">📅 배당 관리</a>
     <a href="https://jmu9203-svg.github.io/system-architecture/" class="nav-tab-item">🧠 전략 백서</a>
   </div>
 
   <div class="header">
     <div class="title-group">
-      <h1>토스 중·장기 투자 운용 <span class="toss-tag">퀀트 자율</span></h1>
-      <p>토스증권(17601069723) · 한·미 우량주 코어·추세 중장기 퀀트 자율 운용 (삼전·하닉 수동전용)</p>
+      <h1>토스 단기 스윙 운용 <span class="toss-tag">퀀트 자율</span></h1>
+      <p>토스증권(17601069723) · 한·미 우량주 단기 스윙 퀀트 자율 운용 (삼전·하닉 수동전용 · SCHD·SGOV 보호)</p>
     </div>
     <div style="display: flex; gap: 6px; align-items: center; flex-wrap: wrap;">
       <div class="status-badge" style="background: var(--pill-bg); border: 1px solid var(--card-border); color: var(--text-main);">
@@ -214,7 +215,7 @@
 
   <!-- Watchdog & External Dead-Server Siren Banner (평상시 기본 숨김 / 버튼 클릭 시 토글) -->
   <div id="watchdogBanner" style="display: none; background: rgba(59, 130, 246, 0.08); border: 1px solid rgba(59, 130, 246, 0.25); border-radius: 12px; padding: 10px 14px; margin-bottom: 16px; font-size: 12px; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; animation: slideDown 0.25s ease;">
-    <span id="watchdogText">⚡ <b>토스증권 한·미 우량주 AI 자율매매 v3.1 가동 중</b> — MA20≥MA60 정배열·미국 30선 20일 돌파·전량 트레일링·MA20(-1% KR/-1.5% 4일 US) 조기청산 · 삼전·하닉 수동전용</span>
+    <span id="watchdogText">⚡ <b>토스증권 한·미 우량주 단기 스윙 v3.2 가동 중</b> — ATR≤7% · 이격≤10% · KR 듀얼엔진(돌파/눌림·데드캣 차단) · 미국 30선 20일 돌파 · 전량 트레일링 · 삼전·하닉 수동전용</span>
     <span style="color: #60a5fa; font-size: 11px; cursor: pointer; font-weight: 600;" onclick="toggleWatchdogBanner()">닫기 ✕</span>
   </div>
 
@@ -392,7 +393,13 @@
         .replace(/'/g, '&#39;');
     }
 
+    let currentTossRecMarketFilter = 'ALL';
     let currentTossRecSubFilter = 'ALL';
+
+    function setTossRecMarketFilter(mkt) {
+      currentTossRecMarketFilter = mkt || 'ALL';
+      if (globalData) renderData(globalData);
+    }
 
     function setTossRecSubFilter(subType) {
       currentTossRecSubFilter = subType || 'ALL';
@@ -700,7 +707,9 @@
         else { slNum = -6.5; tpNum = 10.5; }
       }
       let riskHtml = '<span style="color:var(--text-muted);">--</span>';
-      if (atrNum !== null && !isNaN(atrNum) && atrNum > 0 && slNum !== null && tpNum !== null) {
+      if (atrNum !== null && !isNaN(atrNum) && atrNum > 0 && (rec.kr_high_atr_block || (!isUs && atrNum > 7.0))) {
+        riskHtml = `<span style="color:#f87171;">ATR ${atrNum.toFixed(1)}% · 상한7%초과</span>`;
+      } else if (atrNum !== null && !isNaN(atrNum) && atrNum > 0 && slNum !== null && tpNum !== null) {
         riskHtml = `<span>ATR ${atrNum.toFixed(1)}% (${slNum.toFixed(1)}/+${tpNum.toFixed(1)})</span>`;
       } else if (atrNum !== null && !isNaN(atrNum) && atrNum > 0) {
         riskHtml = `<span>ATR ${atrNum.toFixed(1)}%</span>`;
@@ -719,11 +728,17 @@
         qCatHtml = '<span style="color:#f87171;">🚨 DART공시 차단</span>';
       } else if (hasNewsRisk) {
         qCatHtml = '<span style="color:#f87171;">🚨 뉴스악재 차단</span>';
+      } else if (rec.kr_high_atr_block) {
+        qCatHtml = '<span style="color:#f87171;">🛡️ ATR 7% 초과 차단</span>';
+      } else if (rec.kr_deadcat_risk && !rec.kr_breakout_valid) {
+        qCatHtml = '<span style="color:#fbbf24;">🚨 데드캣 바운스 제외</span>';
       } else if (hasEarn) {
         const ddTxt = (qf.earn_dday !== null && qf.earn_dday !== undefined) ? `D-${qf.earn_dday}` : '임박 (-8)';
         qCatHtml = `<span style="color:#fbbf24;">⏳ 실적 ${escapeHtml(ddTxt)}</span>`;
       } else if (hasChase) {
         qCatHtml = '<span style="color:#fbbf24;">🚨 급등·과열 차단</span>';
+      } else if (rec.kr_engine_miss) {
+        qCatHtml = '<span style="color:#94a3b8;">⏸️ 돌파/눌림 대기</span>';
       } else {
         const qPts = Number(qf.quant_score ?? rec.quant_score ?? rec.q_score ?? rec.ai_score ?? 0);
         const catPts = Number(qf.ai_catalyst_score ?? rec.ai_catalyst_score ?? 0);
@@ -970,7 +985,7 @@
             wdBanner.style.borderColor = 'rgba(49, 130, 246, 0.30)';
             const isAuto = d.auto_trade !== false;
             if (isAuto) {
-              wdText.innerHTML = '⚡ <b>토스증권 한·미 우량주 AI 자율매매 v3.1 가동 중</b> — MA20≥MA60 정배열·미국 30선 20일 돌파·전량 트레일링·MA20(-1% KR/-1.5% 4일 US) 조기청산 · 삼전·하닉 수동전용';
+              wdText.innerHTML = '⚡ <b>토스증권 한·미 우량주 단기 스윙 v3.2 가동 중</b> — ATR≤7% · 이격≤10% · KR 듀얼엔진(돌파/눌림·데드캣 차단) · 미국 30선 20일 돌파 · 전량 트레일링 · 삼전·하닉 수동전용';
             } else {
               wdText.innerHTML = '🛡️ <b>대화형 수동 승인 대기 모드 (옵션 A)</b> — /toss_auto on 명령 시 언제든 자율매매 재개';
             }
@@ -1153,8 +1168,8 @@
         document.getElementById('mpUsdVerdict').textContent = mp.usd_verdict;
         document.getElementById('mpUsdDetail').innerHTML = escapeHtml(mp.usd_detail || '').replace(/\*\*(.*?)\*\*/g, '<b>$1</b>').replace(/\n/g, '<br>');
       } else {
-        document.getElementById('mpKrwVerdict').textContent = `🤖 원화 100만 원 안전 하한선 · v3.1 자율 운용 대기`;
-        document.getElementById('mpKrwDetail').innerHTML = `• 현재 원화 예수금 <b>${kCash.toLocaleString()}원</b> 중 100만 원 안전 하한선 초과 여력만 국내 100선(MA20≥MA60 · <b>Quant-Decides + 2사 AI 악재거부권·촉매±5점</b>) 통과 종목에 최대 50만 원 온주 분할 매수합니다.<br>• <b>삼성전자(005930)·SK하이닉스(000660)</b>는 수동전용 3중 잠금으로 봇이 자동 개입하지 않습니다.`;
+        document.getElementById('mpKrwVerdict').textContent = `🤖 원화 100만 원 안전 하한선 · v3.2 단기 스윙 대기`;
+        document.getElementById('mpKrwDetail').innerHTML = `• 현재 원화 예수금 <b>${kCash.toLocaleString()}원</b> 중 100만 원 안전 하한선 초과 여력만 국내 100선(ATR≤7% · 이격≤10% · KR 듀얼엔진 · <b>Quant-Decides + 2사 AI 악재거부권·촉매±5점</b>) 통과 종목에 온주 분할 매수합니다.<br>• <b>삼성전자(005930)·SK하이닉스(000660)</b>는 수동전용 3중 잠금으로 봇이 자동 개입하지 않습니다.`;
         document.getElementById('mpUsdVerdict').textContent = `🇺🇸 달러 \$150 하한선 · 미국 30선 돌파 자율 대기`;
         document.getElementById('mpUsdDetail').innerHTML = `• 영구 보호 코어(<b>SCHD·SGOV</b>)는 자동 매도·손절에서 제외됩니다.<br>• 달러 예수금 <b>$${uCash.toFixed(2)}</b> 중 $150 하한선 초과 구간(1회 최대 $500 · ATR 역비중)에서 미국 30선 20일 돌파 + <b>Quant-Decides</b> 통과 종목을 온주로 자율 매수합니다.`;
       }
@@ -1186,7 +1201,7 @@
           return;
         }
 
-        const planBannerName = (d.master_plan && d.master_plan.plan_name) ? escapeHtml(d.master_plan.plan_name) : '토스 자율매매 v3.1 전략 집행 이력';
+        const planBannerName = (d.master_plan && d.master_plan.plan_name) ? escapeHtml(d.master_plan.plan_name) : '토스 단기 스윙 자율매매 v3.2 전략 집행 이력';
         const bannerHtml = `
           <div style="font-size: 12px; color: var(--text-sub); line-height: 1.5; margin-bottom: 12px; padding: 10px 14px; background: rgba(59, 130, 246, 0.08); border-radius: 10px; border: 1px solid var(--card-border); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px;">
             <span>ℹ️ <b>${isMasterPlanSource ? planBannerName : '당일 실시간 WTS 주문·체결'}</b> — 안전 가드레일 승인 체결 기록</span>
@@ -1264,42 +1279,64 @@
       // 1. AI 감시 종목 탭 선택 시
       if (currentFilter === 'RECOMMEND') {
         const recs = d.ai_recommendations || [];
-        document.getElementById('sectionTitleText').textContent = '🎯 AI 포트폴리오 감시 종목';
-        document.getElementById('holdingCount').textContent = recs.length + '개 감시 종목';
+        document.getElementById('sectionTitleText').textContent = '🎯 AI 단기 스윙 감시 종목';
 
         const heldSymSet = new Set((d.items || []).map(x => normSym(x.symbol)));
-        const recCounts = { ALL: recs.length, HELD: 0, FIXED: 0, ROTATED: 0 };
+        const krAllCnt = recs.filter(r => r.marketCountry === 'KR').length;
+        const usAllCnt = recs.filter(r => r.marketCountry === 'US').length;
         const recsWithSlot = recs.map(rec => {
           const symN = normSym(rec.symbol);
           const themeTxt = String(rec.theme_tag || '');
-          let slotType = rec.slot_type || '';
-          if (!slotType) {
-            if (heldSymSet.has(symN)) slotType = 'HELD';
-            else if (/퀀트|100선|30선|로테이션/.test(themeTxt)) slotType = 'ROTATED';
-            else slotType = 'FIXED';
+          let slotType = '';
+          if (heldSymSet.has(symN)) {
+            slotType = 'HELD';
+          } else if (rec.slot_type === 'ROTATED' || rec.slot_type === 'FIXED') {
+            slotType = rec.slot_type;
+          } else if (/퀀트|100선|30선|로테이션|발굴/.test(themeTxt) || /스크리너 선발/.test(String(rec.rationale || ''))) {
+            slotType = 'ROTATED';
+          } else {
+            slotType = 'FIXED';
           }
-          if (recCounts[slotType] !== undefined) recCounts[slotType] += 1;
           const slotBadgeHtml = slotType === 'HELD'
             ? '<span class="slot-tag slot-held">📦 보유중</span>'
             : (slotType === 'ROTATED'
-              ? '<span class="slot-tag slot-rotated">🔄 로테이션</span>'
-              : '<span class="slot-tag slot-fixed">📌 고정</span>');
+              ? '<span class="slot-tag slot-rotated">🔍 퀀트발굴</span>'
+              : '<span class="slot-tag slot-fixed">📌 예비풀</span>');
           return { rec, slotType, slotBadgeHtml };
         });
-        const filteredRecs = currentTossRecSubFilter === 'ALL'
+        const mktScopedRecs = currentTossRecMarketFilter === 'ALL'
           ? recsWithSlot
-          : recsWithSlot.filter(x => x.slotType === currentTossRecSubFilter);
+          : recsWithSlot.filter(x => x.rec.marketCountry === currentTossRecMarketFilter);
+        const recCounts = { ALL: mktScopedRecs.length, HELD: 0, FIXED: 0, ROTATED: 0 };
+        mktScopedRecs.forEach(x => {
+          if (recCounts[x.slotType] !== undefined) recCounts[x.slotType] += 1;
+        });
+        const filteredRecs = (currentTossRecSubFilter === 'ALL'
+          ? mktScopedRecs
+          : mktScopedRecs.filter(x => x.slotType === currentTossRecSubFilter)
+        ).slice().sort((a, b) => {
+          const qa = Number(a.rec.quant_score ?? a.rec.q_score ?? a.rec.ai_score ?? 0);
+          const qb = Number(b.rec.quant_score ?? b.rec.q_score ?? b.rec.ai_score ?? 0);
+          if (qb !== qa) return qb - qa;
+          return Number(b.rec.ai_score || 0) - Number(a.rec.ai_score || 0);
+        });
+        document.getElementById('holdingCount').textContent = `${filteredRecs.length}개 표시 / 전체 ${recs.length}개`;
 
         const bannerHtml = `
-          <div style="font-size: 12px; color: var(--text-sub); line-height: 1.5; margin-bottom: 6px; padding: 12px 14px; background: rgba(49, 130, 246, 0.08); border-radius: 12px; border: 1px dashed rgba(49, 130, 246, 0.35);">
-            🎯 <b>Quant-Decides + 2사 AI 치명적 악재 거부권(Veto)·촉매(±5점) 감시</b><br>
-            <b>v3.1 듀얼엔진(국내 100선 돌파/눌림목 · 미국 30선 20일 돌파)</b> 퀀트 정량 점수에 <b>Google Gemini 3.5 + Groq 120B</b> 2사 악재 감사 및 ±5점 촉매 보정을 결합해 실시간 감시합니다.
+          <div style="font-size: 12px; color: var(--text-sub); line-height: 1.55; margin-bottom: 6px; padding: 12px 14px; background: rgba(49, 130, 246, 0.08); border-radius: 12px; border: 1px dashed rgba(49, 130, 246, 0.35);">
+            🎯 <b>단기 스윙 v3.2 후보 파이프라인</b> (ATR≤7% · 이격≤10% · KR 듀얼엔진 필수 · 데드캣 차단 · 2사 AI 악재거부권·촉매±5점)<br>
+            🇰🇷 국내 <b>${krAllCnt}종</b> (1차 100선 상위 최대 8종 + 빈칸 예비풀) · 🇺🇸 미국 <b>${usAllCnt}종</b> (미국 30선 상위 최대 8종 + 빈칸 예비풀) — 기본 <b>퀀트점수 높은 순</b> 정렬
+          </div>
+          <div class="sub-filter-bar" style="margin-bottom: 6px;">
+            <button type="button" class="sub-filter-btn ${currentTossRecMarketFilter === 'ALL' ? 'active' : ''}" onclick="setTossRecMarketFilter('ALL')">전체 (${recs.length})</button>
+            <button type="button" class="sub-filter-btn ${currentTossRecMarketFilter === 'KR' ? 'active' : ''}" onclick="setTossRecMarketFilter('KR')">🇰🇷 국내 (${krAllCnt})</button>
+            <button type="button" class="sub-filter-btn ${currentTossRecMarketFilter === 'US' ? 'active' : ''}" onclick="setTossRecMarketFilter('US')">🇺🇸 미국 (${usAllCnt})</button>
           </div>
           <div class="sub-filter-bar">
             <button type="button" class="sub-filter-btn ${currentTossRecSubFilter === 'ALL' ? 'active' : ''}" onclick="setTossRecSubFilter('ALL')">전체 (${recCounts.ALL})</button>
+            <button type="button" class="sub-filter-btn ${currentTossRecSubFilter === 'ROTATED' ? 'active' : ''}" onclick="setTossRecSubFilter('ROTATED')">🔍 퀀트발굴 (${recCounts.ROTATED})</button>
+            <button type="button" class="sub-filter-btn ${currentTossRecSubFilter === 'FIXED' ? 'active' : ''}" onclick="setTossRecSubFilter('FIXED')">📌 예비풀 (${recCounts.FIXED})</button>
             <button type="button" class="sub-filter-btn ${currentTossRecSubFilter === 'HELD' ? 'active' : ''}" onclick="setTossRecSubFilter('HELD')">📦 보유중 (${recCounts.HELD})</button>
-            <button type="button" class="sub-filter-btn ${currentTossRecSubFilter === 'FIXED' ? 'active' : ''}" onclick="setTossRecSubFilter('FIXED')">📌 고정 (${recCounts.FIXED})</button>
-            <button type="button" class="sub-filter-btn ${currentTossRecSubFilter === 'ROTATED' ? 'active' : ''}" onclick="setTossRecSubFilter('ROTATED')">🔄 로테이션 (${recCounts.ROTATED})</button>
           </div>
         `;
 
@@ -1314,7 +1351,7 @@
             bTxt.includes('차단') || bTxt.includes('악재') || bTxt.includes('🚨')
             || bTxt.includes('이견') || bTxt.includes('과열') || bTxt.includes('실적발표')
             || bTxt.includes('거부') || bTxt.includes('경고')
-            || ['HOLD_EVENT_RISK', 'HOLD_DART_OVERHANG', 'VETO_AI_FATAL_RISK'].includes(String(rec.audit_status || ''))
+            || ['HOLD_EVENT_RISK', 'HOLD_DART_OVERHANG', 'VETO_AI_FATAL_RISK', 'HOLD_KR_HIGH_ATR'].includes(String(rec.audit_status || ''))
           );
           const isBuy = Boolean(!isWarn && bTxt.includes('매수') && !bTxt.includes('차단') && !bTxt.includes('금지'));
           const badgeClass = isWarn ? 'badge-sell' : (isBuy ? 'badge-buy' : 'badge-hold');
@@ -1332,6 +1369,8 @@
           const recBadgeLabel = isQuantDecidesRec
             ? `⚡ 매수 퀀트판정: ${escapeHtml(rec.ai_score)}점 (${escapeHtml(rec.badge)})`
             : `✨ 퀀트·AI 종합: ${escapeHtml(rec.ai_score)}점 (${escapeHtml(rec.badge)})`;
+          const originTxt = rec.candidate_origin ? ` · ${escapeHtml(rec.candidate_origin)}` : '';
+          const reasonOneLine = rec.audit_badge || rec.action_tip || '정량·AI 조건 모니터링 중';
 
           return `
             <div class="holding-card">
@@ -1343,7 +1382,7 @@
                     <span class="stock-name">${escapeHtml(rec.name)}</span>
                     <span class="stock-code">${escapeHtml(rec.symbol)}</span>
                   </div>
-                  <div class="stock-qty" style="color: var(--toss-blue); font-weight: 600; margin-top: 4px;">🏷️ ${escapeHtml(rec.sector)} · ${escapeHtml(rec.theme_tag)}</div>
+                  <div class="stock-qty" style="color: var(--toss-blue); font-weight: 600; margin-top: 4px;">🏷️ ${escapeHtml(rec.sector)}${originTxt} · ${escapeHtml(rec.theme_tag)}</div>
                 </div>
                 <div class="stock-val-box">
                   <div class="stock-cur-price">${recPriceStr}</div>
@@ -1355,6 +1394,7 @@
                 <span class="ai-badge ${badgeClass}">${recBadgeLabel}</span>
                 <span style="font-size: 10px; color: #8b949e; background: rgba(255,255,255,0.06); padding: 2px 7px; border-radius: 6px; font-weight: 500;">🕒 분석: ${escapeHtml(rec.checked_at || d.updated_at || '최근')}</span>
               </div>
+              <div class="rec-reason-line">🧭 ${escapeHtml(reasonOneLine)}</div>
               ${renderTossModelChips(rec.ai_models, rec.consensus, rec.decision_engine)}
 
               ${renderTossRecQuantFactors(rec)}
