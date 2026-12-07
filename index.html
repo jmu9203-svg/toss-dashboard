@@ -1058,12 +1058,13 @@
           usStatusEl.textContent = usLabel;
           usStatusEl.style.color = usColor;
           const dstText = isDst ? ' (서머타임 ☀️)' : ' (표준시 ❄️)';
-          document.getElementById('usMarketHours').textContent = `운영: ${us.open_time || '23:30'} ~ ${us.close_time || '06:00'}${dstText}`;
+          document.getElementById('usMarketHours').textContent = `운영: 정규 ${us.open_time || '23:30'}~${us.close_time || '06:00'} · 23h 장외방어${dstText}`;
         }
 
         // 상단 헤더 통합 요약 텍스트
         const krInSession = (kr.is_in_session !== undefined) ? kr.is_in_session : (kstMin >= 9 * 60 && kstMin < 15 * 60 + 30 && kstDay >= 1 && kstDay <= 5);
         const usInSession = (us.is_in_session !== undefined) ? us.is_in_session : ((kstMin < closeMin && kstDay >= 2 && kstDay <= 6) || (kstMin >= openMin && kstDay >= 1 && kstDay <= 5));
+        const usExtActive = Boolean(us.is_extended_exit_active);
 
         let summary = 'AI 자율 가동';
         let dotColor = '#10b981';
@@ -1074,9 +1075,15 @@
         } else if (usInSession) {
           summary = '🟢 미장 거래중 (국장 대기)';
           dotColor = '#10b981';
+        } else if (krInSession && usExtActive) {
+          summary = '🟢 국장 거래중 · 미장 23h 방어';
+          dotColor = '#10b981';
         } else if (krInSession) {
           summary = '🟢 국장 거래중 (미장 마감)';
           dotColor = '#10b981';
+        } else if (usExtActive) {
+          summary = '🛡️ 미장 장외 23h 방어 감시중';
+          dotColor = '#38bdf8';
         } else if (kstMin < 9 * 60 && (kstDay >= 1 && kstDay <= 5)) {
           summary = '⏳ 국장 개장 대기 (09:00)';
           dotColor = '#fbbf24';
