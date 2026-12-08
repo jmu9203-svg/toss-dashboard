@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-09 06:26:16",
+  "updated_at": "2026-12-09 06:32:00",
   "account_no": "17601069723",
   "battery": "85% (⚡ NOT_CHARGING)",
-  "tot_rate": 0.06,
+  "tot_rate": 0.05,
   "mkt_val_krw": 924500,
   "tot_pchs_krw": 905500,
   "pnl_krw": 19000,
-  "mkt_val_usd": 2103.49,
+  "mkt_val_usd": 2103.17,
   "tot_pchs_usd": 2074.56,
-  "pnl_usd": 28.93,
+  "pnl_usd": 28.61,
   "fx_rate": 1319.5,
   "realized_pnl": {
     "source": "toss_ledger",
@@ -26,18 +26,18 @@
     "win_count": 1,
     "loss_count": 4,
     "fx_rate": 1319.5,
-    "updated_at": "2026-12-09 06:26:14"
+    "updated_at": "2026-12-09 06:31:59"
   },
   "krw_cash": 7123440,
   "usd_cash": 644.05,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-09T06:25:40+09:00"
+      "checked_at": "2026-12-09T06:31:51+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-09T06:25:41+09:00"
+      "checked_at": "2026-12-09T06:31:51+09:00"
     }
   },
   "holding_count": 9,
@@ -190,10 +190,10 @@
       "marketCountry": "US",
       "currency": "USD",
       "quantity": 2.0,
-      "lastPrice": 284.31,
+      "lastPrice": 284.2,
       "averagePurchasePrice": 292.691514,
-      "profitLossRate": -2.86,
-      "profitLossAmount": -16.763029,
+      "profitLossRate": -2.9,
+      "profitLossAmount": -16.983029,
       "rsi": 45.2,
       "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
       "ai_decision": "홀딩 관망",
@@ -229,7 +229,7 @@
       "quant_factors": {
         "ma20": 285.25,
         "above_ma20": false,
-        "ma20_gap_pct": -0.3,
+        "ma20_gap_pct": -0.4,
         "ma60": 315.18,
         "ma20_above_ma60": false,
         "rsi": 45.2,
@@ -261,10 +261,10 @@
       "marketCountry": "US",
       "currency": "USD",
       "quantity": 1.0,
-      "lastPrice": 62.2,
+      "lastPrice": 62.1,
       "averagePurchasePrice": 62.89,
-      "profitLossRate": -1.09,
-      "profitLossAmount": -0.69,
+      "profitLossRate": -1.25,
+      "profitLossAmount": -0.79,
       "rsi": 50.0,
       "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
       "ai_decision": "홀딩 관망",
@@ -300,7 +300,7 @@
       "quant_factors": {
         "ma20": 61.93,
         "above_ma20": true,
-        "ma20_gap_pct": 0.4,
+        "ma20_gap_pct": 0.3,
         "ma60": 61.58,
         "ma20_above_ma60": true,
         "rsi": 50.0,
@@ -332,10 +332,10 @@
       "marketCountry": "US",
       "currency": "USD",
       "quantity": 1.0,
-      "lastPrice": 94.09,
+      "lastPrice": 94.05,
       "averagePurchasePrice": 92.77,
-      "profitLossRate": 1.42,
-      "profitLossAmount": 1.32,
+      "profitLossRate": 1.37,
+      "profitLossAmount": 1.28,
       "rsi": 55.1,
       "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
       "ai_decision": "홀딩 관망",
@@ -371,7 +371,7 @@
       "quant_factors": {
         "ma20": 92.47,
         "above_ma20": true,
-        "ma20_gap_pct": 1.8,
+        "ma20_gap_pct": 1.7,
         "ma60": 94.59,
         "ma20_above_ma60": false,
         "rsi": 55.1,
@@ -403,10 +403,10 @@
       "marketCountry": "US",
       "currency": "USD",
       "quantity": 4.0,
-      "lastPrice": 96.94,
+      "lastPrice": 96.95,
       "averagePurchasePrice": 88.02,
-      "profitLossRate": 10.13,
-      "profitLossAmount": 35.68,
+      "profitLossRate": 10.14,
+      "profitLossAmount": 35.72,
       "rsi": 56.3,
       "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
       "ai_decision": "홀딩 관망",
@@ -687,8 +687,8 @@
     "grade": "🟡 보통 (개선 권장)",
     "semi_ratio": 0.0,
     "kr_eval": 924500.0,
-    "us_eval": 2103.49,
-    "growth_eval": 1316.61,
+    "us_eval": 2103.17,
+    "growth_eval": 1316.29,
     "div_eval": 284.48,
     "park_eval": 502.4,
     "diagnoses": [
@@ -3943,7 +3943,7 @@
   "market_stabilization_gate": {
     "symbol": "005930",
     "passed": false,
-    "vix": 21.74,
+    "vix": 21.83,
     "max_vix": 25.0,
     "vix_ok": true,
     "soxx_price": 130.95,
@@ -4051,7 +4051,7 @@
     "market_stabilization": {
       "symbol": "005930",
       "passed": false,
-      "vix": 21.74,
+      "vix": 21.83,
       "max_vix": 25.0,
       "vix_ok": true,
       "soxx_price": 130.95,
