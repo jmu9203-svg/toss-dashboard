@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-10 06:26:50",
+  "updated_at": "2026-12-10 06:32:41",
   "account_no": "17601069723",
   "battery": "85% (⚡ NOT_CHARGING)",
-  "tot_rate": 1.08,
+  "tot_rate": 1.1,
   "mkt_val_krw": 1541000,
   "tot_pchs_krw": 1498300,
   "pnl_krw": 42700,
-  "mkt_val_usd": 1144.9,
+  "mkt_val_usd": 1145.43,
   "tot_pchs_usd": 1137.09,
-  "pnl_usd": 7.81,
+  "pnl_usd": 8.34,
   "fx_rate": 1319.4,
   "realized_pnl": {
     "source": "toss_ledger",
@@ -26,18 +26,18 @@
     "win_count": 2,
     "loss_count": 6,
     "fx_rate": 1319.4,
-    "updated_at": "2026-12-10 06:26:49"
+    "updated_at": "2026-12-10 06:32:39"
   },
   "krw_cash": 6530558,
   "usd_cash": 1585.67,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-10T06:26:13+09:00"
+      "checked_at": "2026-12-10T06:32:31+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-10T06:26:13+09:00"
+      "checked_at": "2026-12-10T06:32:31+09:00"
     }
   },
   "holding_count": 8,
@@ -261,10 +261,10 @@
       "marketCountry": "US",
       "currency": "USD",
       "quantity": 1.0,
-      "lastPrice": 62.0,
+      "lastPrice": 62.53,
       "averagePurchasePrice": 62.89,
-      "profitLossRate": -1.41,
-      "profitLossAmount": -0.89,
+      "profitLossRate": -0.57,
+      "profitLossAmount": -0.36,
       "rsi": 50.9,
       "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
       "ai_decision": "홀딩 관망",
@@ -300,7 +300,7 @@
       "quant_factors": {
         "ma20": 61.91,
         "above_ma20": true,
-        "ma20_gap_pct": 0.1,
+        "ma20_gap_pct": 1.0,
         "ma60": 61.56,
         "ma20_above_ma60": true,
         "rsi": 50.9,
@@ -616,8 +616,8 @@
     "grade": "🟡 보통 (개선 권장)",
     "semi_ratio": 0.0,
     "kr_eval": 1541000.0,
-    "us_eval": 1144.9,
-    "growth_eval": 361.09,
+    "us_eval": 1145.43,
+    "growth_eval": 361.62,
     "div_eval": 281.36,
     "park_eval": 502.45,
     "diagnoses": [
@@ -4123,7 +4123,7 @@
   "market_stabilization_gate": {
     "symbol": "005930",
     "passed": false,
-    "vix": 20.75,
+    "vix": 20.73,
     "max_vix": 25.0,
     "vix_ok": true,
     "soxx_price": 135.55,
@@ -4231,7 +4231,7 @@
     "market_stabilization": {
       "symbol": "005930",
       "passed": false,
-      "vix": 20.75,
+      "vix": 20.73,
       "max_vix": 25.0,
       "vix_ok": true,
       "soxx_price": 135.55,
