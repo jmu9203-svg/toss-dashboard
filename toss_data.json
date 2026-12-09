@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-10 08:51:41",
+  "updated_at": "2026-12-10 08:57:28",
   "account_no": "17601069723",
   "battery": "85% (⚡ NOT_CHARGING)",
   "tot_rate": 1.36,
   "mkt_val_krw": 1548400,
   "tot_pchs_krw": 1498300,
   "pnl_krw": 50100,
-  "mkt_val_usd": 1145.67,
+  "mkt_val_usd": 1145.78,
   "tot_pchs_usd": 1137.09,
-  "pnl_usd": 8.58,
+  "pnl_usd": 8.69,
   "fx_rate": 1319.5,
   "realized_pnl": {
     "source": "toss_ledger",
@@ -26,18 +26,18 @@
     "win_count": 2,
     "loss_count": 6,
     "fx_rate": 1319.5,
-    "updated_at": "2026-12-10 08:51:39"
+    "updated_at": "2026-12-10 08:57:27"
   },
   "krw_cash": 6530558,
   "usd_cash": 1585.67,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-10T08:51:05+09:00"
+      "checked_at": "2026-12-10T08:57:19+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-10T08:51:05+09:00"
+      "checked_at": "2026-12-10T08:57:19+09:00"
     }
   },
   "holding_count": 8,
@@ -403,10 +403,10 @@
       "marketCountry": "US",
       "currency": "USD",
       "quantity": 1.0,
-      "lastPrice": 205.97,
+      "lastPrice": 206.0,
       "averagePurchasePrice": 203.9,
-      "profitLossRate": 1.01,
-      "profitLossAmount": 2.07,
+      "profitLossRate": 1.02,
+      "profitLossAmount": 2.1,
       "rsi": 61.0,
       "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
       "ai_decision": "홀딩 관망",
@@ -474,10 +474,10 @@
       "marketCountry": "US",
       "currency": "USD",
       "quantity": 8.0,
-      "lastPrice": 35.2,
+      "lastPrice": 35.21,
       "averagePurchasePrice": 34.3043,
-      "profitLossRate": 2.61,
-      "profitLossAmount": 7.1656,
+      "profitLossRate": 2.64,
+      "profitLossAmount": 7.2456,
       "rsi": 49.3,
       "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
       "ai_decision": "홀딩 관망",
@@ -616,9 +616,9 @@
     "grade": "🟡 보통 (개선 권장)",
     "semi_ratio": 0.0,
     "kr_eval": 1548400.0,
-    "us_eval": 1145.67,
-    "growth_eval": 361.57,
-    "div_eval": 281.6,
+    "us_eval": 1145.78,
+    "growth_eval": 361.6,
+    "div_eval": 281.68,
     "park_eval": 502.5,
     "diagnoses": [
       "✅ 국내 섹터 분산 양호 (반도체 비중 0.0%)",
