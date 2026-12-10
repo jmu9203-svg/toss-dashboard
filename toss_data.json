@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 07:50:00",
+  "updated_at": "2026-12-11 07:55:44",
   "account_no": "17601069723",
   "battery": "85% (⚡ NOT_CHARGING)",
   "tot_rate": 0.94,
@@ -26,18 +26,18 @@
     "win_count": 2,
     "loss_count": 7,
     "fx_rate": 1332.5,
-    "updated_at": "2026-12-11 07:49:58"
+    "updated_at": "2026-12-11 07:55:42"
   },
   "krw_cash": 6430558,
   "usd_cash": 1646.44,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-11T07:49:24+09:00"
+      "checked_at": "2026-12-11T07:55:35+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-11T07:49:24+09:00"
+      "checked_at": "2026-12-11T07:55:35+09:00"
     }
   },
   "holding_count": 7,
@@ -3725,7 +3725,7 @@
         "VIX 공포(26.2/+26.5% +5점)"
       ],
       "vix": 26.23,
-      "idx_change": -3.14
+      "idx_change": -3.13
     }
   },
   "recent_orders": [
