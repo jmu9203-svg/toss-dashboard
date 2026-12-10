@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-10 18:54:16",
+  "updated_at": "2026-12-10 19:00:05",
   "account_no": "17601069723",
   "battery": "66% (🔋 DISCHARGING)",
   "tot_rate": 1.26,
   "mkt_val_krw": 1545100,
   "tot_pchs_krw": 1498300,
   "pnl_krw": 46800,
-  "mkt_val_usd": 1143.21,
+  "mkt_val_usd": 1143.29,
   "tot_pchs_usd": 1137.09,
-  "pnl_usd": 6.12,
+  "pnl_usd": 6.2,
   "fx_rate": 1321.8,
   "realized_pnl": {
     "source": "toss_ledger",
@@ -26,18 +26,18 @@
     "win_count": 2,
     "loss_count": 6,
     "fx_rate": 1321.8,
-    "updated_at": "2026-12-10 18:54:15"
+    "updated_at": "2026-12-10 19:00:03"
   },
   "krw_cash": 6530558,
   "usd_cash": 1585.67,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-10T18:53:39+09:00"
+      "checked_at": "2026-12-10T18:59:55+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-10T18:53:39+09:00"
+      "checked_at": "2026-12-10T18:59:55+09:00"
     }
   },
   "holding_count": 8,
@@ -474,11 +474,11 @@
       "marketCountry": "US",
       "currency": "USD",
       "quantity": 8.0,
-      "lastPrice": 35.05,
+      "lastPrice": 35.06,
       "averagePurchasePrice": 34.3043,
-      "profitLossRate": 2.17,
-      "profitLossAmount": 5.9656,
-      "rsi": 47.6,
+      "profitLossRate": 2.2,
+      "profitLossAmount": 6.0456,
+      "rsi": 47.5,
       "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
       "ai_decision": "홀딩 관망",
       "ai_score": 57,
@@ -516,7 +516,7 @@
         "ma20_gap_pct": -0.6,
         "ma60": 34.56,
         "ma20_above_ma60": true,
-        "rsi": 47.6,
+        "rsi": 47.5,
         "breakout_10d": false,
         "breakout_20d": false,
         "engine_status": "돌파 대기",
@@ -616,9 +616,9 @@
     "grade": "🟡 보통 (개선 권장)",
     "semi_ratio": 0.0,
     "kr_eval": 1545100.0,
-    "us_eval": 1143.21,
+    "us_eval": 1143.29,
     "growth_eval": 360.31,
-    "div_eval": 280.4,
+    "div_eval": 280.48,
     "park_eval": 502.5,
     "diagnoses": [
       "✅ 국내 섹터 분산 양호 (반도체 비중 0.0%)",
@@ -4123,7 +4123,7 @@
   "market_stabilization_gate": {
     "symbol": "005930",
     "passed": false,
-    "vix": 21.54,
+    "vix": 21.35,
     "max_vix": 25.0,
     "vix_ok": true,
     "soxx_price": 135.55,
@@ -4132,7 +4132,7 @@
     "kr_regime_ok": true,
     "kr_regime_label": "☀️ 정상·강세장 (당일 마감 기준 코스피200 +2.04%, 20일선 상회 — 표준 매수기준 적용) [매크로 보강: KR 선물옵션 동시만기(네마녀 +5점)]",
     "stock_price": 186500.0,
-    "stock_ma5": 186420.0,
+    "stock_ma5": 186400.0,
     "stock_ma5_ok": true,
     "foreign_ok": false,
     "foreign_streak_days": 1,
@@ -4230,7 +4230,7 @@
     "market_stabilization": {
       "symbol": "005930",
       "passed": false,
-      "vix": 21.54,
+      "vix": 21.35,
       "max_vix": 25.0,
       "vix_ok": true,
       "soxx_price": 135.55,
@@ -4239,7 +4239,7 @@
       "kr_regime_ok": true,
       "kr_regime_label": "☀️ 정상·강세장 (당일 마감 기준 코스피200 +2.04%, 20일선 상회 — 표준 매수기준 적용) [매크로 보강: KR 선물옵션 동시만기(네마녀 +5점)]",
       "stock_price": 186500.0,
-      "stock_ma5": 186420.0,
+      "stock_ma5": 186400.0,
       "stock_ma5_ok": true,
       "foreign_ok": false,
       "foreign_streak_days": 1,
