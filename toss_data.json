@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-10 21:30:30",
+  "updated_at": "2026-12-10 21:36:16",
   "account_no": "17601069723",
-  "battery": "61% (🔋 DISCHARGING)",
-  "tot_rate": 1.11,
+  "battery": "60% (🔋 DISCHARGING)",
+  "tot_rate": 1.1,
   "mkt_val_krw": 1541700,
   "tot_pchs_krw": 1498300,
   "pnl_krw": 43400,
-  "mkt_val_usd": 1142.25,
+  "mkt_val_usd": 1142.2,
   "tot_pchs_usd": 1137.09,
-  "pnl_usd": 5.16,
+  "pnl_usd": 5.11,
   "fx_rate": 1321.9,
   "realized_pnl": {
     "source": "toss_ledger",
@@ -26,18 +26,18 @@
     "win_count": 2,
     "loss_count": 6,
     "fx_rate": 1321.9,
-    "updated_at": "2026-12-10 21:30:29"
+    "updated_at": "2026-12-10 21:36:14"
   },
   "krw_cash": 6530558,
   "usd_cash": 1585.67,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-10T21:29:53+09:00"
+      "checked_at": "2026-12-10T21:36:07+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-10T21:29:54+09:00"
+      "checked_at": "2026-12-10T21:36:07+09:00"
     }
   },
   "holding_count": 8,
@@ -545,10 +545,10 @@
       "marketCountry": "US",
       "currency": "USD",
       "quantity": 5.0,
-      "lastPrice": 100.51,
+      "lastPrice": 100.5,
       "averagePurchasePrice": 100.62,
-      "profitLossRate": -0.1,
-      "profitLossAmount": -0.55,
+      "profitLossRate": -0.11,
+      "profitLossAmount": -0.6,
       "rsi": 46.0,
       "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
       "ai_decision": "홀딩 관망",
@@ -584,7 +584,7 @@
       "quant_factors": {
         "ma20": 100.56,
         "above_ma20": false,
-        "ma20_gap_pct": -0.0,
+        "ma20_gap_pct": -0.1,
         "ma60": 100.56,
         "ma20_above_ma60": true,
         "rsi": 46.0,
@@ -616,10 +616,10 @@
     "grade": "🟡 보통 (개선 권장)",
     "semi_ratio": 0.0,
     "kr_eval": 1541700.0,
-    "us_eval": 1142.25,
+    "us_eval": 1142.2,
     "growth_eval": 359.78,
     "div_eval": 279.92,
-    "park_eval": 502.55,
+    "park_eval": 502.5,
     "diagnoses": [
       "✅ 국내 섹터 분산 양호 (반도체 비중 0.0%)",
       "✅ 미국 성장-배당 밸런스 유지 중"
@@ -4123,7 +4123,7 @@
   "market_stabilization_gate": {
     "symbol": "005930",
     "passed": false,
-    "vix": 21.55,
+    "vix": 21.36,
     "max_vix": 25.0,
     "vix_ok": true,
     "soxx_price": 135.55,
@@ -4230,7 +4230,7 @@
     "market_stabilization": {
       "symbol": "005930",
       "passed": false,
-      "vix": 21.55,
+      "vix": 21.36,
       "max_vix": 25.0,
       "vix_ok": true,
       "soxx_price": 135.55,
