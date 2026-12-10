@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-10 21:42:35",
+  "updated_at": "2026-12-10 21:48:48",
   "account_no": "17601069723",
   "battery": "60% (🔋 DISCHARGING)",
-  "tot_rate": 1.1,
+  "tot_rate": 1.09,
   "mkt_val_krw": 1541700,
   "tot_pchs_krw": 1498300,
   "pnl_krw": 43400,
-  "mkt_val_usd": 1142.07,
+  "mkt_val_usd": 1141.91,
   "tot_pchs_usd": 1137.09,
-  "pnl_usd": 4.98,
+  "pnl_usd": 4.82,
   "fx_rate": 1321.9,
   "realized_pnl": {
     "source": "toss_ledger",
@@ -26,18 +26,18 @@
     "win_count": 2,
     "loss_count": 6,
     "fx_rate": 1321.9,
-    "updated_at": "2026-12-10 21:42:34"
+    "updated_at": "2026-12-10 21:48:47"
   },
   "krw_cash": 6530558,
   "usd_cash": 1585.67,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-10T21:41:55+09:00"
+      "checked_at": "2026-12-10T21:48:10+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-10T21:41:55+09:00"
+      "checked_at": "2026-12-10T21:48:10+09:00"
     }
   },
   "holding_count": 8,
@@ -268,33 +268,33 @@
       "rsi": 50.0,
       "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
       "ai_decision": "홀딩 관망",
-      "ai_score": 75,
+      "ai_score": 77,
       "ai_action_tip": "퀀트 관제 홀딩 (손절 -5.5% · 목표트레일링 +8.0% · MA20 추세 추적 중)",
-      "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Groq:gpt-oss-120b(통과 촉매+0), Google:3.5-flash-lite(통과 촉매+0))] BMY는 현재 20일 이동평균 위에 위치하고 RSI가 중립 수준이며 거래량이 평균보다 다소 높아 단기 상승 흐름을 유지하고 있습니다. 다만 실적 캘린더에 특별한 이벤트가 없고, 뉴스는 주로 주가 흐름과 머지 루머 소식에 머물러 있어 즉각적인 촉매 효과는 제한적입니다.",
-      "checked_at": "2026-12-10 17:47:37",
+      "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Groq:gpt-oss-120b(통과 촉매+2), Google:3.5-flash-lite(통과 촉매+3))] Bristol Myers가 Halia Therapeutics를 18억 달러 현금으로 인수한다는 소식이 긍정적인 촉매로 작용하고 있습니다. 현재 주가는 20일 이동평균 위에 위치하고 RSI는 중립 수준이며 거래량이 평균보다 상승해 단기 매수 관심이 유지되고 있습니다.",
+      "checked_at": "2026-12-10 21:48:14",
       "decision_engine": "QUANT_DECIDES",
       "quant_score": 75,
-      "ai_catalyst_score": 0,
+      "ai_catalyst_score": 2,
       "ai_fatal_risk": false,
       "ai_models": [
         {
           "provider": "Google",
           "model": "Gemini 3.5",
-          "score": 75,
+          "score": 84,
           "decision": "통과",
           "fatal_risk": false,
-          "catalyst_score": 0
+          "catalyst_score": 3
         },
         {
           "provider": "Groq",
           "model": "Groq 120B",
-          "score": 75,
+          "score": 81,
           "decision": "통과",
           "fatal_risk": false,
-          "catalyst_score": 0
+          "catalyst_score": 2
         }
       ],
-      "consensus": "2사 AI 리스크 통과 (촉매 +0점)",
+      "consensus": "2사 AI 리스크 통과 (촉매 +2점)",
       "auto_sell_protected": false,
       "manual_only_locked": false,
       "quant_factors": {
@@ -313,10 +313,10 @@
         "vol_ratio_pct": 110.0,
         "candle_desc": "음봉 조정",
         "wick_penalty": false,
-        "rs_alpha_pct": 4.0,
+        "rs_alpha_pct": 3.9,
         "flow_short": "미국장 (미제공)",
         "quant_score": 75,
-        "ai_catalyst_score": 0,
+        "ai_catalyst_score": 2,
         "ai_fatal_risk": false,
         "dart_risk": false,
         "earn_imminent": false,
@@ -339,13 +339,13 @@
       "rsi": 51.1,
       "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
       "ai_decision": "홀딩 관망",
-      "ai_score": 66,
+      "ai_score": 65,
       "ai_action_tip": "퀀트 관제 홀딩 (손절 -5.5% · 목표트레일링 +8.0% · MA20 추세 추적 중)",
-      "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Google:3.5-flash-lite(통과 촉매+2), Groq:gpt-oss-120b(통과 촉매+1))] 23시간 미국 주식 거래 준비 소식과 2026년 전망 기준 밸류업 저평가 분석이 부각되며 긍정적인 모멘텀을 형성하고 있습니다. 20일 이동평균선을 상회하며 단기 상승 추세를 유지하고 있어 지속적인 홀딩 및 추세 관찰이 유효합니다.",
-      "checked_at": "2026-12-10 17:47:41",
+      "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +1점)] (Google:3.5-flash-lite(통과 촉매+2), Groq:gpt-oss-120b(통과 촉매+0))] 찰스 슈왑은 23시간 거래 도입 준비 및 2026년 긍정적 전망에 힘입어 저평가 매력이 부각되고 있습니다. 20일 이내 단기 상승추세를 유지하며 양호한 기술적 흐름을 보이고 있습니다.",
+      "checked_at": "2026-12-10 21:48:19",
       "decision_engine": "QUANT_DECIDES",
       "quant_score": 64,
-      "ai_catalyst_score": 2,
+      "ai_catalyst_score": 1,
       "ai_fatal_risk": false,
       "ai_models": [
         {
@@ -359,13 +359,13 @@
         {
           "provider": "Groq",
           "model": "Groq 120B",
-          "score": 78,
+          "score": 75,
           "decision": "통과",
           "fatal_risk": false,
-          "catalyst_score": 1
+          "catalyst_score": 0
         }
       ],
-      "consensus": "2사 AI 리스크 통과 (촉매 +2점)",
+      "consensus": "2사 AI 리스크 통과 (촉매 +1점)",
       "auto_sell_protected": false,
       "manual_only_locked": false,
       "quant_factors": {
@@ -384,10 +384,10 @@
         "vol_ratio_pct": 94.0,
         "candle_desc": "양봉 유지",
         "wick_penalty": false,
-        "rs_alpha_pct": 5.5,
+        "rs_alpha_pct": 5.4,
         "flow_short": "미국장 (미제공)",
         "quant_score": 64,
-        "ai_catalyst_score": 2,
+        "ai_catalyst_score": 1,
         "ai_fatal_risk": false,
         "dart_risk": false,
         "earn_imminent": false,
@@ -412,8 +412,8 @@
       "ai_decision": "홀딩 관망",
       "ai_score": 76,
       "ai_action_tip": "퀀트 관제 홀딩 (손절 -5.5% · 목표트레일링 +8.0% · MA20 추세 추적 중)",
-      "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +1점)] (Google:3.5-flash-lite(통과 촉매+1), Groq:gpt-oss-120b(통과 촉매+1))] 미국 국방 예산 삭감 우려로 단기 조정을 받았으나, 탄탄한 수주 잔고가 하방을 방어하며 9거래일 연속 상승 이후의 숨고르기 장세를 보이고 있습니다. 20일 이동평균선 위에 위치해 단기 상승추세를 유지하고 있으므로 표준 수급 기준에 따른 홀딩을 권장합니다.",
-      "checked_at": "2026-12-10 17:47:50",
+      "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +1점)] (Google:3.5-flash-lite(통과 촉매+1), Groq:gpt-oss-120b(통과 촉매+1))] 미국 국방 예산 감축 우려와 단기 주가 조정을 겪고 있으나, 탄탄한 수주 잔고가 하방을 지지하고 있습니다. 20일선을 상회하며 양봉을 유지하는 등 단기 상승 추세가 견조하게 이어지고 있습니다.",
+      "checked_at": "2026-12-10 21:48:27",
       "decision_engine": "QUANT_DECIDES",
       "quant_score": 75,
       "ai_catalyst_score": 1,
@@ -455,7 +455,7 @@
         "vol_ratio_pct": 76.0,
         "candle_desc": "양봉 유지",
         "wick_penalty": false,
-        "rs_alpha_pct": 6.9,
+        "rs_alpha_pct": 6.7,
         "flow_short": "미국장 (미제공)",
         "quant_score": 75,
         "ai_catalyst_score": 1,
@@ -474,20 +474,20 @@
       "marketCountry": "US",
       "currency": "USD",
       "quantity": 8.0,
-      "lastPrice": 34.99,
+      "lastPrice": 34.97,
       "averagePurchasePrice": 34.3043,
-      "profitLossRate": 1.99,
-      "profitLossAmount": 5.4856,
-      "rsi": 46.7,
+      "profitLossRate": 1.94,
+      "profitLossAmount": 5.3256,
+      "rsi": 46.6,
       "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
       "ai_decision": "홀딩 관망",
-      "ai_score": 57,
+      "ai_score": 59,
       "ai_action_tip": "보호/수동전용 종목 — 봇 자동 추매·익절·손절 제외",
-      "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Google:3.5-flash-lite(통과 촉매+1), Groq:gpt-oss-120b(통과 촉매+0))] 단기 20일선 하회 및 거래량 정체로 조정 국면이나, 장기 배당 성장 매력과 안정적인 글로벌 수급이 유지되고 있습니다. 거시 환경 속에서 큰 폭의 악재 없이 완만한 주가 흐름을 보이며 방어적인 성격을 나타내고 있습니다.",
-      "checked_at": "2026-12-10 17:47:59",
+      "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Google:3.5-flash-lite(통과 촉매+1), Groq:gpt-oss-120b(통과 촉매+2))] 최근 배당 안정성에 대한 긍정적 평가와 등급 상향 뉴스가 전해지며 투자 심리를 지지하고 있습니다. 단기적으로는 20일선 아래에서 음봉 조정을 거치고 있으나 펀더멘털 이슈보다는 전반적인 수급 변동에 기인한 모습입니다.",
+      "checked_at": "2026-12-10 21:48:37",
       "decision_engine": "QUANT_DECIDES",
       "quant_score": 57,
-      "ai_catalyst_score": 0,
+      "ai_catalyst_score": 2,
       "ai_fatal_risk": false,
       "ai_models": [
         {
@@ -501,13 +501,13 @@
         {
           "provider": "Groq",
           "model": "Groq 120B",
-          "score": 75,
+          "score": 81,
           "decision": "통과",
           "fatal_risk": false,
-          "catalyst_score": 0
+          "catalyst_score": 2
         }
       ],
-      "consensus": "2사 AI 리스크 통과 (촉매 +0점)",
+      "consensus": "2사 AI 리스크 통과 (촉매 +2점)",
       "auto_sell_protected": true,
       "manual_only_locked": false,
       "quant_factors": {
@@ -516,7 +516,7 @@
         "ma20_gap_pct": -0.8,
         "ma60": 34.56,
         "ma20_above_ma60": true,
-        "rsi": 46.7,
+        "rsi": 46.6,
         "breakout_10d": false,
         "breakout_20d": false,
         "engine_status": "돌파 대기",
@@ -526,10 +526,10 @@
         "vol_ratio_pct": 103.0,
         "candle_desc": "음봉 조정",
         "wick_penalty": false,
-        "rs_alpha_pct": 2.4,
+        "rs_alpha_pct": 2.2,
         "flow_short": "미국장 (미제공)",
         "quant_score": 57,
-        "ai_catalyst_score": 0,
+        "ai_catalyst_score": 2,
         "ai_fatal_risk": false,
         "dart_risk": false,
         "earn_imminent": false,
@@ -597,7 +597,7 @@
         "vol_ratio_pct": 74.0,
         "candle_desc": "음봉 조정",
         "wick_penalty": false,
-        "rs_alpha_pct": 5.3,
+        "rs_alpha_pct": 5.1,
         "flow_short": "미국장 (미제공)",
         "quant_score": 57,
         "ai_catalyst_score": 0,
@@ -616,9 +616,9 @@
     "grade": "🟡 보통 (개선 권장)",
     "semi_ratio": 0.0,
     "kr_eval": 1541700.0,
-    "us_eval": 1142.07,
+    "us_eval": 1141.91,
     "growth_eval": 359.65,
-    "div_eval": 279.92,
+    "div_eval": 279.76,
     "park_eval": 502.5,
     "diagnoses": [
       "✅ 국내 섹터 분산 양호 (반도체 비중 0.0%)",
@@ -4123,7 +4123,7 @@
   "market_stabilization_gate": {
     "symbol": "005930",
     "passed": false,
-    "vix": 21.3,
+    "vix": 21.31,
     "max_vix": 25.0,
     "vix_ok": true,
     "soxx_price": 135.55,
@@ -4230,7 +4230,7 @@
     "market_stabilization": {
       "symbol": "005930",
       "passed": false,
-      "vix": 21.3,
+      "vix": 21.31,
       "max_vix": 25.0,
       "vix_ok": true,
       "soxx_price": 135.55,
