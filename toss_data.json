@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-11 06:55:49",
+  "updated_at": "2026-12-11 07:02:08",
   "account_no": "17601069723",
   "battery": "85% (⚡ NOT_CHARGING)",
   "tot_rate": 0.93,
   "mkt_val_krw": 1541700,
   "tot_pchs_krw": 1498300,
   "pnl_krw": 43400,
-  "mkt_val_usd": 1074.51,
+  "mkt_val_usd": 1074.43,
   "tot_pchs_usd": 1074.2,
-  "pnl_usd": 0.31,
+  "pnl_usd": 0.23,
   "fx_rate": 1332.0,
   "realized_pnl": {
     "source": "toss_ledger",
@@ -26,18 +26,18 @@
     "win_count": 2,
     "loss_count": 7,
     "fx_rate": 1332.0,
-    "updated_at": "2026-12-11 06:55:48"
+    "updated_at": "2026-12-11 07:02:07"
   },
   "krw_cash": 6430558,
   "usd_cash": 1646.44,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-11T06:55:42+09:00"
+      "checked_at": "2026-12-11T07:01:31+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-11T06:55:42+09:00"
+      "checked_at": "2026-12-11T07:01:31+09:00"
     }
   },
   "holding_count": 7,
@@ -403,10 +403,10 @@
       "marketCountry": "US",
       "currency": "USD",
       "quantity": 8.0,
-      "lastPrice": 34.35,
+      "lastPrice": 34.34,
       "averagePurchasePrice": 34.3043,
-      "profitLossRate": 0.13,
-      "profitLossAmount": 0.3656,
+      "profitLossRate": 0.1,
+      "profitLossAmount": 0.2856,
       "rsi": 40.0,
       "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
       "ai_decision": "홀딩 관망",
@@ -545,9 +545,9 @@
     "grade": "🟡 보통 (개선 권장)",
     "semi_ratio": 0.0,
     "kr_eval": 1541700.0,
-    "us_eval": 1074.51,
+    "us_eval": 1074.43,
     "growth_eval": 297.16,
-    "div_eval": 274.8,
+    "div_eval": 274.72,
     "park_eval": 502.55,
     "diagnoses": [
       "✅ 국내 섹터 분산 양호 (반도체 비중 0.0%)",
@@ -624,7 +624,7 @@
       "ai_fatal_risk": false,
       "dart_risk": false,
       "dart_status": "NO_FILINGS",
-      "dart_checked_at": 1796939374.5735078,
+      "dart_checked_at": 1796940100.5594966,
       "quote_is_stale_fallback": false,
       "quote_source": "naver_realtime",
       "quote_asof": "2026-12-10T20:00:00+09:00",
@@ -637,7 +637,7 @@
         "quote_is_stale_fallback": false,
         "tech_cache_age_sec": 0.0,
         "ai_cache_hit": true,
-        "ai_cache_age_sec": 10697.7,
+        "ai_cache_age_sec": 11423.7,
         "cur_price": 31650.0,
         "open_price": 31350.0,
         "high_price": 31850.0,
@@ -667,9 +667,9 @@
           "naver_kr_news"
         ],
         "news_headlines": [
-          "항공기 운항 넘어 개발·제작·정비까지… ‘신성장 엔진’ 장착 [밀착...",
-          "[르포] 무인기 만들고 전투기 고치고…대한항공 부산 테크센터 가보니",
-          "자동차를 넘어 하늘로…'자율비행' 시대도 온다 [핫쿨기술]"
+          "'무인 항공모함' 나오나..대한항공-HD현대重 맞손에 기대감",
+          "[비즈&amp;플러스] 전차 대신 AI 로봇 전면에‥새벽 배송 맞대결",
+          "네이버 손잡은 한화, NC와 뭉친 육해공…방산업계 AI 합종연횡"
         ],
         "q_score": 83,
         "ai_score": 85,
@@ -708,7 +708,7 @@
         "news_risk_tag": "",
         "dart_risk": false,
         "dart_status": "NO_FILINGS",
-        "dart_checked_at": 1796939374.5735078,
+        "dart_checked_at": 1796940100.5594966,
         "earn_imminent": false,
         "earn_dday": null,
         "chasing_risk": false
@@ -757,7 +757,7 @@
       "audit_badge": "⏸️ 국내 돌파(A)·눌림목(B) 엔진 미충족 ➔ 타점 확인 후 진입",
       "rationale": "[실시간 5대 팩트: 거시 시장 강세장(☀️ 정상·강세장 (직전 거래일 마감 기준 코스피200 +2.04%, 20일선 상회 — 표준 매수기준 적용) [매크로 보강: VIX 공포(26.2/+26.5% +5점)], +3점) | 20일선 상회 추세 지지(+2.8%, +5점) | 중기 정배열(MA20≥MA60) | 거래량 136%·반등 수급 유입(+5점) | RSI 62.7 중립 | 메이저 수급 유입(+4점) | RS 상대강도(+6.1%p, +5점)] 정량 진입 필수 요건(정배열·ATR상한·돌파/눌림엔진·과열·실적·거시레짐) 미충족으로 AI 호출을 생략하고 안전 관망 처리했습니다. (코스피·코스닥 100선 실시간 퀀트 스크리너 선발 종목입니다. (중기정배열(MA20≥MA60) · 20일선 상회(+2.6%) + RSI 62.9 상승 지속 · 외인 5일 순매수 주도 · 외인·기관 연속 동반매수 · RS주도주(+5.8%p)))",
       "action_tip": "국내 종목은 10/20일 돌파(엔진A) 또는 데드캣 없는 MA20 양봉 눌림목 반등(엔진B) 확인 시에만 진입합니다.",
-      "checked_at": "2026-12-11 06:49:33",
+      "checked_at": "2026-12-11 07:01:39",
       "ai_models": [
         {
           "name": "QuantGuard-1",
@@ -778,7 +778,7 @@
       "ai_fatal_risk": false,
       "dart_risk": false,
       "dart_status": "NO_FILINGS",
-      "dart_checked_at": 1796939373.2671714,
+      "dart_checked_at": 1796940099.207029,
       "quote_is_stale_fallback": false,
       "quote_source": "naver_realtime",
       "quote_asof": "2026-12-10T20:00:00+09:00",
@@ -862,7 +862,7 @@
         "news_risk_tag": "",
         "dart_risk": false,
         "dart_status": "NO_FILINGS",
-        "dart_checked_at": 1796939373.2671714,
+        "dart_checked_at": 1796940099.207029,
         "earn_imminent": false,
         "earn_dday": null,
         "chasing_risk": false
@@ -911,7 +911,7 @@
       "audit_badge": "⏸️ 국내 돌파(A)·눌림목(B) 엔진 미충족 ➔ 타점 확인 후 진입",
       "rationale": "[실시간 5대 팩트: 거시 시장 강세장(☀️ 정상·강세장 (직전 거래일 마감 기준 코스피200 +2.04%, 20일선 상회 — 표준 매수기준 적용) [매크로 보강: VIX 공포(26.2/+26.5% +5점)], +3점) | 20일선 상회 추세 지지(+7.5%, +5점) | 중기 정배열(MA20≥MA60) | RSI 64.3 중립 | 메이저 수급 유입(+4점) | RS 상대강도(+9.3%p, +5점)] 정량 진입 필수 요건(정배열·ATR상한·돌파/눌림엔진·과열·실적·거시레짐) 미충족으로 AI 호출을 생략하고 안전 관망 처리했습니다. (코스피·코스닥 100선 실시간 퀀트 스크리너 선발 종목입니다. (중기정배열(MA20≥MA60) · 20일선 상회(+7.3%) + RSI 64.1 상승 지속 · 외인·기관 5일 쌍끌이 순매수🔥 · 외인·기관 연속 동반매수 · 🔻 장대 음봉(-2.4%) · RS주도주(+9.0%p)))",
       "action_tip": "국내 종목은 10/20일 돌파(엔진A) 또는 데드캣 없는 MA20 양봉 눌림목 반등(엔진B) 확인 시에만 진입합니다.",
-      "checked_at": "2026-12-11 06:49:35",
+      "checked_at": "2026-12-11 07:01:41",
       "ai_models": [
         {
           "name": "QuantGuard-1",
@@ -932,7 +932,7 @@
       "ai_fatal_risk": false,
       "dart_risk": false,
       "dart_status": "NO_FILINGS",
-      "dart_checked_at": 1796939366.6735642,
+      "dart_checked_at": 1796940101.572316,
       "quote_is_stale_fallback": false,
       "quote_source": "naver_realtime",
       "quote_asof": "2026-12-10T20:00:00+09:00",
@@ -941,7 +941,7 @@
         "quote_source": "naver_realtime",
         "quote_asof": "2026-12-10T20:00:00+09:00",
         "quote_from_cache": true,
-        "quote_cache_age_sec": 11.6,
+        "quote_cache_age_sec": 8.1,
         "quote_is_stale_fallback": false,
         "tech_cache_age_sec": 0.0,
         "ai_cache_hit": false,
@@ -1016,7 +1016,7 @@
         "news_risk_tag": "",
         "dart_risk": false,
         "dart_status": "NO_FILINGS",
-        "dart_checked_at": 1796939366.6735642,
+        "dart_checked_at": 1796940101.572316,
         "earn_imminent": false,
         "earn_dday": null,
         "chasing_risk": false
@@ -1065,7 +1065,7 @@
       "audit_badge": "🛡️ 중기 역배열(MA20<MA60) 하방 추세 ➔ 바닥잡기 매수 차단",
       "rationale": "[실시간 5대 팩트: 거시 시장 강세장(☀️ 정상·강세장 (직전 거래일 마감 기준 코스피200 +2.04%, 20일선 상회 — 표준 매수기준 적용) [매크로 보강: VIX 공포(26.2/+26.5% +5점)], +3점) | 20일선 상회 추세 지지(+0.5%, +5점) | 🚨 중기 역배열(MA20<MA60 하락추세, -10점) | RSI 48.9 중립 | 메이저 수급 유입(+4점)] 정량 진입 필수 요건(정배열·ATR상한·돌파/눌림엔진·과열·실적·거시레짐) 미충족으로 AI 호출을 생략하고 안전 관망 처리했습니다. (국내 대표 저PBR·고주주환원 금융 대장주로, 반도체 편중 완화 및 온주 1~3주 자율 스윙에 최적화된 우량주입니다.)",
       "action_tip": "20일선이 60일선 아래에 있는 중기 하락 추세이므로 정배열 전환 전까지 신규 매수를 보류하세요.",
-      "checked_at": "2026-12-11 06:49:36",
+      "checked_at": "2026-12-11 07:01:42",
       "ai_models": [
         {
           "name": "QuantGuard-1",
@@ -1086,7 +1086,7 @@
       "ai_fatal_risk": false,
       "dart_risk": false,
       "dart_status": "NO_FILINGS",
-      "dart_checked_at": 1796939376.9275413,
+      "dart_checked_at": 1796940102.831958,
       "quote_is_stale_fallback": false,
       "quote_source": "naver_realtime",
       "quote_asof": "2026-12-10T20:00:00+09:00",
@@ -1170,7 +1170,7 @@
         "news_risk_tag": "",
         "dart_risk": false,
         "dart_status": "NO_FILINGS",
-        "dart_checked_at": 1796939376.9275413,
+        "dart_checked_at": 1796940102.831958,
         "earn_imminent": false,
         "earn_dday": null,
         "chasing_risk": false
@@ -1219,7 +1219,7 @@
       "audit_badge": "🛡️ 중기 역배열(MA20<MA60) 하방 추세 ➔ 바닥잡기 매수 차단",
       "rationale": "[실시간 5대 팩트: 거시 시장 강세장(☀️ 정상·강세장 (직전 거래일 마감 기준 코스피200 +2.04%, 20일선 상회 — 표준 매수기준 적용) [매크로 보강: VIX 공포(26.2/+26.5% +5점)], +3점) | 20일선 상회 추세 지지(+0.5%, +5점) | 🚨 중기 역배열(MA20<MA60 하락추세, -10점) | RSI 45.9 중립 | 메이저 수급 유입(+4점)] 정량 진입 필수 요건(정배열·ATR상한·돌파/눌림엔진·과열·실적·거시레짐) 미충족으로 AI 호출을 생략하고 안전 관망 처리했습니다. (안정적 현금흐름과 국내 AI·커머스 생태계를 보유한 대표 플랫폼 우량주입니다.)",
       "action_tip": "20일선이 60일선 아래에 있는 중기 하락 추세이므로 정배열 전환 전까지 신규 매수를 보류하세요.",
-      "checked_at": "2026-12-11 06:49:42",
+      "checked_at": "2026-12-11 07:01:48",
       "ai_models": [
         {
           "name": "QuantGuard-1",
@@ -1240,7 +1240,7 @@
       "ai_fatal_risk": false,
       "dart_risk": false,
       "dart_status": "OK",
-      "dart_checked_at": 1796939382.132263,
+      "dart_checked_at": 1796940108.3085973,
       "quote_is_stale_fallback": false,
       "quote_source": "naver_realtime",
       "quote_asof": "2026-12-10T20:00:00+09:00",
@@ -1283,9 +1283,9 @@
           "naver_kr_news"
         ],
         "news_headlines": [
-          "“기업은 AI로 상담하면서 왜 우리는 안 돼?”…AI 전화 잇단 차단에 ...",
-          "메타 ‘뮤즈’ 상륙… AI 비서 격전지 된 한국",
-          "오픈AI도 'AI 전화 대행' 참전…한국선 피클만, 월 이용자 100만 돌파"
+          "닷츠는 되고 피클은?…AI에 '출입증' 내주는 유통업계",
+          "네이버 손잡은 한화, NC와 뭉친 육해공…방산업계 AI 합종연횡",
+          "“기업은 AI로 상담하면서 왜 우리는 안 돼?”…AI 전화 잇단 차단에 ..."
         ],
         "q_score": 54,
         "ai_score": 54,
@@ -1324,7 +1324,7 @@
         "news_risk_tag": "",
         "dart_risk": false,
         "dart_status": "OK",
-        "dart_checked_at": 1796939382.132263,
+        "dart_checked_at": 1796940108.3085973,
         "earn_imminent": false,
         "earn_dday": null,
         "chasing_risk": false
@@ -1373,7 +1373,7 @@
       "audit_badge": "🛡️ 중기 역배열(MA20<MA60) 하방 추세 ➔ 바닥잡기 매수 차단",
       "rationale": "[실시간 5대 팩트: 거시 시장 강세장(☀️ 정상·강세장 (직전 거래일 마감 기준 코스피200 +2.04%, 20일선 상회 — 표준 매수기준 적용) [매크로 보강: VIX 공포(26.2/+26.5% +5점)], +3점) | 20일선 상회 추세 지지(+1.3%, +5점) | 🚨 중기 역배열(MA20<MA60 하락추세, -10점) | RSI 52.0 중립 | 메이저 수급 유입(+4점)] 정량 진입 필수 요건(정배열·ATR상한·돌파/눌림엔진·과열·실적·거시레짐) 미충족으로 AI 호출을 생략하고 안전 관망 처리했습니다. (외국인 수급이 꾸준히 유입되는 국내 1위 금융지주이자 견조한 방어 우량주입니다.)",
       "action_tip": "20일선이 60일선 아래에 있는 중기 하락 추세이므로 정배열 전환 전까지 신규 매수를 보류하세요.",
-      "checked_at": "2026-12-11 06:49:38",
+      "checked_at": "2026-12-11 07:01:44",
       "ai_models": [
         {
           "name": "QuantGuard-1",
@@ -1394,7 +1394,7 @@
       "ai_fatal_risk": false,
       "dart_risk": false,
       "dart_status": "OK",
-      "dart_checked_at": 1796939378.2867155,
+      "dart_checked_at": 1796940104.1653748,
       "quote_is_stale_fallback": false,
       "quote_source": "naver_realtime",
       "quote_asof": "2026-12-10T20:00:00+09:00",
@@ -1439,7 +1439,7 @@
         "news_headlines": [
           "KB증권, 강진두 단독대표 체제로…통합 10년 만에 '원톱' 전환",
           "&quot;주식은 일찍 팔고 집은 못 샀다&quot;…부자들도 놓친 자산 증식 기회",
-          "KB금융, 계열사도 ‘세대교체’ 속도"
+          "살 빼려고 마운자로 맞았는데…뜻밖의 곳에 돈 쓰기 시작했다 [트렌드..."
         ],
         "q_score": 54,
         "ai_score": 50,
@@ -1478,7 +1478,7 @@
         "news_risk_tag": "",
         "dart_risk": false,
         "dart_status": "OK",
-        "dart_checked_at": 1796939378.2867155,
+        "dart_checked_at": 1796940104.1653748,
         "earn_imminent": false,
         "earn_dday": null,
         "chasing_risk": false
@@ -1505,7 +1505,7 @@
       "breakout_20d": false,
       "ret_20d_pct": -0.66,
       "rs_alpha_pct": 6.4,
-      "vol_ratio_pct": 114.0,
+      "vol_ratio_pct": 119.0,
       "kr_breakout_valid": false,
       "kr_pullback_valid": false,
       "kr_engine_miss": false,
@@ -1525,9 +1525,9 @@
       "badge": "⏸️ 미국 20일 돌파 대기 · 관망",
       "audit_status": "HOLD_US_WAIT_BREAKOUT",
       "audit_badge": "⏸️ 미국 20일 추세돌파 미확인(고점·거래량·RSI 50~72 조건 대기) ➔ 돌파 확인 후 진입",
-      "rationale": "[실시간 5대 팩트: 🚨 거시 폭락장 락다운(🚨 미 증시 패닉 폭락장 (S&P500 -3.13% 급락 — 신규매수 차단), -15점) | 20일선 상회 추세 지지(+0.9%, +5점) | 중기 정배열(MA20≥MA60) | RSI 55.7 상승추세 안정 구간(+4점) | 미국 20일 신고가 추세돌파 조건 미충족(-6점) | RS 상대강도(+6.4%p, +5점)] 정량 진입 필수 요건(정배열·ATR상한·돌파/눌림엔진·과열·실적·거시레짐) 미충족으로 AI 호출을 생략하고 안전 관망 처리했습니다. (미국 30선 실시간 퀀트 스크리너 선발 종목(1주 $411 이하)입니다. (중기정배열(MA20≥MA60) · 정배열 상승추세(+0.7% · RSI 55.3)))",
+      "rationale": "[실시간 5대 팩트: 🚨 거시 폭락장 락다운(🚨 미 증시 패닉 폭락장 (S&P500 -3.08% 급락 — 신규매수 차단), -15점) | 20일선 상회 추세 지지(+0.9%, +5점) | 중기 정배열(MA20≥MA60) | RSI 55.7 상승추세 안정 구간(+4점) | 미국 20일 신고가 추세돌파 조건 미충족(-6점) | RS 상대강도(+6.4%p, +5점)] 정량 진입 필수 요건(정배열·ATR상한·돌파/눌림엔진·과열·실적·거시레짐) 미충족으로 AI 호출을 생략하고 안전 관망 처리했습니다. (미국 30선 실시간 퀀트 스크리너 선발 종목(1주 $411 이하)입니다. (중기정배열(MA20≥MA60) · 정배열 상승추세(+0.7% · RSI 55.3)))",
       "action_tip": "미국 종목은 MA20≥MA60 + 직전 20일 고점 돌파 + 거래량 110%↑ + RSI 50~72 확인 시에만 진입합니다.",
-      "checked_at": "2026-12-11 06:49:47",
+      "checked_at": "2026-12-11 07:01:54",
       "ai_models": [
         {
           "name": "QuantGuard-1",
@@ -1557,7 +1557,7 @@
         "quote_source": "yahoo_chart",
         "quote_asof": "2026-12-11 06:04:19",
         "quote_from_cache": true,
-        "quote_cache_age_sec": 0.3,
+        "quote_cache_age_sec": 0.4,
         "quote_is_stale_fallback": false,
         "tech_cache_age_sec": 0.0,
         "ai_cache_hit": false,
@@ -1571,7 +1571,7 @@
         "disp_ma20_pct": 0.88,
         "rsi": 55.7,
         "atr_pct": 2.2,
-        "vol_ratio_pct": 113.6,
+        "vol_ratio_pct": 119.4,
         "candle_desc": "양봉",
         "drop_from_high_pct": -0.12,
         "prev3_min_chg": -0.06,
@@ -1583,17 +1583,17 @@
         "kr_deadcat_risk": false,
         "kr_high_atr_block": false,
         "kr_engine_miss": false,
-        "regime_label": "🚨 미 증시 패닉 폭락장 (S&P500 -3.13% 급락 — 신규매수 차단)",
+        "regime_label": "🚨 미 증시 패닉 폭락장 (S&P500 -3.08% 급락 — 신규매수 차단)",
         "buy_allowed": false,
         "flow_str": "",
         "news_status": "OK",
         "news_sources": [
-          "google_us_rss"
+          "yahoo_us_rss"
         ],
         "news_headlines": [
-          "ABBV Stock Quote Price and Forecast - CNN",
-          "AbbVie (ABBV) Posts Fresh Trial Wins, Is The Upside Already Priced In? - Yahoo Finance",
-          "AbbVie vs. Pfizer: Which Pharma Stock Is a Better Buy for 2027? - The Motley Fool"
+          "New Canadian Real-World Evidence at EHC 2026 Finds Approximately Half of Patients Reported",
+          "AbbVie vs. Pfizer: Which Pharma Stock Is a Better Buy for 2027? - Yahoo Finance",
+          "North America Cancer Drugs Market Forecast to Grow from $104.23 Billion (2024) to $236.26 "
         ],
         "q_score": 45,
         "ai_score": 45,
@@ -1604,7 +1604,7 @@
         "req_buy_threshold": 174,
         "audit_status": "HOLD_US_WAIT_BREAKOUT",
         "consensus": "2:0 정량필터 관망",
-        "timing_notes": "🚨 거시 폭락장 락다운(🚨 미 증시 패닉 폭락장 (S&P500 -3.13% 급락 — 신규매수 차단), -15점) | 20일선 상회 추세 지지(+0.9%, +5점) | 중기 정배열(MA20≥MA60) | RSI 55.7 상승추세 안정 구간(+4점) | 미국 20일 신고가 추세돌파 조건 미충족(-6점) | RS 상대강도(+6.4%p, +5점)"
+        "timing_notes": "🚨 거시 폭락장 락다운(🚨 미 증시 패닉 폭락장 (S&P500 -3.08% 급락 — 신규매수 차단), -15점) | 20일선 상회 추세 지지(+0.9%, +5점) | 중기 정배열(MA20≥MA60) | RSI 55.7 상승추세 안정 구간(+4점) | 미국 20일 신고가 추세돌파 조건 미충족(-6점) | RS 상대강도(+6.4%p, +5점)"
       },
       "quant_factors": {
         "ma20": 290.49,
@@ -1615,7 +1615,7 @@
         "rsi": 55.7,
         "breakout_10d": false,
         "breakout_20d": false,
-        "vol_ratio_pct": 114.0,
+        "vol_ratio_pct": 119.0,
         "candle_desc": "양봉",
         "wick_penalty": false,
         "flow_short": "미국장 (미제공)",
@@ -1679,9 +1679,9 @@
       "badge": "⏸️ 미국 20일 돌파 대기 · 관망",
       "audit_status": "HOLD_US_WAIT_BREAKOUT",
       "audit_badge": "⏸️ 미국 20일 추세돌파 미확인(고점·거래량·RSI 50~72 조건 대기) ➔ 돌파 확인 후 진입",
-      "rationale": "[실시간 5대 팩트: 🚨 거시 폭락장 락다운(🚨 미 증시 패닉 폭락장 (S&P500 -3.13% 급락 — 신규매수 차단), -15점) | 20일선 상회 추세 지지(+1.8%, +5점) | 중기 정배열(MA20≥MA60) | 윗꼬리 매도 저항(-4점) | RSI 54.4 추세 눌림목 적정 지지(+8점) | 미국 20일 신고가 추세돌파 조건 미충족(-6점) | RS 상대강도(+4.8%p, +5점)] 정량 진입 필수 요건(정배열·ATR상한·돌파/눌림엔진·과열·실적·거시레짐) 미충족으로 AI 호출을 생략하고 안전 관망 처리했습니다. (미국 30선 실시간 퀀트 스크리너 선발 종목(1주 $411 이하)입니다. (중기정배열(MA20≥MA60) · 정배열 상승추세(+2.1% · RSI 55.3)))",
+      "rationale": "[실시간 5대 팩트: 🚨 거시 폭락장 락다운(🚨 미 증시 패닉 폭락장 (S&P500 -3.08% 급락 — 신규매수 차단), -15점) | 20일선 상회 추세 지지(+1.8%, +5점) | 중기 정배열(MA20≥MA60) | 윗꼬리 매도 저항(-4점) | RSI 54.4 추세 눌림목 적정 지지(+8점) | 미국 20일 신고가 추세돌파 조건 미충족(-6점) | RS 상대강도(+4.8%p, +5점)] 정량 진입 필수 요건(정배열·ATR상한·돌파/눌림엔진·과열·실적·거시레짐) 미충족으로 AI 호출을 생략하고 안전 관망 처리했습니다. (미국 30선 실시간 퀀트 스크리너 선발 종목(1주 $411 이하)입니다. (중기정배열(MA20≥MA60) · 정배열 상승추세(+2.1% · RSI 55.3)))",
       "action_tip": "미국 종목은 MA20≥MA60 + 직전 20일 고점 돌파 + 거래량 110%↑ + RSI 50~72 확인 시에만 진입합니다.",
-      "checked_at": "2026-12-11 06:49:48",
+      "checked_at": "2026-12-11 07:01:55",
       "ai_models": [
         {
           "name": "QuantGuard-1",
@@ -1725,7 +1725,7 @@
         "disp_ma20_pct": 1.78,
         "rsi": 54.4,
         "atr_pct": 2.95,
-        "vol_ratio_pct": 90.2,
+        "vol_ratio_pct": 90.3,
         "candle_desc": "음봉",
         "drop_from_high_pct": -2.59,
         "prev3_min_chg": -1.25,
@@ -1737,7 +1737,7 @@
         "kr_deadcat_risk": false,
         "kr_high_atr_block": false,
         "kr_engine_miss": false,
-        "regime_label": "🚨 미 증시 패닉 폭락장 (S&P500 -3.13% 급락 — 신규매수 차단)",
+        "regime_label": "🚨 미 증시 패닉 폭락장 (S&P500 -3.08% 급락 — 신규매수 차단)",
         "buy_allowed": false,
         "flow_str": "",
         "news_status": "OK",
@@ -1745,8 +1745,8 @@
           "google_us_rss"
         ],
         "news_headlines": [
-          "GE Aerospace stock outperforms competitors despite losses on the day - MarketWatch",
           "Prediction: GE Vernova Stock Will Be Worth This Much By Year-End 2027 - The Motley Fool",
+          "GE Aerospace stock outperforms competitors despite losses on the day - MarketWatch",
           "GE Vernova (GEV) Upgraded to Buy: What Does It Mean for the Stock? - Nasdaq"
         ],
         "q_score": 45,
@@ -1758,7 +1758,7 @@
         "req_buy_threshold": 174,
         "audit_status": "HOLD_US_WAIT_BREAKOUT",
         "consensus": "2:0 정량필터 관망",
-        "timing_notes": "🚨 거시 폭락장 락다운(🚨 미 증시 패닉 폭락장 (S&P500 -3.13% 급락 — 신규매수 차단), -15점) | 20일선 상회 추세 지지(+1.8%, +5점) | 중기 정배열(MA20≥MA60) | 윗꼬리 매도 저항(-4점) | RSI 54.4 추세 눌림목 적정 지지(+8점) | 미국 20일 신고가 추세돌파 조건 미충족(-6점) | RS 상대강도(+4.8%p, +5점)"
+        "timing_notes": "🚨 거시 폭락장 락다운(🚨 미 증시 패닉 폭락장 (S&P500 -3.08% 급락 — 신규매수 차단), -15점) | 20일선 상회 추세 지지(+1.8%, +5점) | 중기 정배열(MA20≥MA60) | 윗꼬리 매도 저항(-4점) | RSI 54.4 추세 눌림목 적정 지지(+8점) | 미국 20일 신고가 추세돌파 조건 미충족(-6점) | RS 상대강도(+4.8%p, +5점)"
       },
       "quant_factors": {
         "ma20": 329.14,
@@ -1813,7 +1813,7 @@
       "breakout_20d": false,
       "ret_20d_pct": 1.7,
       "rs_alpha_pct": 8.8,
-      "vol_ratio_pct": 92.0,
+      "vol_ratio_pct": 96.0,
       "kr_breakout_valid": false,
       "kr_pullback_valid": false,
       "kr_engine_miss": false,
@@ -1833,9 +1833,9 @@
       "badge": "⏸️ 미국 20일 돌파 대기 · 관망",
       "audit_status": "HOLD_US_WAIT_BREAKOUT",
       "audit_badge": "⏸️ 미국 20일 추세돌파 미확인(고점·거래량·RSI 50~72 조건 대기) ➔ 돌파 확인 후 진입",
-      "rationale": "[실시간 5대 팩트: 🚨 거시 폭락장 락다운(🚨 미 증시 패닉 폭락장 (S&P500 -3.13% 급락 — 신규매수 차단), -15점) | 20일선 상회 추세 지지(+2.7%, +5점) | 중기 정배열(MA20≥MA60) | RSI 59.2 상승추세 안정 구간(+4점) | 미국 20일 신고가 추세돌파 조건 미충족(-6점) | RS 상대강도(+8.8%p, +5점)] 정량 진입 필수 요건(정배열·ATR상한·돌파/눌림엔진·과열·실적·거시레짐) 미충족으로 AI 호출을 생략하고 안전 관망 처리했습니다. (미국 30선 실시간 퀀트 스크리너 선발 종목(1주 $411 이하)입니다. (중기정배열(MA20≥MA60) · 정배열 상승추세(+2.5% · RSI 58.5)))",
+      "rationale": "[실시간 5대 팩트: 🚨 거시 폭락장 락다운(🚨 미 증시 패닉 폭락장 (S&P500 -3.08% 급락 — 신규매수 차단), -15점) | 20일선 상회 추세 지지(+2.7%, +5점) | 중기 정배열(MA20≥MA60) | RSI 59.2 상승추세 안정 구간(+4점) | 미국 20일 신고가 추세돌파 조건 미충족(-6점) | RS 상대강도(+8.8%p, +5점)] 정량 진입 필수 요건(정배열·ATR상한·돌파/눌림엔진·과열·실적·거시레짐) 미충족으로 AI 호출을 생략하고 안전 관망 처리했습니다. (미국 30선 실시간 퀀트 스크리너 선발 종목(1주 $411 이하)입니다. (중기정배열(MA20≥MA60) · 정배열 상승추세(+2.5% · RSI 58.5)))",
       "action_tip": "미국 종목은 MA20≥MA60 + 직전 20일 고점 돌파 + 거래량 110%↑ + RSI 50~72 확인 시에만 진입합니다.",
-      "checked_at": "2026-12-11 06:49:49",
+      "checked_at": "2026-12-11 07:01:56",
       "ai_models": [
         {
           "name": "QuantGuard-1",
@@ -1865,7 +1865,7 @@
         "quote_source": "yahoo_chart",
         "quote_asof": "2026-12-11 06:00:02",
         "quote_from_cache": true,
-        "quote_cache_age_sec": 18.4,
+        "quote_cache_age_sec": 20.0,
         "quote_is_stale_fallback": false,
         "tech_cache_age_sec": 0.0,
         "ai_cache_hit": false,
@@ -1879,7 +1879,7 @@
         "disp_ma20_pct": 2.68,
         "rsi": 59.2,
         "atr_pct": 1.93,
-        "vol_ratio_pct": 92.1,
+        "vol_ratio_pct": 95.6,
         "candle_desc": "음봉",
         "drop_from_high_pct": -0.52,
         "prev3_min_chg": -1.5,
@@ -1891,17 +1891,17 @@
         "kr_deadcat_risk": false,
         "kr_high_atr_block": false,
         "kr_engine_miss": false,
-        "regime_label": "🚨 미 증시 패닉 폭락장 (S&P500 -3.13% 급락 — 신규매수 차단)",
+        "regime_label": "🚨 미 증시 패닉 폭락장 (S&P500 -3.08% 급락 — 신규매수 차단)",
         "buy_allowed": false,
         "flow_str": "",
         "news_status": "OK",
         "news_sources": [
-          "google_us_rss"
+          "yahoo_us_rss"
         ],
         "news_headlines": [
-          "RTX (RTX) Stock Sinks As Market Gains: Here's Why - Yahoo Finance",
-          "This missile maker's stock has fallen on expected U.S. military spending cuts, but its bac",
-          "$1000 Invested In RTX 5 Years Ago Would Be Worth This Much Today - Benzinga"
+          "Is Boeing Stock Really Cheaper Than RTX? - Yahoo Finance",
+          "RTX's Raytheon completes $53 million expansion of Massachusetts radar manufacturing facili",
+          "Is Trending Stock RTX Corporation (RTX) a Buy Now? - Yahoo Finance"
         ],
         "q_score": 45,
         "ai_score": 45,
@@ -1912,7 +1912,7 @@
         "req_buy_threshold": 174,
         "audit_status": "HOLD_US_WAIT_BREAKOUT",
         "consensus": "2:0 정량필터 관망",
-        "timing_notes": "🚨 거시 폭락장 락다운(🚨 미 증시 패닉 폭락장 (S&P500 -3.13% 급락 — 신규매수 차단), -15점) | 20일선 상회 추세 지지(+2.7%, +5점) | 중기 정배열(MA20≥MA60) | RSI 59.2 상승추세 안정 구간(+4점) | 미국 20일 신고가 추세돌파 조건 미충족(-6점) | RS 상대강도(+8.8%p, +5점)"
+        "timing_notes": "🚨 거시 폭락장 락다운(🚨 미 증시 패닉 폭락장 (S&P500 -3.08% 급락 — 신규매수 차단), -15점) | 20일선 상회 추세 지지(+2.7%, +5점) | 중기 정배열(MA20≥MA60) | RSI 59.2 상승추세 안정 구간(+4점) | 미국 20일 신고가 추세돌파 조건 미충족(-6점) | RS 상대강도(+8.8%p, +5점)"
       },
       "quant_factors": {
         "ma20": 199.37,
@@ -1923,7 +1923,7 @@
         "rsi": 59.2,
         "breakout_10d": false,
         "breakout_20d": false,
-        "vol_ratio_pct": 92.0,
+        "vol_ratio_pct": 96.0,
         "candle_desc": "음봉",
         "wick_penalty": false,
         "flow_short": "미국장 (미제공)",
@@ -1967,7 +1967,7 @@
       "breakout_20d": false,
       "ret_20d_pct": 3.61,
       "rs_alpha_pct": 10.7,
-      "vol_ratio_pct": 89.0,
+      "vol_ratio_pct": 95.0,
       "kr_breakout_valid": false,
       "kr_pullback_valid": false,
       "kr_engine_miss": false,
@@ -1987,9 +1987,9 @@
       "badge": "⏸️ 미국 20일 돌파 대기 · 관망",
       "audit_status": "HOLD_US_WAIT_BREAKOUT",
       "audit_badge": "⏸️ 미국 20일 추세돌파 미확인(고점·거래량·RSI 50~72 조건 대기) ➔ 돌파 확인 후 진입",
-      "rationale": "[실시간 5대 팩트: 🚨 거시 폭락장 락다운(🚨 미 증시 패닉 폭락장 (S&P500 -3.13% 급락 — 신규매수 차단), -15점) | 20일선 상회 추세 지지(+0.6%, +5점) | 중기 정배열(MA20≥MA60) | RSI 59.0 상승추세 안정 구간(+4점) | 미국 20일 신고가 추세돌파 조건 미충족(-6점) | RS 상대강도(+10.7%p, +5점)] 정량 진입 필수 요건(정배열·ATR상한·돌파/눌림엔진·과열·실적·거시레짐) 미충족으로 AI 호출을 생략하고 안전 관망 처리했습니다. (미국 30선 실시간 퀀트 스크리너 선발 종목(1주 $411 이하)입니다. (중기정배열(MA20≥MA60) · 20일 돌파 임박 정배열(+0.7% · RSI 59.5)))",
+      "rationale": "[실시간 5대 팩트: 🚨 거시 폭락장 락다운(🚨 미 증시 패닉 폭락장 (S&P500 -3.08% 급락 — 신규매수 차단), -15점) | 20일선 상회 추세 지지(+0.6%, +5점) | 중기 정배열(MA20≥MA60) | RSI 59.0 상승추세 안정 구간(+4점) | 미국 20일 신고가 추세돌파 조건 미충족(-6점) | RS 상대강도(+10.7%p, +5점)] 정량 진입 필수 요건(정배열·ATR상한·돌파/눌림엔진·과열·실적·거시레짐) 미충족으로 AI 호출을 생략하고 안전 관망 처리했습니다. (미국 30선 실시간 퀀트 스크리너 선발 종목(1주 $411 이하)입니다. (중기정배열(MA20≥MA60) · 20일 돌파 임박 정배열(+0.7% · RSI 59.5)))",
       "action_tip": "미국 종목은 MA20≥MA60 + 직전 20일 고점 돌파 + 거래량 110%↑ + RSI 50~72 확인 시에만 진입합니다.",
-      "checked_at": "2026-12-11 06:49:45",
+      "checked_at": "2026-12-11 07:01:51",
       "ai_models": [
         {
           "name": "QuantGuard-1",
@@ -2033,7 +2033,7 @@
         "disp_ma20_pct": 0.64,
         "rsi": 59.0,
         "atr_pct": 1.46,
-        "vol_ratio_pct": 89.0,
+        "vol_ratio_pct": 95.3,
         "candle_desc": "음봉",
         "drop_from_high_pct": -1.45,
         "prev3_min_chg": -0.31,
@@ -2045,7 +2045,7 @@
         "kr_deadcat_risk": false,
         "kr_high_atr_block": false,
         "kr_engine_miss": false,
-        "regime_label": "🚨 미 증시 패닉 폭락장 (S&P500 -3.13% 급락 — 신규매수 차단)",
+        "regime_label": "🚨 미 증시 패닉 폭락장 (S&P500 -3.08% 급락 — 신규매수 차단)",
         "buy_allowed": false,
         "flow_str": "",
         "news_status": "OK",
@@ -2054,8 +2054,8 @@
         ],
         "news_headlines": [
           "Procter & Gamble (PG) Stock May Trade At A Discount As It Gains 30% - Yahoo Finance",
-          "PG vs. CL: Which Consumer Staples Stock Has the Competitive Edge? - Nasdaq",
-          "Procter & Gamble (PG): Pricing Power Is Intact, but Margins Are Under Pressure - Yahoo Fin"
+          "The Procter & Gamble Company (PG) Stock Price, News, Quote & History - Yahoo! Finance Cana",
+          "PG vs. CL: Which Consumer Staples Stock Has the Competitive Edge? - Nasdaq"
         ],
         "q_score": 45,
         "ai_score": 41,
@@ -2066,7 +2066,7 @@
         "req_buy_threshold": 174,
         "audit_status": "HOLD_US_WAIT_BREAKOUT",
         "consensus": "2:0 정량필터 관망",
-        "timing_notes": "🚨 거시 폭락장 락다운(🚨 미 증시 패닉 폭락장 (S&P500 -3.13% 급락 — 신규매수 차단), -15점) | 20일선 상회 추세 지지(+0.6%, +5점) | 중기 정배열(MA20≥MA60) | RSI 59.0 상승추세 안정 구간(+4점) | 미국 20일 신고가 추세돌파 조건 미충족(-6점) | RS 상대강도(+10.7%p, +5점)"
+        "timing_notes": "🚨 거시 폭락장 락다운(🚨 미 증시 패닉 폭락장 (S&P500 -3.08% 급락 — 신규매수 차단), -15점) | 20일선 상회 추세 지지(+0.6%, +5점) | 중기 정배열(MA20≥MA60) | RSI 59.0 상승추세 안정 구간(+4점) | 미국 20일 신고가 추세돌파 조건 미충족(-6점) | RS 상대강도(+10.7%p, +5점)"
       },
       "quant_factors": {
         "ma20": 172.63,
@@ -2077,7 +2077,7 @@
         "rsi": 59.0,
         "breakout_10d": false,
         "breakout_20d": false,
-        "vol_ratio_pct": 89.0,
+        "vol_ratio_pct": 95.0,
         "candle_desc": "음봉",
         "wick_penalty": false,
         "flow_short": "미국장 (미제공)",
@@ -2143,7 +2143,7 @@
       "audit_badge": "🛡️ 중기 역배열(MA20<MA60) 하방 추세 ➔ 바닥잡기 매수 차단",
       "rationale": "[실시간 5대 팩트: 거시 시장 강세장(☀️ 정상·강세장 (직전 거래일 마감 기준 코스피200 +2.04%, 20일선 상회 — 표준 매수기준 적용) [매크로 보강: VIX 공포(26.2/+26.5% +5점)], +3점) | 20일선 상회 추세 지지(+3.2%, +5점) | 🚨 중기 역배열(MA20<MA60 하락추세, -10점) | 윗꼬리 매도 저항(-4점) | RSI 49.7 중립 | 외인·기관 동반 순매도 이탈(-8점)] 정량 진입 필수 요건(정배열·ATR상한·돌파/눌림엔진·과열·실적·거시레짐) 미충족으로 AI 호출을 생략하고 안전 관망 처리했습니다. (탄탄한 북미 실적과 로보틱스·배당 매력을 갖춘 국내 대표 수출 대형 우량주입니다.)",
       "action_tip": "20일선이 60일선 아래에 있는 중기 하락 추세이므로 정배열 전환 전까지 신규 매수를 보류하세요.",
-      "checked_at": "2026-12-11 06:49:39",
+      "checked_at": "2026-12-11 07:01:45",
       "ai_models": [
         {
           "name": "QuantGuard-1",
@@ -2164,7 +2164,7 @@
       "ai_fatal_risk": false,
       "dart_risk": false,
       "dart_status": "NO_FILINGS",
-      "dart_checked_at": 1796939379.6486015,
+      "dart_checked_at": 1796940105.4794912,
       "quote_is_stale_fallback": false,
       "quote_source": "naver_realtime",
       "quote_asof": "2026-12-10T20:00:00+09:00",
@@ -2173,7 +2173,7 @@
         "quote_source": "naver_realtime",
         "quote_asof": "2026-12-10T20:00:00+09:00",
         "quote_from_cache": true,
-        "quote_cache_age_sec": 0.5,
+        "quote_cache_age_sec": 0.4,
         "quote_is_stale_fallback": false,
         "tech_cache_age_sec": 0.0,
         "ai_cache_hit": false,
@@ -2207,9 +2207,9 @@
           "naver_kr_news"
         ],
         "news_headlines": [
+          "[비즈&amp;플러스] 전차 대신 AI 로봇 전면에‥새벽 배송 맞대결",
           "기아 직원들 40만원 선물 받는다니 “우린 왜 안 주냐”…현대차 노조...",
-          "&quot;삼성 휴머노이드 손가락 부품 공급사는?&quot;…로봇 테마주 '불기둥' [종...",
-          "중국 2026년 자동차 수출 1000만대 돌파"
+          "'삼성 로봇 공개도 안 했는데'…벌써 주가 들썩이는 회사들 [종목+]"
         ],
         "q_score": 40,
         "ai_score": 40,
@@ -2248,7 +2248,7 @@
         "news_risk_tag": "",
         "dart_risk": false,
         "dart_status": "NO_FILINGS",
-        "dart_checked_at": 1796939379.6486015,
+        "dart_checked_at": 1796940105.4794912,
         "earn_imminent": false,
         "earn_dday": null,
         "chasing_risk": false
@@ -2297,7 +2297,7 @@
       "audit_badge": "🛡️ 중기 역배열(MA20<MA60) 하방 추세 ➔ 바닥잡기 매수 차단",
       "rationale": "[실시간 5대 팩트: 거시 시장 강세장(☀️ 정상·강세장 (직전 거래일 마감 기준 코스피200 +2.04%, 20일선 상회 — 표준 매수기준 적용) [매크로 보강: VIX 공포(26.2/+26.5% +5점)], +3점) | 20일선 상회 추세 지지(+17.1%, +5점) | 🚨 중기 역배열(MA20<MA60 하락추세, -10점) | 윗꼬리 매도 저항(-4점) | RSI 57.1 중립 | ⚠️ 단기 급등(+4.53%) 숨고르기 필요(-8점) | 🚨 20일선 이격 과열(+17.1% > +10.0%, -12점) | 🚨 최근 급등락(데드캣 바운스) 이력으로 눌림목(엔진B) 제외 | 메이저 수급 유입(+4점)] 정량 진입 필수 요건(정배열·ATR상한·돌파/눌림엔진·과열·실적·거시레짐) 미충족으로 AI 호출을 생략하고 안전 관망 처리했습니다. (북미 데이터센터·전력망 증설 사이클 수혜가 이어지는 국내 대표 성장 주도주입니다.)",
       "action_tip": "20일선이 60일선 아래에 있는 중기 하락 추세이므로 정배열 전환 전까지 신규 매수를 보류하세요.",
-      "checked_at": "2026-12-11 06:49:41",
+      "checked_at": "2026-12-11 07:01:46",
       "ai_models": [
         {
           "name": "QuantGuard-1",
@@ -2318,7 +2318,7 @@
       "ai_fatal_risk": false,
       "dart_risk": false,
       "dart_status": "NO_FILINGS",
-      "dart_checked_at": 1796939381.0029538,
+      "dart_checked_at": 1796940106.8964694,
       "quote_is_stale_fallback": false,
       "quote_source": "naver_realtime",
       "quote_asof": "2026-12-10T20:00:00+09:00",
@@ -2327,7 +2327,7 @@
         "quote_source": "naver_realtime",
         "quote_asof": "2026-12-10T20:00:00+09:00",
         "quote_from_cache": true,
-        "quote_cache_age_sec": 0.5,
+        "quote_cache_age_sec": 0.4,
         "quote_is_stale_fallback": false,
         "tech_cache_age_sec": 0.0,
         "ai_cache_hit": false,
@@ -2402,7 +2402,7 @@
         "news_risk_tag": "",
         "dart_risk": false,
         "dart_status": "NO_FILINGS",
-        "dart_checked_at": 1796939381.0029538,
+        "dart_checked_at": 1796940106.8964694,
         "earn_imminent": false,
         "earn_dday": null,
         "chasing_risk": true
@@ -2449,9 +2449,9 @@
       "badge": "🛡️ 중기 역배열(MA20<MA60) · 관망",
       "audit_status": "HOLD_DOWNTREND_MA60",
       "audit_badge": "🛡️ 중기 역배열(MA20<MA60) 하방 추세 ➔ 바닥잡기 매수 차단",
-      "rationale": "[실시간 5대 팩트: 🚨 거시 폭락장 락다운(🚨 미 증시 패닉 폭락장 (S&P500 -3.13% 급락 — 신규매수 차단), -15점) | 20일선 역배열 하회(-3.3%, -8점) | 🚨 중기 역배열(MA20<MA60 하락추세, -10점) | 🚨 거래량 실종(43%) 가짜 반등 위험(-10점) | RSI 37.5 눌림목이나 역배열 주의(+2점) | ETF LP 유동성공급 수급 중립(0점)] 정량 진입 필수 요건(정배열·ATR상한·돌파/눌림엔진·과열·실적·거시레짐) 미충족으로 AI 호출을 생략하고 안전 관망 처리했습니다. (원화로 환전수수료·매도거래세 없이 미국 빅테크 TOP7에 분산 투자하는 국내 상장 대표 ETF입니다.)",
+      "rationale": "[실시간 5대 팩트: 🚨 거시 폭락장 락다운(🚨 미 증시 패닉 폭락장 (S&P500 -3.08% 급락 — 신규매수 차단), -15점) | 20일선 역배열 하회(-3.3%, -8점) | 🚨 중기 역배열(MA20<MA60 하락추세, -10점) | 🚨 거래량 실종(43%) 가짜 반등 위험(-10점) | RSI 37.5 눌림목이나 역배열 주의(+2점) | ETF LP 유동성공급 수급 중립(0점)] 정량 진입 필수 요건(정배열·ATR상한·돌파/눌림엔진·과열·실적·거시레짐) 미충족으로 AI 호출을 생략하고 안전 관망 처리했습니다. (원화로 환전수수료·매도거래세 없이 미국 빅테크 TOP7에 분산 투자하는 국내 상장 대표 ETF입니다.)",
       "action_tip": "20일선이 60일선 아래에 있는 중기 하락 추세이므로 정배열 전환 전까지 신규 매수를 보류하세요.",
-      "checked_at": "2026-12-11 06:49:43",
+      "checked_at": "2026-12-11 07:01:49",
       "ai_models": [
         {
           "name": "QuantGuard-1",
@@ -2472,7 +2472,7 @@
       "ai_fatal_risk": false,
       "dart_risk": false,
       "dart_status": "ETF_EXEMPT",
-      "dart_checked_at": 1796939383.0909417,
+      "dart_checked_at": 1796940109.4775379,
       "quote_is_stale_fallback": false,
       "quote_source": "naver_realtime",
       "quote_asof": "2026-12-10T15:30:00+09:00",
@@ -2481,7 +2481,7 @@
         "quote_source": "naver_realtime",
         "quote_asof": "2026-12-10T15:30:00+09:00",
         "quote_from_cache": true,
-        "quote_cache_age_sec": 0.4,
+        "quote_cache_age_sec": 0.5,
         "quote_is_stale_fallback": false,
         "tech_cache_age_sec": 0.0,
         "ai_cache_hit": false,
@@ -2507,7 +2507,7 @@
         "kr_deadcat_risk": false,
         "kr_high_atr_block": false,
         "kr_engine_miss": false,
-        "regime_label": "🚨 미 증시 패닉 폭락장 (S&P500 -3.13% 급락 — 신규매수 차단)",
+        "regime_label": "🚨 미 증시 패닉 폭락장 (S&P500 -3.08% 급락 — 신규매수 차단)",
         "buy_allowed": false,
         "flow_str": "최근(12-10) 순매수: 외인 -1,999주, 기관 -9,196주 (개인 +12,573주) | [5일누적: 외인 -810주, 기관 +10,932주]",
         "news_status": "OK",
@@ -2528,7 +2528,7 @@
         "req_buy_threshold": 174,
         "audit_status": "HOLD_DOWNTREND_MA60",
         "consensus": "2:0 정량필터 관망",
-        "timing_notes": "🚨 거시 폭락장 락다운(🚨 미 증시 패닉 폭락장 (S&P500 -3.13% 급락 — 신규매수 차단), -15점) | 20일선 역배열 하회(-3.3%, -8점) | 🚨 중기 역배열(MA20<MA60 하락추세, -10점) | 🚨 거래량 실종(43%) 가짜 반등 위험(-10점) | RSI 37.5 눌림목이나 역배열 주의(+2점) | ETF LP 유동성공급 수급 중립(0점)"
+        "timing_notes": "🚨 거시 폭락장 락다운(🚨 미 증시 패닉 폭락장 (S&P500 -3.08% 급락 — 신규매수 차단), -15점) | 20일선 역배열 하회(-3.3%, -8점) | 🚨 중기 역배열(MA20<MA60 하락추세, -10점) | 🚨 거래량 실종(43%) 가짜 반등 위험(-10점) | RSI 37.5 눌림목이나 역배열 주의(+2점) | ETF LP 유동성공급 수급 중립(0점)"
       },
       "quant_factors": {
         "ma20": 21665.0,
@@ -2556,7 +2556,7 @@
         "news_risk_tag": "",
         "dart_risk": false,
         "dart_status": "ETF_EXEMPT",
-        "dart_checked_at": 1796939383.0909417,
+        "dart_checked_at": 1796940109.4775379,
         "earn_imminent": false,
         "earn_dday": null,
         "chasing_risk": false
@@ -2603,9 +2603,9 @@
       "badge": "🛡️ 중기 역배열(MA20<MA60) · 관망",
       "audit_status": "HOLD_DOWNTREND_MA60",
       "audit_badge": "🛡️ 중기 역배열(MA20<MA60) 하방 추세 ➔ 바닥잡기 매수 차단",
-      "rationale": "[실시간 5대 팩트: 🚨 거시 폭락장 락다운(🚨 미 증시 패닉 폭락장 (S&P500 -3.13% 급락 — 신규매수 차단), -15점) | 20일선 역배열 하회(-2.0%, -8점) | 🚨 중기 역배열(MA20<MA60 하락추세, -10점) | RSI 35.8 눌림목이나 역배열 주의(+2점) | ETF LP 유동성공급 수급 중립(0점)] 정량 진입 필수 요건(정배열·ATR상한·돌파/눌림엔진·과열·실적·거시레짐) 미충족으로 AI 호출을 생략하고 안전 관망 처리했습니다. (원화로 미국 S&P500 대표 500대 우량기업에 분산 투자하는 국내 상장 대표 지수 ETF입니다.)",
+      "rationale": "[실시간 5대 팩트: 🚨 거시 폭락장 락다운(🚨 미 증시 패닉 폭락장 (S&P500 -3.08% 급락 — 신규매수 차단), -15점) | 20일선 역배열 하회(-2.0%, -8점) | 🚨 중기 역배열(MA20<MA60 하락추세, -10점) | RSI 35.8 눌림목이나 역배열 주의(+2점) | ETF LP 유동성공급 수급 중립(0점)] 정량 진입 필수 요건(정배열·ATR상한·돌파/눌림엔진·과열·실적·거시레짐) 미충족으로 AI 호출을 생략하고 안전 관망 처리했습니다. (원화로 미국 S&P500 대표 500대 우량기업에 분산 투자하는 국내 상장 대표 지수 ETF입니다.)",
       "action_tip": "20일선이 60일선 아래에 있는 중기 하락 추세이므로 정배열 전환 전까지 신규 매수를 보류하세요.",
-      "checked_at": "2026-12-11 06:49:44",
+      "checked_at": "2026-12-11 07:01:50",
       "ai_models": [
         {
           "name": "QuantGuard-1",
@@ -2626,7 +2626,7 @@
       "ai_fatal_risk": false,
       "dart_risk": false,
       "dart_status": "ETF_EXEMPT",
-      "dart_checked_at": 1796939384.1340785,
+      "dart_checked_at": 1796940110.6015627,
       "quote_is_stale_fallback": false,
       "quote_source": "naver_realtime",
       "quote_asof": "2026-12-10T15:30:00+09:00",
@@ -2635,7 +2635,7 @@
         "quote_source": "naver_realtime",
         "quote_asof": "2026-12-10T15:30:00+09:00",
         "quote_from_cache": true,
-        "quote_cache_age_sec": 0.4,
+        "quote_cache_age_sec": 0.5,
         "quote_is_stale_fallback": false,
         "tech_cache_age_sec": 0.0,
         "ai_cache_hit": false,
@@ -2661,7 +2661,7 @@
         "kr_deadcat_risk": false,
         "kr_high_atr_block": false,
         "kr_engine_miss": false,
-        "regime_label": "🚨 미 증시 패닉 폭락장 (S&P500 -3.13% 급락 — 신규매수 차단)",
+        "regime_label": "🚨 미 증시 패닉 폭락장 (S&P500 -3.08% 급락 — 신규매수 차단)",
         "buy_allowed": false,
         "flow_str": "최근(12-10) 순매수: 외인 -35,971주, 기관 -554,307주 (개인 +580,114주) | [5일누적: 외인 -272,622주, 기관 -2,688,806주]",
         "news_status": "OK",
@@ -2682,7 +2682,7 @@
         "req_buy_threshold": 174,
         "audit_status": "HOLD_DOWNTREND_MA60",
         "consensus": "2:0 정량필터 관망",
-        "timing_notes": "🚨 거시 폭락장 락다운(🚨 미 증시 패닉 폭락장 (S&P500 -3.13% 급락 — 신규매수 차단), -15점) | 20일선 역배열 하회(-2.0%, -8점) | 🚨 중기 역배열(MA20<MA60 하락추세, -10점) | RSI 35.8 눌림목이나 역배열 주의(+2점) | ETF LP 유동성공급 수급 중립(0점)"
+        "timing_notes": "🚨 거시 폭락장 락다운(🚨 미 증시 패닉 폭락장 (S&P500 -3.08% 급락 — 신규매수 차단), -15점) | 20일선 역배열 하회(-2.0%, -8점) | 🚨 중기 역배열(MA20<MA60 하락추세, -10점) | RSI 35.8 눌림목이나 역배열 주의(+2점) | ETF LP 유동성공급 수급 중립(0점)"
       },
       "quant_factors": {
         "ma20": 24110.0,
@@ -2710,7 +2710,7 @@
         "news_risk_tag": "",
         "dart_risk": false,
         "dart_status": "ETF_EXEMPT",
-        "dart_checked_at": 1796939384.1340785,
+        "dart_checked_at": 1796940110.6015627,
         "earn_imminent": false,
         "earn_dday": null,
         "chasing_risk": false
@@ -2757,9 +2757,9 @@
       "badge": "⏸️ 미국 20일 돌파 대기 · 관망",
       "audit_status": "HOLD_US_WAIT_BREAKOUT",
       "audit_badge": "⏸️ 미국 20일 추세돌파 미확인(고점·거래량·RSI 50~72 조건 대기) ➔ 돌파 확인 후 진입",
-      "rationale": "[실시간 5대 팩트: 🚨 거시 폭락장 락다운(🚨 미 증시 패닉 폭락장 (S&P500 -3.13% 급락 — 신규매수 차단), -15점) | 20일선 역배열 하회(-2.8%, -8점) | 중기 정배열(MA20≥MA60) | 윗꼬리 매도 저항(-4점) | RSI 42.8 중립 | 미국 20일 신고가 추세돌파 조건 미충족(-6점)] 정량 진입 필수 요건(정배열·ATR상한·돌파/눌림엔진·과열·실적·거시레짐) 미충족으로 AI 호출을 생략하고 안전 관망 처리했습니다. (미국 30선 실시간 퀀트 스크리너 선발 종목(1주 $411 이하)입니다. (중기정배열(MA20≥MA60) · 추세 하회/역배열 대기(-2.5%)))",
+      "rationale": "[실시간 5대 팩트: 🚨 거시 폭락장 락다운(🚨 미 증시 패닉 폭락장 (S&P500 -3.08% 급락 — 신규매수 차단), -15점) | 20일선 역배열 하회(-2.8%, -8점) | 중기 정배열(MA20≥MA60) | 윗꼬리 매도 저항(-4점) | RSI 42.8 중립 | 미국 20일 신고가 추세돌파 조건 미충족(-6점)] 정량 진입 필수 요건(정배열·ATR상한·돌파/눌림엔진·과열·실적·거시레짐) 미충족으로 AI 호출을 생략하고 안전 관망 처리했습니다. (미국 30선 실시간 퀀트 스크리너 선발 종목(1주 $411 이하)입니다. (중기정배열(MA20≥MA60) · 추세 하회/역배열 대기(-2.5%)))",
       "action_tip": "미국 종목은 MA20≥MA60 + 직전 20일 고점 돌파 + 거래량 110%↑ + RSI 50~72 확인 시에만 진입합니다.",
-      "checked_at": "2026-12-11 06:49:50",
+      "checked_at": "2026-12-11 07:01:58",
       "ai_models": [
         {
           "name": "QuantGuard-1",
@@ -2803,7 +2803,7 @@
         "disp_ma20_pct": -2.77,
         "rsi": 42.8,
         "atr_pct": 2.2,
-        "vol_ratio_pct": 92.7,
+        "vol_ratio_pct": 93.0,
         "candle_desc": "음봉",
         "drop_from_high_pct": -2.94,
         "prev3_min_chg": -0.5,
@@ -2815,7 +2815,7 @@
         "kr_deadcat_risk": false,
         "kr_high_atr_block": false,
         "kr_engine_miss": false,
-        "regime_label": "🚨 미 증시 패닉 폭락장 (S&P500 -3.13% 급락 — 신규매수 차단)",
+        "regime_label": "🚨 미 증시 패닉 폭락장 (S&P500 -3.08% 급락 — 신규매수 차단)",
         "buy_allowed": false,
         "flow_str": "",
         "news_status": "OK",
@@ -2836,7 +2836,7 @@
         "req_buy_threshold": 174,
         "audit_status": "HOLD_US_WAIT_BREAKOUT",
         "consensus": "2:0 정량필터 관망",
-        "timing_notes": "🚨 거시 폭락장 락다운(🚨 미 증시 패닉 폭락장 (S&P500 -3.13% 급락 — 신규매수 차단), -15점) | 20일선 역배열 하회(-2.8%, -8점) | 중기 정배열(MA20≥MA60) | 윗꼬리 매도 저항(-4점) | RSI 42.8 중립 | 미국 20일 신고가 추세돌파 조건 미충족(-6점)"
+        "timing_notes": "🚨 거시 폭락장 락다운(🚨 미 증시 패닉 폭락장 (S&P500 -3.08% 급락 — 신규매수 차단), -15점) | 20일선 역배열 하회(-2.8%, -8점) | 중기 정배열(MA20≥MA60) | 윗꼬리 매도 저항(-4점) | RSI 42.8 중립 | 미국 20일 신고가 추세돌파 조건 미충족(-6점)"
       },
       "quant_factors": {
         "ma20": 351.17,
@@ -2891,7 +2891,7 @@
       "breakout_20d": false,
       "ret_20d_pct": -6.12,
       "rs_alpha_pct": 1.0,
-      "vol_ratio_pct": 78.0,
+      "vol_ratio_pct": 81.0,
       "kr_breakout_valid": false,
       "kr_pullback_valid": false,
       "kr_engine_miss": false,
@@ -2911,9 +2911,9 @@
       "badge": "⏸️ 미국 20일 돌파 대기 · 관망",
       "audit_status": "HOLD_US_WAIT_BREAKOUT",
       "audit_badge": "⏸️ 미국 20일 추세돌파 미확인(고점·거래량·RSI 50~72 조건 대기) ➔ 돌파 확인 후 진입",
-      "rationale": "[실시간 5대 팩트: 🚨 거시 폭락장 락다운(🚨 미 증시 패닉 폭락장 (S&P500 -3.13% 급락 — 신규매수 차단), -15점) | 20일선 역배열 하회(-2.9%, -8점) | 중기 정배열(MA20≥MA60) | 윗꼬리 매도 저항(-4점) | RSI 44.5 중립 | 미국 20일 신고가 추세돌파 조건 미충족(-6점)] 정량 진입 필수 요건(정배열·ATR상한·돌파/눌림엔진·과열·실적·거시레짐) 미충족으로 AI 호출을 생략하고 안전 관망 처리했습니다. (미국 30선 실시간 퀀트 스크리너 선발 종목(1주 $411 이하)입니다. (중기정배열(MA20≥MA60) · 추세 하회/역배열 대기(-2.9%) · ⚠️ 긴 윗꼬리 음봉(+1.5%)))",
+      "rationale": "[실시간 5대 팩트: 🚨 거시 폭락장 락다운(🚨 미 증시 패닉 폭락장 (S&P500 -3.08% 급락 — 신규매수 차단), -15점) | 20일선 역배열 하회(-2.9%, -8점) | 중기 정배열(MA20≥MA60) | 윗꼬리 매도 저항(-4점) | RSI 44.5 중립 | 미국 20일 신고가 추세돌파 조건 미충족(-6점)] 정량 진입 필수 요건(정배열·ATR상한·돌파/눌림엔진·과열·실적·거시레짐) 미충족으로 AI 호출을 생략하고 안전 관망 처리했습니다. (미국 30선 실시간 퀀트 스크리너 선발 종목(1주 $411 이하)입니다. (중기정배열(MA20≥MA60) · 추세 하회/역배열 대기(-2.9%) · ⚠️ 긴 윗꼬리 음봉(+1.5%)))",
       "action_tip": "미국 종목은 MA20≥MA60 + 직전 20일 고점 돌파 + 거래량 110%↑ + RSI 50~72 확인 시에만 진입합니다.",
-      "checked_at": "2026-12-11 06:49:51",
+      "checked_at": "2026-12-11 07:01:59",
       "ai_models": [
         {
           "name": "QuantGuard-1",
@@ -2943,13 +2943,13 @@
         "quote_source": "yahoo_chart",
         "quote_asof": "2026-12-11 06:00:00",
         "quote_from_cache": true,
-        "quote_cache_age_sec": 0.3,
+        "quote_cache_age_sec": 0.4,
         "quote_is_stale_fallback": false,
         "tech_cache_age_sec": 0.0,
         "ai_cache_hit": false,
         "ai_cache_age_sec": null,
         "cur_price": 249.89,
-        "open_price": 254.78,
+        "open_price": 254.77,
         "high_price": 258.53,
         "change_pct": -2.97,
         "ma20": 257.35,
@@ -2957,7 +2957,7 @@
         "disp_ma20_pct": -2.9,
         "rsi": 44.5,
         "atr_pct": 3.59,
-        "vol_ratio_pct": 78.1,
+        "vol_ratio_pct": 81.1,
         "candle_desc": "음봉",
         "drop_from_high_pct": -3.34,
         "prev3_min_chg": -0.72,
@@ -2969,7 +2969,7 @@
         "kr_deadcat_risk": false,
         "kr_high_atr_block": false,
         "kr_engine_miss": false,
-        "regime_label": "🚨 미 증시 패닉 폭락장 (S&P500 -3.13% 급락 — 신규매수 차단)",
+        "regime_label": "🚨 미 증시 패닉 폭락장 (S&P500 -3.08% 급락 — 신규매수 차단)",
         "buy_allowed": false,
         "flow_str": "",
         "news_status": "OK",
@@ -2990,7 +2990,7 @@
         "req_buy_threshold": 174,
         "audit_status": "HOLD_US_WAIT_BREAKOUT",
         "consensus": "2:0 정량필터 관망",
-        "timing_notes": "🚨 거시 폭락장 락다운(🚨 미 증시 패닉 폭락장 (S&P500 -3.13% 급락 — 신규매수 차단), -15점) | 20일선 역배열 하회(-2.9%, -8점) | 중기 정배열(MA20≥MA60) | 윗꼬리 매도 저항(-4점) | RSI 44.5 중립 | 미국 20일 신고가 추세돌파 조건 미충족(-6점)"
+        "timing_notes": "🚨 거시 폭락장 락다운(🚨 미 증시 패닉 폭락장 (S&P500 -3.08% 급락 — 신규매수 차단), -15점) | 20일선 역배열 하회(-2.9%, -8점) | 중기 정배열(MA20≥MA60) | 윗꼬리 매도 저항(-4점) | RSI 44.5 중립 | 미국 20일 신고가 추세돌파 조건 미충족(-6점)"
       },
       "quant_factors": {
         "ma20": 257.35,
@@ -3001,7 +3001,7 @@
         "rsi": 44.5,
         "breakout_10d": false,
         "breakout_20d": false,
-        "vol_ratio_pct": 78.0,
+        "vol_ratio_pct": 81.0,
         "candle_desc": "음봉",
         "wick_penalty": false,
         "flow_short": "미국장 (미제공)",
@@ -3045,7 +3045,7 @@
       "breakout_20d": false,
       "ret_20d_pct": -6.53,
       "rs_alpha_pct": 0.6,
-      "vol_ratio_pct": 173.0,
+      "vol_ratio_pct": 183.0,
       "kr_breakout_valid": false,
       "kr_pullback_valid": false,
       "kr_engine_miss": false,
@@ -3065,9 +3065,9 @@
       "badge": "🛡️ 중기 역배열(MA20<MA60) · 관망",
       "audit_status": "HOLD_DOWNTREND_MA60",
       "audit_badge": "🛡️ 중기 역배열(MA20<MA60) 하방 추세 ➔ 바닥잡기 매수 차단",
-      "rationale": "[실시간 5대 팩트: 🚨 거시 폭락장 락다운(🚨 미 증시 패닉 폭락장 (S&P500 -3.13% 급락 — 신규매수 차단), -15점) | 20일선 역배열 하회(-1.4%, -8점) | 🚨 중기 역배열(MA20<MA60 하락추세, -10점) | 윗꼬리 매도 저항(-4점) | RSI 48.4 중립 | 미국 20일 신고가 추세돌파 조건 미충족(-6점)] 정량 진입 필수 요건(정배열·ATR상한·돌파/눌림엔진·과열·실적·거시레짐) 미충족으로 AI 호출을 생략하고 안전 관망 처리했습니다. (미국 30선 실시간 퀀트 스크리너 선발 종목(1주 $411 이하)입니다. (⚠️ 중기역배열(MA20<MA60) · 추세 하회/역배열 대기(-1.1%) · 거래량 활발(194%) · ⚠️ 윗꼬리 저항(+6.7%)))",
+      "rationale": "[실시간 5대 팩트: 🚨 거시 폭락장 락다운(🚨 미 증시 패닉 폭락장 (S&P500 -3.08% 급락 — 신규매수 차단), -15점) | 20일선 역배열 하회(-1.4%, -8점) | 🚨 중기 역배열(MA20<MA60 하락추세, -10점) | 윗꼬리 매도 저항(-4점) | RSI 48.4 중립 | 미국 20일 신고가 추세돌파 조건 미충족(-6점)] 정량 진입 필수 요건(정배열·ATR상한·돌파/눌림엔진·과열·실적·거시레짐) 미충족으로 AI 호출을 생략하고 안전 관망 처리했습니다. (미국 30선 실시간 퀀트 스크리너 선발 종목(1주 $411 이하)입니다. (⚠️ 중기역배열(MA20<MA60) · 추세 하회/역배열 대기(-1.1%) · 거래량 활발(194%) · ⚠️ 윗꼬리 저항(+6.7%)))",
       "action_tip": "20일선이 60일선 아래에 있는 중기 하락 추세이므로 정배열 전환 전까지 신규 매수를 보류하세요.",
-      "checked_at": "2026-12-11 06:49:53",
+      "checked_at": "2026-12-11 07:02:01",
       "ai_models": [
         {
           "name": "QuantGuard-1",
@@ -3097,13 +3097,13 @@
         "quote_source": "yahoo_chart",
         "quote_asof": "2026-12-11 06:00:01",
         "quote_from_cache": true,
-        "quote_cache_age_sec": 0.5,
+        "quote_cache_age_sec": 0.4,
         "quote_is_stale_fallback": false,
         "tech_cache_age_sec": 0.0,
         "ai_cache_hit": false,
         "ai_cache_age_sec": null,
         "cur_price": 322.66,
-        "open_price": 323.96,
+        "open_price": 323.92,
         "high_price": 345.7,
         "change_pct": 1.99,
         "ma20": 327.42,
@@ -3111,7 +3111,7 @@
         "disp_ma20_pct": -1.45,
         "rsi": 48.4,
         "atr_pct": 6.01,
-        "vol_ratio_pct": 173.2,
+        "vol_ratio_pct": 182.6,
         "candle_desc": "음봉",
         "drop_from_high_pct": -6.66,
         "prev3_min_chg": -2.19,
@@ -3123,7 +3123,7 @@
         "kr_deadcat_risk": false,
         "kr_high_atr_block": false,
         "kr_engine_miss": false,
-        "regime_label": "🚨 미 증시 패닉 폭락장 (S&P500 -3.13% 급락 — 신규매수 차단)",
+        "regime_label": "🚨 미 증시 패닉 폭락장 (S&P500 -3.08% 급락 — 신규매수 차단)",
         "buy_allowed": false,
         "flow_str": "",
         "news_status": "OK",
@@ -3132,8 +3132,8 @@
         ],
         "news_headlines": [
           "Broadcom Tops Q4 Targets, Continues Quickening Growth Streak - Investor's Business Daily",
-          "Stock Market Today: Dow Jones, S&P 500 Futures Fall Ahead of CPI Report — AVGO, ADBE, MTN ",
-          "Broadcom Inc. (AVGO) Stock Forecasts - Yahoo Finance"
+          "Broadcom Inc. (AVGO) Stock Forecasts - Yahoo Finance",
+          "Rep. John McGuire Buys Broadcom Stock, Buying Up To $15,000 Of AVGO - Benzinga"
         ],
         "q_score": 40,
         "ai_score": 40,
@@ -3144,7 +3144,7 @@
         "req_buy_threshold": 174,
         "audit_status": "HOLD_DOWNTREND_MA60",
         "consensus": "2:0 정량필터 관망",
-        "timing_notes": "🚨 거시 폭락장 락다운(🚨 미 증시 패닉 폭락장 (S&P500 -3.13% 급락 — 신규매수 차단), -15점) | 20일선 역배열 하회(-1.4%, -8점) | 🚨 중기 역배열(MA20<MA60 하락추세, -10점) | 윗꼬리 매도 저항(-4점) | RSI 48.4 중립 | 미국 20일 신고가 추세돌파 조건 미충족(-6점)"
+        "timing_notes": "🚨 거시 폭락장 락다운(🚨 미 증시 패닉 폭락장 (S&P500 -3.08% 급락 — 신규매수 차단), -15점) | 20일선 역배열 하회(-1.4%, -8점) | 🚨 중기 역배열(MA20<MA60 하락추세, -10점) | 윗꼬리 매도 저항(-4점) | RSI 48.4 중립 | 미국 20일 신고가 추세돌파 조건 미충족(-6점)"
       },
       "quant_factors": {
         "ma20": 327.42,
@@ -3155,7 +3155,7 @@
         "rsi": 48.4,
         "breakout_10d": false,
         "breakout_20d": false,
-        "vol_ratio_pct": 173.0,
+        "vol_ratio_pct": 183.0,
         "candle_desc": "음봉",
         "wick_penalty": false,
         "flow_short": "미국장 (미제공)",
@@ -3199,7 +3199,7 @@
       "breakout_20d": false,
       "ret_20d_pct": -7.43,
       "rs_alpha_pct": -0.3,
-      "vol_ratio_pct": 129.0,
+      "vol_ratio_pct": 130.0,
       "kr_breakout_valid": false,
       "kr_pullback_valid": false,
       "kr_engine_miss": false,
@@ -3219,7 +3219,7 @@
       "badge": "🚨 중대 악재(기업 스캔들) · 매수 차단",
       "audit_status": "HOLD_EVENT_RISK",
       "audit_badge": "🚨 중대 악재 감지(기업 스캔들) ➔ 매수 전면 차단",
-      "rationale": "[실시간 5대 팩트: 🚨 거시 폭락장 락다운(🚨 미 증시 패닉 폭락장 (S&P500 -3.13% 급락 — 신규매수 차단), -15점) | 20일선 역배열 하회(-3.4%, -8점) | 🚨 중기 역배열(MA20<MA60 하락추세, -10점) | 윗꼬리 매도 저항(-4점) | RSI 35.5 눌림목이나 역배열 주의(+2점) | 미국 20일 신고가 추세돌파 조건 미충족(-6점) | 🚨 중대악재 감지(기업 스캔들, -12점)] ETF는 현재 하락 추세와 저조한 RSI로 매도 압력이 지속되고 있으나, 직접적인 치명적 리스크는 없으며 단기적인 호재도 확인되지 않아 중립적인 상황입니다. (단가 부담 없이 온주 단위로 미국 500대 우량기업 전반을 분할 적립할 수 있는 대표 지수 ETF입니다.)",
+      "rationale": "[실시간 5대 팩트: 🚨 거시 폭락장 락다운(🚨 미 증시 패닉 폭락장 (S&P500 -3.08% 급락 — 신규매수 차단), -15점) | 20일선 역배열 하회(-3.4%, -8점) | 🚨 중기 역배열(MA20<MA60 하락추세, -10점) | 윗꼬리 매도 저항(-4점) | RSI 35.5 눌림목이나 역배열 주의(+2점) | 미국 20일 신고가 추세돌파 조건 미충족(-6점) | 🚨 중대악재 감지(기업 스캔들, -12점)] ETF는 현재 하락 추세와 저조한 RSI로 매도 압력이 지속되고 있으나, 직접적인 치명적 리스크는 없으며 단기적인 호재도 확인되지 않아 중립적인 상황입니다. (단가 부담 없이 온주 단위로 미국 500대 우량기업 전반을 분할 적립할 수 있는 대표 지수 ETF입니다.)",
       "action_tip": "기업 고유 악재/오버행/지배구조 리스크 헤드라인이 감지되어 신규 매수를 전면 차단합니다.",
       "checked_at": "2026-12-11 05:35:59",
       "ai_models": [
@@ -3255,11 +3255,11 @@
         "quote_source": "yahoo_chart",
         "quote_asof": "2026-12-11 06:00:00",
         "quote_from_cache": true,
-        "quote_cache_age_sec": 0.4,
+        "quote_cache_age_sec": 0.3,
         "quote_is_stale_fallback": false,
         "tech_cache_age_sec": 0.0,
         "ai_cache_hit": true,
-        "ai_cache_age_sec": 4430.4,
+        "ai_cache_age_sec": 5158.8,
         "cur_price": 82.78,
         "open_price": 84.51,
         "high_price": 85.39,
@@ -3269,7 +3269,7 @@
         "disp_ma20_pct": -3.38,
         "rsi": 35.5,
         "atr_pct": 2.07,
-        "vol_ratio_pct": 129.0,
+        "vol_ratio_pct": 129.8,
         "candle_desc": "음봉",
         "drop_from_high_pct": -3.06,
         "prev3_min_chg": -0.95,
@@ -3281,7 +3281,7 @@
         "kr_deadcat_risk": false,
         "kr_high_atr_block": false,
         "kr_engine_miss": false,
-        "regime_label": "🚨 미 증시 패닉 폭락장 (S&P500 -3.13% 급락 — 신규매수 차단)",
+        "regime_label": "🚨 미 증시 패닉 폭락장 (S&P500 -3.08% 급락 — 신규매수 차단)",
         "buy_allowed": false,
         "flow_str": "",
         "news_status": "OK",
@@ -3302,7 +3302,7 @@
         "req_buy_threshold": 174,
         "audit_status": "HOLD_EVENT_RISK",
         "consensus": "중대악재 매수차단",
-        "timing_notes": "🚨 거시 폭락장 락다운(🚨 미 증시 패닉 폭락장 (S&P500 -3.13% 급락 — 신규매수 차단), -15점) | 20일선 역배열 하회(-3.4%, -8점) | 🚨 중기 역배열(MA20<MA60 하락추세, -10점) | 윗꼬리 매도 저항(-4점) | RSI 35.5 눌림목이나 역배열 주의(+2점) | 미국 20일 신고가 추세돌파 조건 미충족(-6점) | 🚨 중대악재 감지(기업 스캔들, -12점)"
+        "timing_notes": "🚨 거시 폭락장 락다운(🚨 미 증시 패닉 폭락장 (S&P500 -3.08% 급락 — 신규매수 차단), -15점) | 20일선 역배열 하회(-3.4%, -8점) | 🚨 중기 역배열(MA20<MA60 하락추세, -10점) | 윗꼬리 매도 저항(-4점) | RSI 35.5 눌림목이나 역배열 주의(+2점) | 미국 20일 신고가 추세돌파 조건 미충족(-6점) | 🚨 중대악재 감지(기업 스캔들, -12점)"
       },
       "quant_factors": {
         "ma20": 85.68,
@@ -3313,7 +3313,7 @@
         "rsi": 35.5,
         "breakout_10d": false,
         "breakout_20d": false,
-        "vol_ratio_pct": 129.0,
+        "vol_ratio_pct": 130.0,
         "candle_desc": "음봉",
         "wick_penalty": false,
         "flow_short": "미국장 (미제공)",
@@ -3357,7 +3357,7 @@
       "breakout_20d": false,
       "ret_20d_pct": -8.35,
       "rs_alpha_pct": -1.3,
-      "vol_ratio_pct": 99.0,
+      "vol_ratio_pct": 105.0,
       "kr_breakout_valid": false,
       "kr_pullback_valid": false,
       "kr_engine_miss": false,
@@ -3377,9 +3377,9 @@
       "badge": "🛡️ 중기 역배열(MA20<MA60) · 관망",
       "audit_status": "HOLD_DOWNTREND_MA60",
       "audit_badge": "🛡️ 중기 역배열(MA20<MA60) 하방 추세 ➔ 바닥잡기 매수 차단",
-      "rationale": "[실시간 5대 팩트: 🚨 거시 폭락장 락다운(🚨 미 증시 패닉 폭락장 (S&P500 -3.13% 급락 — 신규매수 차단), -15점) | 20일선 역배열 하회(-3.2%, -8점) | 🚨 중기 역배열(MA20<MA60 하락추세, -10점) | 윗꼬리 매도 저항(-4점) | RSI 39.9 눌림목이나 역배열 주의(+2점) | 미국 20일 신고가 추세돌파 조건 미충족(-6점)] 정량 진입 필수 요건(정배열·ATR상한·돌파/눌림엔진·과열·실적·거시레짐) 미충족으로 AI 호출을 생략하고 안전 관망 처리했습니다. (엔비디아·애플·구글·마소 등 나스닥 핵심 빅테크 100종목을 저보수 온주로 담는 성장 지수 ETF입니다.)",
+      "rationale": "[실시간 5대 팩트: 🚨 거시 폭락장 락다운(🚨 미 증시 패닉 폭락장 (S&P500 -3.08% 급락 — 신규매수 차단), -15점) | 20일선 역배열 하회(-3.2%, -8점) | 🚨 중기 역배열(MA20<MA60 하락추세, -10점) | 윗꼬리 매도 저항(-4점) | RSI 39.9 눌림목이나 역배열 주의(+2점) | 미국 20일 신고가 추세돌파 조건 미충족(-6점)] 정량 진입 필수 요건(정배열·ATR상한·돌파/눌림엔진·과열·실적·거시레짐) 미충족으로 AI 호출을 생략하고 안전 관망 처리했습니다. (엔비디아·애플·구글·마소 등 나스닥 핵심 빅테크 100종목을 저보수 온주로 담는 성장 지수 ETF입니다.)",
       "action_tip": "20일선이 60일선 아래에 있는 중기 하락 추세이므로 정배열 전환 전까지 신규 매수를 보류하세요.",
-      "checked_at": "2026-12-11 06:49:55",
+      "checked_at": "2026-12-11 07:02:04",
       "ai_models": [
         {
           "name": "QuantGuard-1",
@@ -3409,13 +3409,13 @@
         "quote_source": "yahoo_chart",
         "quote_asof": "2026-12-11 06:00:00",
         "quote_from_cache": true,
-        "quote_cache_age_sec": 0.3,
+        "quote_cache_age_sec": 0.4,
         "quote_is_stale_fallback": false,
         "tech_cache_age_sec": 0.0,
         "ai_cache_hit": false,
         "ai_cache_age_sec": null,
         "cur_price": 260.51,
-        "open_price": 266.3,
+        "open_price": 266.24,
         "high_price": 270.71,
         "change_pct": -3.22,
         "ma20": 269.22,
@@ -3423,7 +3423,7 @@
         "disp_ma20_pct": -3.24,
         "rsi": 39.9,
         "atr_pct": 3.09,
-        "vol_ratio_pct": 98.7,
+        "vol_ratio_pct": 104.7,
         "candle_desc": "음봉",
         "drop_from_high_pct": -3.77,
         "prev3_min_chg": -1.58,
@@ -3435,17 +3435,17 @@
         "kr_deadcat_risk": false,
         "kr_high_atr_block": false,
         "kr_engine_miss": false,
-        "regime_label": "🚨 미 증시 패닉 폭락장 (S&P500 -3.13% 급락 — 신규매수 차단)",
+        "regime_label": "🚨 미 증시 패닉 폭락장 (S&P500 -3.08% 급락 — 신규매수 차단)",
         "buy_allowed": false,
         "flow_str": "",
         "news_status": "OK",
         "news_sources": [
-          "google_us_rss"
+          "yahoo_us_rss"
         ],
         "news_headlines": [
-          "Invesco NASDAQ 100 ETF (QQQM) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "QQQM270319P00275000 Interactive Stock Chart | QQQM Mar 2027 275.000 put Stock - Yahoo Fina",
-          "QQQM Dec 2026 390.000 call (QQQM261218C00390000) interactive stock chart - Yahoo Finance U"
+          "What Invesco NASDAQ 100 ETF (QQQM) Bought: Apple Leads on Wednesday - Yahoo Finance",
+          "Invesco NASDAQ 100 ETF (QQQM) Buys $73.7 Million More Apple on Nov. 24 - Yahoo Finance",
+          "The 3 Best Tech ETFs for New Investors - Yahoo Finance"
         ],
         "q_score": 40,
         "ai_score": 40,
@@ -3456,7 +3456,7 @@
         "req_buy_threshold": 174,
         "audit_status": "HOLD_DOWNTREND_MA60",
         "consensus": "2:0 정량필터 관망",
-        "timing_notes": "🚨 거시 폭락장 락다운(🚨 미 증시 패닉 폭락장 (S&P500 -3.13% 급락 — 신규매수 차단), -15점) | 20일선 역배열 하회(-3.2%, -8점) | 🚨 중기 역배열(MA20<MA60 하락추세, -10점) | 윗꼬리 매도 저항(-4점) | RSI 39.9 눌림목이나 역배열 주의(+2점) | 미국 20일 신고가 추세돌파 조건 미충족(-6점)"
+        "timing_notes": "🚨 거시 폭락장 락다운(🚨 미 증시 패닉 폭락장 (S&P500 -3.08% 급락 — 신규매수 차단), -15점) | 20일선 역배열 하회(-3.2%, -8점) | 🚨 중기 역배열(MA20<MA60 하락추세, -10점) | 윗꼬리 매도 저항(-4점) | RSI 39.9 눌림목이나 역배열 주의(+2점) | 미국 20일 신고가 추세돌파 조건 미충족(-6점)"
       },
       "quant_factors": {
         "ma20": 269.22,
@@ -3467,7 +3467,7 @@
         "rsi": 39.9,
         "breakout_10d": false,
         "breakout_20d": false,
-        "vol_ratio_pct": 99.0,
+        "vol_ratio_pct": 105.0,
         "candle_desc": "음봉",
         "wick_penalty": false,
         "flow_short": "미국장 (미제공)",
@@ -3511,7 +3511,7 @@
       "breakout_20d": false,
       "ret_20d_pct": -27.72,
       "rs_alpha_pct": -20.6,
-      "vol_ratio_pct": 69.0,
+      "vol_ratio_pct": 71.0,
       "kr_breakout_valid": false,
       "kr_pullback_valid": false,
       "kr_engine_miss": false,
@@ -3531,7 +3531,7 @@
       "badge": "🚨 중대 악재(당국 조사/수사) · 매수 차단",
       "audit_status": "HOLD_EVENT_RISK",
       "audit_badge": "🚨 중대 악재 감지(당국 조사/수사) ➔ 매수 전면 차단",
-      "rationale": "[실시간 5대 팩트: 🚨 거시 폭락장 락다운(🚨 미 증시 패닉 폭락장 (S&P500 -3.13% 급락 — 신규매수 차단), -15점) | 20일선 역배열 하회(-14.9%, -12점) | 🚨 중기 역배열(MA20<MA60 하락추세, -10점) | 윗꼬리 매도 저항(-4점) | RSI 31.0 눌림목이나 역배열 주의(+2점) | 미국 20일 신고가 추세돌파 조건 미충족(-6점) | 🚨 중대악재 감지(당국 조사/수사, -12점)] 거시 폭락장과 더불어 10-Q 보고서 관련 스캔들 및 불확실성이 잔존하여 단기 투자 심리가 위축되었습니다. 20일선 역배열 하회와 하방 압력이 커 주의가 필요합니다. (전 세계 AI 가속기 시장을 독점하는 대장주로, 과열 추격을 피하고 눌림목·상승추세 확인 시 분할 진입에 적합합니다.)",
+      "rationale": "[실시간 5대 팩트: 🚨 거시 폭락장 락다운(🚨 미 증시 패닉 폭락장 (S&P500 -3.08% 급락 — 신규매수 차단), -15점) | 20일선 역배열 하회(-14.9%, -12점) | 🚨 중기 역배열(MA20<MA60 하락추세, -10점) | 윗꼬리 매도 저항(-4점) | RSI 31.0 눌림목이나 역배열 주의(+2점) | 미국 20일 신고가 추세돌파 조건 미충족(-6점) | 🚨 중대악재 감지(당국 조사/수사, -12점)] 거시 폭락장과 더불어 10-Q 보고서 관련 스캔들 및 불확실성이 잔존하여 단기 투자 심리가 위축되었습니다. 20일선 역배열 하회와 하방 압력이 커 주의가 필요합니다. (전 세계 AI 가속기 시장을 독점하는 대장주로, 과열 추격을 피하고 눌림목·상승추세 확인 시 분할 진입에 적합합니다.)",
       "action_tip": "기업 고유 악재/오버행/지배구조 리스크 헤드라인이 감지되어 신규 매수를 전면 차단합니다.",
       "checked_at": "2026-12-11 05:36:07",
       "ai_models": [
@@ -3567,13 +3567,13 @@
         "quote_source": "yahoo_chart",
         "quote_asof": "2026-12-11 06:00:00",
         "quote_from_cache": true,
-        "quote_cache_age_sec": 0.3,
+        "quote_cache_age_sec": 0.4,
         "quote_is_stale_fallback": false,
         "tech_cache_age_sec": 0.0,
         "ai_cache_hit": true,
-        "ai_cache_age_sec": 4416.2,
+        "ai_cache_age_sec": 5145.7,
         "cur_price": 125.57,
-        "open_price": 130.77,
+        "open_price": 130.74,
         "high_price": 132.89,
         "change_pct": -5.46,
         "ma20": 147.64,
@@ -3581,7 +3581,7 @@
         "disp_ma20_pct": -14.95,
         "rsi": 31.0,
         "atr_pct": 8.81,
-        "vol_ratio_pct": 69.2,
+        "vol_ratio_pct": 71.2,
         "candle_desc": "음봉",
         "drop_from_high_pct": -5.51,
         "prev3_min_chg": -5.72,
@@ -3593,7 +3593,7 @@
         "kr_deadcat_risk": false,
         "kr_high_atr_block": false,
         "kr_engine_miss": false,
-        "regime_label": "🚨 미 증시 패닉 폭락장 (S&P500 -3.13% 급락 — 신규매수 차단)",
+        "regime_label": "🚨 미 증시 패닉 폭락장 (S&P500 -3.08% 급락 — 신규매수 차단)",
         "buy_allowed": false,
         "flow_str": "",
         "news_status": "OK",
@@ -3602,7 +3602,7 @@
         ],
         "news_headlines": [
           "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related t",
-          "Nvidia just put a giant warning label on its own stock - Yahoo Finance",
+          "Nvidia stock erases gains sparked by Jensen Huang’s surprise return - CNBC",
           "Prediction: These Will Be Nvidia's and Anthropic's Stock Prices by the End of 2027 (Hint: "
         ],
         "q_score": 40,
@@ -3614,7 +3614,7 @@
         "req_buy_threshold": 174,
         "audit_status": "HOLD_EVENT_RISK",
         "consensus": "중대악재 매수차단",
-        "timing_notes": "🚨 거시 폭락장 락다운(🚨 미 증시 패닉 폭락장 (S&P500 -3.13% 급락 — 신규매수 차단), -15점) | 20일선 역배열 하회(-14.9%, -12점) | 🚨 중기 역배열(MA20<MA60 하락추세, -10점) | 윗꼬리 매도 저항(-4점) | RSI 31.0 눌림목이나 역배열 주의(+2점) | 미국 20일 신고가 추세돌파 조건 미충족(-6점) | 🚨 중대악재 감지(당국 조사/수사, -12점)"
+        "timing_notes": "🚨 거시 폭락장 락다운(🚨 미 증시 패닉 폭락장 (S&P500 -3.08% 급락 — 신규매수 차단), -15점) | 20일선 역배열 하회(-14.9%, -12점) | 🚨 중기 역배열(MA20<MA60 하락추세, -10점) | 윗꼬리 매도 저항(-4점) | RSI 31.0 눌림목이나 역배열 주의(+2점) | 미국 20일 신고가 추세돌파 조건 미충족(-6점) | 🚨 중대악재 감지(당국 조사/수사, -12점)"
       },
       "quant_factors": {
         "ma20": 147.64,
@@ -3625,7 +3625,7 @@
         "rsi": 31.0,
         "breakout_10d": false,
         "breakout_20d": false,
-        "vol_ratio_pct": 69.0,
+        "vol_ratio_pct": 71.0,
         "candle_desc": "음봉",
         "wick_penalty": false,
         "flow_short": "미국장 (미제공)",
