@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-10 21:18:35",
+  "updated_at": "2026-12-10 21:24:19",
   "account_no": "17601069723",
   "battery": "61% (🔋 DISCHARGING)",
-  "tot_rate": 1.12,
+  "tot_rate": 1.1,
   "mkt_val_krw": 1541700,
   "tot_pchs_krw": 1498300,
   "pnl_krw": 43400,
-  "mkt_val_usd": 1142.55,
+  "mkt_val_usd": 1142.17,
   "tot_pchs_usd": 1137.09,
-  "pnl_usd": 5.46,
+  "pnl_usd": 5.08,
   "fx_rate": 1322.1,
   "realized_pnl": {
     "source": "toss_ledger",
@@ -26,18 +26,18 @@
     "win_count": 2,
     "loss_count": 6,
     "fx_rate": 1322.1,
-    "updated_at": "2026-12-10 21:18:33"
+    "updated_at": "2026-12-10 21:24:18"
   },
   "krw_cash": 6530558,
   "usd_cash": 1585.67,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-10T21:17:54+09:00"
+      "checked_at": "2026-12-10T21:24:10+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-10T21:17:54+09:00"
+      "checked_at": "2026-12-10T21:24:10+09:00"
     }
   },
   "holding_count": 8,
@@ -332,11 +332,11 @@
       "marketCountry": "US",
       "currency": "USD",
       "quantity": 1.0,
-      "lastPrice": 93.41,
+      "lastPrice": 93.03,
       "averagePurchasePrice": 92.77,
-      "profitLossRate": 0.68,
-      "profitLossAmount": 0.64,
-      "rsi": 52.4,
+      "profitLossRate": 0.28,
+      "profitLossAmount": 0.26,
+      "rsi": 51.1,
       "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
       "ai_decision": "홀딩 관망",
       "ai_score": 66,
@@ -369,22 +369,22 @@
       "auto_sell_protected": false,
       "manual_only_locked": false,
       "quant_factors": {
-        "ma20": 92.52,
+        "ma20": 92.5,
         "above_ma20": true,
-        "ma20_gap_pct": 1.0,
-        "ma60": 94.15,
+        "ma20_gap_pct": 0.6,
+        "ma60": 94.14,
         "ma20_above_ma60": false,
-        "rsi": 52.4,
+        "rsi": 51.1,
         "breakout_10d": false,
         "breakout_20d": false,
         "engine_status": "돌파 대기",
-        "atr_pct": 2.47,
+        "atr_pct": 2.5,
         "hard_stop_pct": -5.5,
         "target_tp_pct": 8.0,
         "vol_ratio_pct": 94.0,
         "candle_desc": "양봉 유지",
         "wick_penalty": false,
-        "rs_alpha_pct": 6.0,
+        "rs_alpha_pct": 5.5,
         "flow_short": "미국장 (미제공)",
         "quant_score": 64,
         "ai_catalyst_score": 2,
@@ -616,8 +616,8 @@
     "grade": "🟡 보통 (개선 권장)",
     "semi_ratio": 0.0,
     "kr_eval": 1541700.0,
-    "us_eval": 1142.55,
-    "growth_eval": 360.16,
+    "us_eval": 1142.17,
+    "growth_eval": 359.78,
     "div_eval": 279.84,
     "park_eval": 502.55,
     "diagnoses": [
@@ -4123,7 +4123,7 @@
   "market_stabilization_gate": {
     "symbol": "005930",
     "passed": false,
-    "vix": 21.4,
+    "vix": 21.56,
     "max_vix": 25.0,
     "vix_ok": true,
     "soxx_price": 135.55,
@@ -4230,7 +4230,7 @@
     "market_stabilization": {
       "symbol": "005930",
       "passed": false,
-      "vix": 21.4,
+      "vix": 21.56,
       "max_vix": 25.0,
       "vix_ok": true,
       "soxx_price": 135.55,
