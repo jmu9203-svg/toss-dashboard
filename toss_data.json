@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-11 07:26:06",
+  "updated_at": "2026-12-11 07:31:55",
   "account_no": "17601069723",
   "battery": "85% (⚡ NOT_CHARGING)",
-  "tot_rate": 0.94,
+  "tot_rate": 0.93,
   "mkt_val_krw": 1541700,
   "tot_pchs_krw": 1498300,
   "pnl_krw": 43400,
-  "mkt_val_usd": 1074.59,
+  "mkt_val_usd": 1074.51,
   "tot_pchs_usd": 1074.2,
-  "pnl_usd": 0.39,
+  "pnl_usd": 0.31,
   "fx_rate": 1332.0,
   "realized_pnl": {
     "source": "toss_ledger",
@@ -26,18 +26,18 @@
     "win_count": 2,
     "loss_count": 7,
     "fx_rate": 1332.0,
-    "updated_at": "2026-12-11 07:26:04"
+    "updated_at": "2026-12-11 07:31:54"
   },
   "krw_cash": 6430558,
   "usd_cash": 1646.44,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-11T07:25:30+09:00"
+      "checked_at": "2026-12-11T07:31:46+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-11T07:25:30+09:00"
+      "checked_at": "2026-12-11T07:31:46+09:00"
     }
   },
   "holding_count": 7,
@@ -403,10 +403,10 @@
       "marketCountry": "US",
       "currency": "USD",
       "quantity": 8.0,
-      "lastPrice": 34.36,
+      "lastPrice": 34.35,
       "averagePurchasePrice": 34.3043,
-      "profitLossRate": 0.16,
-      "profitLossAmount": 0.4456,
+      "profitLossRate": 0.13,
+      "profitLossAmount": 0.3656,
       "rsi": 40.0,
       "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
       "ai_decision": "홀딩 관망",
@@ -545,9 +545,9 @@
     "grade": "🟡 보통 (개선 권장)",
     "semi_ratio": 0.0,
     "kr_eval": 1541700.0,
-    "us_eval": 1074.59,
+    "us_eval": 1074.51,
     "growth_eval": 297.16,
-    "div_eval": 274.88,
+    "div_eval": 274.8,
     "park_eval": 502.55,
     "diagnoses": [
       "✅ 국내 섹터 분산 양호 (반도체 비중 0.0%)",
@@ -3725,7 +3725,7 @@
         "VIX 공포(26.2/+26.5% +5점)"
       ],
       "vix": 26.23,
-      "idx_change": -3.01
+      "idx_change": -2.96
     }
   },
   "recent_orders": [
