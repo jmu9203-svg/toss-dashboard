@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-12 06:31:50",
+  "updated_at": "2026-12-12 06:37:34",
   "account_no": "17601069723",
   "battery": "85% (⚡ NOT_CHARGING)",
-  "tot_rate": 0.21,
+  "tot_rate": 0.2,
   "mkt_val_krw": 3298200,
   "tot_pchs_krw": 3272300,
   "pnl_krw": 25900,
-  "mkt_val_usd": 981.43,
+  "mkt_val_usd": 981.22,
   "tot_pchs_usd": 981.43,
-  "pnl_usd": -0.0,
+  "pnl_usd": -0.21,
   "fx_rate": 1326.0,
   "realized_pnl": {
     "source": "toss_ledger",
@@ -26,18 +26,18 @@
     "win_count": 4,
     "loss_count": 8,
     "fx_rate": 1326.0,
-    "updated_at": "2026-12-12 06:31:49"
+    "updated_at": "2026-12-12 06:37:33"
   },
   "krw_cash": 4656310,
   "usd_cash": 1737.29,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-12T06:31:15+09:00"
+      "checked_at": "2026-12-12T06:37:25+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-12T06:31:16+09:00"
+      "checked_at": "2026-12-12T06:37:25+09:00"
     }
   },
   "holding_count": 7,
@@ -332,10 +332,10 @@
       "marketCountry": "US",
       "currency": "USD",
       "quantity": 1.0,
-      "lastPrice": 206.04,
+      "lastPrice": 205.83,
       "averagePurchasePrice": 203.9,
-      "profitLossRate": 1.04,
-      "profitLossAmount": 2.14,
+      "profitLossRate": 0.94,
+      "profitLossAmount": 1.93,
       "rsi": 61.2,
       "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
       "ai_decision": "홀딩 관망",
@@ -371,7 +371,7 @@
       "quant_factors": {
         "ma20": 199.76,
         "above_ma20": true,
-        "ma20_gap_pct": 3.1,
+        "ma20_gap_pct": 3.0,
         "ma60": 194.37,
         "ma20_above_ma60": true,
         "rsi": 61.2,
@@ -545,8 +545,8 @@
     "grade": "🟡 보통 (개선 권장)",
     "semi_ratio": 54.4,
     "kr_eval": 3298200.0,
-    "us_eval": 981.43,
-    "growth_eval": 206.04,
+    "us_eval": 981.22,
+    "growth_eval": 205.83,
     "div_eval": 272.64,
     "park_eval": 502.75,
     "diagnoses": [
@@ -3706,7 +3706,7 @@
       "cutoff_text": "매수 동결",
       "macro_stress_bonus": 0,
       "macro_stress_tags": [],
-      "vix": 23.3,
+      "vix": 23.25,
       "idx_change": -5.75
     },
     "us": {
@@ -3720,8 +3720,8 @@
       "cutoff_text": "80점",
       "macro_stress_bonus": 0,
       "macro_stress_tags": [],
-      "vix": 23.3,
-      "idx_change": 0.53
+      "vix": 23.25,
+      "idx_change": 0.49
     }
   },
   "recent_orders": [
