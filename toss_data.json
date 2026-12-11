@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 22:05:56",
+  "updated_at": "2026-12-11 22:11:47",
   "account_no": "17601069723",
   "battery": "85% (⚡ NOT_CHARGING)",
   "tot_rate": 0.19,
@@ -26,18 +26,18 @@
     "win_count": 4,
     "loss_count": 7,
     "fx_rate": 1325.8,
-    "updated_at": "2026-12-11 22:05:55"
+    "updated_at": "2026-12-11 22:11:46"
   },
   "krw_cash": 4656310,
   "usd_cash": 1646.44,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-11T22:05:17+09:00"
+      "checked_at": "2026-12-11T22:11:32+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-11T22:05:17+09:00"
+      "checked_at": "2026-12-11T22:11:33+09:00"
     }
   },
   "holding_count": 8,
@@ -384,7 +384,7 @@
         "vol_ratio_pct": 130.0,
         "candle_desc": "양봉 유지",
         "wick_penalty": false,
-        "rs_alpha_pct": 8.4,
+        "rs_alpha_pct": 8.1,
         "flow_short": "미국장 (미제공)",
         "quant_score": 64,
         "ai_catalyst_score": 1,
@@ -455,7 +455,7 @@
         "vol_ratio_pct": 96.0,
         "candle_desc": "양봉 유지",
         "wick_penalty": false,
-        "rs_alpha_pct": 10.7,
+        "rs_alpha_pct": 10.3,
         "flow_short": "미국장 (미제공)",
         "quant_score": 75,
         "ai_catalyst_score": 1,
@@ -526,7 +526,7 @@
         "vol_ratio_pct": 130.0,
         "candle_desc": "음봉 조정",
         "wick_penalty": false,
-        "rs_alpha_pct": 2.8,
+        "rs_alpha_pct": 2.5,
         "flow_short": "미국장 (미제공)",
         "quant_score": 52,
         "ai_catalyst_score": 1,
@@ -597,7 +597,7 @@
         "vol_ratio_pct": 99.0,
         "candle_desc": "양봉 유지",
         "wick_penalty": false,
-        "rs_alpha_pct": 7.4,
+        "rs_alpha_pct": 7.1,
         "flow_short": "미국장 (미제공)",
         "quant_score": 52,
         "ai_catalyst_score": 0,
@@ -4121,7 +4121,7 @@
   "market_stabilization_gate": {
     "symbol": "005930",
     "passed": false,
-    "vix": 25.77,
+    "vix": 25.79,
     "max_vix": 25.0,
     "vix_ok": false,
     "soxx_price": 128.74,
@@ -4137,13 +4137,13 @@
     "min_foreign_days": 2,
     "foreign_data_ok": true,
     "failed_reasons": [
-      "VIX 공포(25.77>25.0)",
+      "VIX 공포(25.79>25.0)",
       "SOXX 5일선 미회복(128.74<132.94)",
       "KR 레짐 락다운(🚨 패닉 폭락장 (당일 마감 기준 코스피200 -5.75% 급락 — 익일 정규장 신규매수 전면 차단))",
       "005930 5일선 미회복(179,500<184,180)",
       "외국인 0/2거래일"
     ],
-    "summary": "4중 장안정 미충족: VIX 공포(25.77>25.0), SOXX 5일선 미회복(128.74<132.94), KR 레짐 락다운(🚨 패닉 폭락장 (당일 마감 기준 코스피200 -5.75% 급락 — 익일 정규장 신규매수 전면 차단)), 005930 5일선 미회복(179,500<184,180), 외국인 0/2거래일"
+    "summary": "4중 장안정 미충족: VIX 공포(25.79>25.0), SOXX 5일선 미회복(128.74<132.94), KR 레짐 락다운(🚨 패닉 폭락장 (당일 마감 기준 코스피200 -5.75% 급락 — 익일 정규장 신규매수 전면 차단)), 005930 5일선 미회복(179,500<184,180), 외국인 0/2거래일"
   },
   "master_plan": {
     "schema_version": "3.1.0",
@@ -4231,7 +4231,7 @@
     "market_stabilization": {
       "symbol": "005930",
       "passed": false,
-      "vix": 25.77,
+      "vix": 25.79,
       "max_vix": 25.0,
       "vix_ok": false,
       "soxx_price": 128.74,
@@ -4247,13 +4247,13 @@
       "min_foreign_days": 2,
       "foreign_data_ok": true,
       "failed_reasons": [
-        "VIX 공포(25.77>25.0)",
+        "VIX 공포(25.79>25.0)",
         "SOXX 5일선 미회복(128.74<132.94)",
         "KR 레짐 락다운(🚨 패닉 폭락장 (당일 마감 기준 코스피200 -5.75% 급락 — 익일 정규장 신규매수 전면 차단))",
         "005930 5일선 미회복(179,500<184,180)",
         "외국인 0/2거래일"
       ],
-      "summary": "4중 장안정 미충족: VIX 공포(25.77>25.0), SOXX 5일선 미회복(128.74<132.94), KR 레짐 락다운(🚨 패닉 폭락장 (당일 마감 기준 코스피200 -5.75% 급락 — 익일 정규장 신규매수 전면 차단)), 005930 5일선 미회복(179,500<184,180), 외국인 0/2거래일"
+      "summary": "4중 장안정 미충족: VIX 공포(25.79>25.0), SOXX 5일선 미회복(128.74<132.94), KR 레짐 락다운(🚨 패닉 폭락장 (당일 마감 기준 코스피200 -5.75% 급락 — 익일 정규장 신규매수 전면 차단)), 005930 5일선 미회복(179,500<184,180), 외국인 0/2거래일"
     },
     "manual_only_tickers": [
       "000660",
