@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-12 07:31:45",
+  "updated_at": "2026-12-12 07:37:29",
   "account_no": "17601069723",
   "battery": "85% (⚡ NOT_CHARGING)",
-  "tot_rate": 0.23,
+  "tot_rate": 0.21,
   "mkt_val_krw": 3298200,
   "tot_pchs_krw": 3272300,
   "pnl_krw": 25900,
-  "mkt_val_usd": 982.13,
+  "mkt_val_usd": 981.59,
   "tot_pchs_usd": 981.43,
-  "pnl_usd": 0.7,
+  "pnl_usd": 0.16,
   "fx_rate": 1327.0,
   "realized_pnl": {
     "source": "toss_ledger",
@@ -26,18 +26,18 @@
     "win_count": 4,
     "loss_count": 8,
     "fx_rate": 1327.0,
-    "updated_at": "2026-12-12 07:31:44"
+    "updated_at": "2026-12-12 07:37:28"
   },
   "krw_cash": 4656310,
   "usd_cash": 1737.29,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-12T07:31:05+09:00"
+      "checked_at": "2026-12-12T07:37:20+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-12T07:31:05+09:00"
+      "checked_at": "2026-12-12T07:37:20+09:00"
     }
   },
   "holding_count": 7,
@@ -332,10 +332,10 @@
       "marketCountry": "US",
       "currency": "USD",
       "quantity": 1.0,
-      "lastPrice": 206.5,
+      "lastPrice": 206.04,
       "averagePurchasePrice": 203.9,
-      "profitLossRate": 1.27,
-      "profitLossAmount": 2.6,
+      "profitLossRate": 1.04,
+      "profitLossAmount": 2.14,
       "rsi": 61.2,
       "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
       "ai_decision": "홀딩 관망",
@@ -371,7 +371,7 @@
       "quant_factors": {
         "ma20": 199.76,
         "above_ma20": true,
-        "ma20_gap_pct": 3.4,
+        "ma20_gap_pct": 3.1,
         "ma60": 194.37,
         "ma20_above_ma60": true,
         "rsi": 61.2,
@@ -403,10 +403,10 @@
       "marketCountry": "US",
       "currency": "USD",
       "quantity": 8.0,
-      "lastPrice": 34.11,
+      "lastPrice": 34.1,
       "averagePurchasePrice": 34.3043,
-      "profitLossRate": -0.56,
-      "profitLossAmount": -1.5544,
+      "profitLossRate": -0.59,
+      "profitLossAmount": -1.6344,
       "rsi": 37.0,
       "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
       "ai_decision": "홀딩 관망",
@@ -545,9 +545,9 @@
     "grade": "🟡 보통 (개선 권장)",
     "semi_ratio": 54.4,
     "kr_eval": 3298200.0,
-    "us_eval": 982.13,
-    "growth_eval": 206.5,
-    "div_eval": 272.88,
+    "us_eval": 981.59,
+    "growth_eval": 206.04,
+    "div_eval": 272.8,
     "park_eval": 502.75,
     "diagnoses": [
       "✅ 국내 섹터 분산 양호 (반도체 비중 54.4%)",
@@ -3717,7 +3717,7 @@
       "macro_stress_bonus": 0,
       "macro_stress_tags": [],
       "vix": 23.25,
-      "idx_change": 0.5
+      "idx_change": 0.45
     }
   },
   "recent_orders": [
