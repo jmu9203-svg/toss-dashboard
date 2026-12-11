@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-12 08:07:21",
+  "updated_at": "2026-12-12 08:13:17",
   "account_no": "17601069723",
   "battery": "85% (⚡ NOT_CHARGING)",
   "tot_rate": 0.23,
   "mkt_val_krw": 3298200,
   "tot_pchs_krw": 3272300,
   "pnl_krw": 25900,
-  "mkt_val_usd": 982.11,
+  "mkt_val_usd": 982.27,
   "tot_pchs_usd": 981.43,
-  "pnl_usd": 0.68,
+  "pnl_usd": 0.84,
   "fx_rate": 1327.0,
   "realized_pnl": {
     "source": "toss_ledger",
@@ -26,18 +26,18 @@
     "win_count": 4,
     "loss_count": 8,
     "fx_rate": 1327.0,
-    "updated_at": "2026-12-12 08:07:20"
+    "updated_at": "2026-12-12 08:13:16"
   },
   "krw_cash": 4656310,
   "usd_cash": 1737.29,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-12T08:06:46+09:00"
+      "checked_at": "2026-12-12T08:12:56+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-12T08:06:46+09:00"
+      "checked_at": "2026-12-12T08:12:56+09:00"
     }
   },
   "holding_count": 7,
@@ -199,20 +199,20 @@
       "ai_decision": "홀딩 관망",
       "ai_score": 60,
       "ai_action_tip": "🔒 사용자 수동전용 잠금 종목(+1.18%) — 봇 자동매수·자동매도·손절 완전 제외 (토스 앱 직접 운용)",
-      "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 -2점)] [🔒 수동전용 잠금 작동] 삼성전자(005930)은(는) 대표님 수동 운용 전용 종목으로 잠금 설정되어 현재 수익률(+1.18%)과 무관하게 봇이 자동 추매·익절·손절 등 일절 개입하지 않습니다.",
-      "checked_at": "2026-12-12 04:10:12",
+      "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] [🔒 수동전용 잠금 작동] 삼성전자(005930)은(는) 대표님 수동 운용 전용 종목으로 잠금 설정되어 현재 수익률(+1.18%)과 무관하게 봇이 자동 추매·익절·손절 등 일절 개입하지 않습니다.",
+      "checked_at": "2026-12-12 08:12:59",
       "decision_engine": "QUANT_DECIDES",
       "quant_score": 31,
-      "ai_catalyst_score": -2,
+      "ai_catalyst_score": 0,
       "ai_fatal_risk": false,
       "ai_models": [
         {
           "provider": "Google",
           "model": "Gemini 3.5",
-          "score": 69,
+          "score": 78,
           "decision": "통과",
           "fatal_risk": false,
-          "catalyst_score": -2
+          "catalyst_score": 1
         },
         {
           "provider": "Groq",
@@ -223,7 +223,7 @@
           "catalyst_score": -1
         }
       ],
-      "consensus": "2사 AI 리스크 통과 (촉매 -2점)",
+      "consensus": "2사 AI 리스크 통과 (촉매 +0점)",
       "auto_sell_protected": true,
       "manual_only_locked": true,
       "quant_factors": {
@@ -245,7 +245,7 @@
         "rs_alpha_pct": -8.8,
         "flow_short": "외 -581.3만 · 기 -118.8만",
         "quant_score": 31,
-        "ai_catalyst_score": -2,
+        "ai_catalyst_score": 0,
         "ai_fatal_risk": false,
         "dart_risk": false,
         "earn_imminent": false,
@@ -271,7 +271,7 @@
       "ai_score": 64,
       "ai_action_tip": "현재 24주 보유 중으로 1주 추매 시 평단 인하 폭이 -0.13%(24,700원→24,668원)에 불과하고 이미 충분한 수량을 보유하고 있으므로, 원화 예수금(4,656,310원)을 아끼고 홀딩 관망하세요.",
       "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] [5단계 퀀트 전략 — 섹터 편중 & 물타기 실효성 가드레일 작동] 최근 단기 조정(최근 5거래일 +2.8%)으로 Wilder 14일 RSI(57.5)가 조정 구간에 진입했으나, 이미 24주를 보유 중이어서 원화 예수금으로 1주를 더 사더라도 평단가 인하 효과가 -0.13%로 미미하며, 단일 종목 과다 편중 리스크가 있어 현금 보존 또는 타 업종(금융·배당주) 분산이 훨씬 유리합니다.",
-      "checked_at": "2026-12-12 04:10:18",
+      "checked_at": "2026-12-12 08:13:05",
       "decision_engine": "QUANT_DECIDES",
       "quant_score": 70,
       "ai_catalyst_score": 2,
@@ -403,10 +403,10 @@
       "marketCountry": "US",
       "currency": "USD",
       "quantity": 8.0,
-      "lastPrice": 34.12,
+      "lastPrice": 34.14,
       "averagePurchasePrice": 34.3043,
-      "profitLossRate": -0.53,
-      "profitLossAmount": -1.4744,
+      "profitLossRate": -0.47,
+      "profitLossAmount": -1.3144,
       "rsi": 37.0,
       "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
       "ai_decision": "홀딩 관망",
@@ -442,7 +442,7 @@
       "quant_factors": {
         "ma20": 35.13,
         "above_ma20": false,
-        "ma20_gap_pct": -2.9,
+        "ma20_gap_pct": -2.8,
         "ma60": 34.55,
         "ma20_above_ma60": true,
         "rsi": 37.0,
@@ -545,9 +545,9 @@
     "grade": "🟡 보통 (개선 권장)",
     "semi_ratio": 54.4,
     "kr_eval": 3298200.0,
-    "us_eval": 982.11,
+    "us_eval": 982.27,
     "growth_eval": 206.4,
-    "div_eval": 272.96,
+    "div_eval": 273.12,
     "park_eval": 502.75,
     "diagnoses": [
       "✅ 국내 섹터 분산 양호 (반도체 비중 54.4%)",
@@ -3717,7 +3717,7 @@
       "macro_stress_bonus": 0,
       "macro_stress_tags": [],
       "vix": 23.25,
-      "idx_change": 0.59
+      "idx_change": 0.62
     }
   },
   "recent_orders": [
