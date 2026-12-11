@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 06:55:50",
+  "updated_at": "2026-12-12 07:01:45",
   "account_no": "17601069723",
   "battery": "85% (⚡ NOT_CHARGING)",
   "tot_rate": 0.24,
@@ -9,7 +9,7 @@
   "mkt_val_usd": 982.44,
   "tot_pchs_usd": 981.43,
   "pnl_usd": 1.01,
-  "fx_rate": 1326.0,
+  "fx_rate": 1327.0,
   "realized_pnl": {
     "source": "toss_ledger",
     "baseline_set": true,
@@ -21,23 +21,23 @@
     "bot_usd": -8.03,
     "total_krw": -2038715,
     "total_usd": -8.03,
-    "total_krw_equiv": -2049363,
+    "total_krw_equiv": -2049371,
     "trade_count": 12,
     "win_count": 4,
     "loss_count": 8,
-    "fx_rate": 1326.0,
-    "updated_at": "2026-12-12 06:55:49"
+    "fx_rate": 1327.0,
+    "updated_at": "2026-12-12 07:01:44"
   },
   "krw_cash": 4656310,
   "usd_cash": 1737.29,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-12T06:55:16+09:00"
+      "checked_at": "2026-12-12T07:01:36+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-12T06:55:16+09:00"
+      "checked_at": "2026-12-12T07:01:36+09:00"
     }
   },
   "holding_count": 7,
@@ -523,7 +523,7 @@
         "atr_pct": 0.04,
         "hard_stop_pct": -4.5,
         "target_tp_pct": 6.0,
-        "vol_ratio_pct": 85.0,
+        "vol_ratio_pct": 86.0,
         "candle_desc": "양봉 유지",
         "wick_penalty": false,
         "rs_alpha_pct": 6.5,
