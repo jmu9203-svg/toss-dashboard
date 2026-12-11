@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-11 18:03:43",
+  "updated_at": "2026-12-11 18:09:30",
   "account_no": "17601069723",
   "battery": "65% (🔋 DISCHARGING)",
-  "tot_rate": -0.79,
+  "tot_rate": -0.8,
   "mkt_val_krw": 3251500,
   "tot_pchs_krw": 3272300,
   "pnl_krw": -20800,
-  "mkt_val_usd": 1074.2,
+  "mkt_val_usd": 1073.99,
   "tot_pchs_usd": 1074.2,
-  "pnl_usd": -0.0,
+  "pnl_usd": -0.21,
   "fx_rate": 1324.6,
   "realized_pnl": {
     "source": "toss_ledger",
@@ -26,18 +26,18 @@
     "win_count": 4,
     "loss_count": 7,
     "fx_rate": 1324.6,
-    "updated_at": "2026-12-11 18:03:42"
+    "updated_at": "2026-12-11 18:09:29"
   },
   "krw_cash": 4656310,
   "usd_cash": 1646.44,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-11T18:03:03+09:00"
+      "checked_at": "2026-12-11T18:09:21+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-11T18:03:03+09:00"
+      "checked_at": "2026-12-11T18:09:22+09:00"
     }
   },
   "holding_count": 8,
@@ -474,11 +474,11 @@
       "marketCountry": "US",
       "currency": "USD",
       "quantity": 8.0,
-      "lastPrice": 34.29,
+      "lastPrice": 34.27,
       "averagePurchasePrice": 34.3043,
-      "profitLossRate": -0.04,
-      "profitLossAmount": -0.1144,
-      "rsi": 39.4,
+      "profitLossRate": -0.09,
+      "profitLossAmount": -0.2744,
+      "rsi": 39.2,
       "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
       "ai_decision": "홀딩 관망",
       "ai_score": 55,
@@ -513,10 +513,10 @@
       "quant_factors": {
         "ma20": 35.14,
         "above_ma20": false,
-        "ma20_gap_pct": -2.4,
+        "ma20_gap_pct": -2.5,
         "ma60": 34.56,
         "ma20_above_ma60": true,
-        "rsi": 39.4,
+        "rsi": 39.2,
         "breakout_10d": false,
         "breakout_20d": false,
         "engine_status": "돌파 대기",
@@ -524,7 +524,7 @@
         "hard_stop_pct": -4.5,
         "target_tp_pct": 6.0,
         "vol_ratio_pct": 130.0,
-        "candle_desc": "양봉 유지",
+        "candle_desc": "음봉 조정",
         "wick_penalty": false,
         "rs_alpha_pct": 2.8,
         "flow_short": "미국장 (미제공)",
@@ -545,10 +545,10 @@
       "marketCountry": "US",
       "currency": "USD",
       "quantity": 5.0,
-      "lastPrice": 100.54,
+      "lastPrice": 100.53,
       "averagePurchasePrice": 100.62,
-      "profitLossRate": -0.07,
-      "profitLossAmount": -0.4,
+      "profitLossRate": -0.08,
+      "profitLossAmount": -0.45,
       "rsi": 48.6,
       "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
       "ai_decision": "홀딩 관망",
@@ -616,10 +616,10 @@
     "grade": "🟡 보통 (개선 권장)",
     "semi_ratio": 54.3,
     "kr_eval": 3251500.0,
-    "us_eval": 1074.2,
+    "us_eval": 1073.99,
     "growth_eval": 297.18,
-    "div_eval": 274.32,
-    "park_eval": 502.7,
+    "div_eval": 274.16,
+    "park_eval": 502.65,
     "diagnoses": [
       "✅ 국내 섹터 분산 양호 (반도체 비중 54.3%)",
       "✅ 미국 성장-배당 밸런스 유지 중"
@@ -4121,7 +4121,7 @@
   "market_stabilization_gate": {
     "symbol": "005930",
     "passed": false,
-    "vix": 27.11,
+    "vix": 27.29,
     "max_vix": 25.0,
     "vix_ok": false,
     "soxx_price": 128.74,
@@ -4129,21 +4129,21 @@
     "soxx_ok": false,
     "kr_regime_ok": false,
     "kr_regime_label": "🚨 패닉 폭락장 (당일 마감 기준 코스피200 -5.75% 급락 — 익일 정규장 신규매수 전면 차단)",
-    "stock_price": 176500.0,
-    "stock_ma5": 183580.0,
+    "stock_price": 176400.0,
+    "stock_ma5": 183560.0,
     "stock_ma5_ok": false,
     "foreign_ok": false,
     "foreign_streak_days": 0,
     "min_foreign_days": 2,
     "foreign_data_ok": true,
     "failed_reasons": [
-      "VIX 공포(27.11>25.0)",
+      "VIX 공포(27.29>25.0)",
       "SOXX 5일선 미회복(128.74<132.94)",
       "KR 레짐 락다운(🚨 패닉 폭락장 (당일 마감 기준 코스피200 -5.75% 급락 — 익일 정규장 신규매수 전면 차단))",
-      "005930 5일선 미회복(176,500<183,580)",
+      "005930 5일선 미회복(176,400<183,560)",
       "외국인 0/2거래일"
     ],
-    "summary": "4중 장안정 미충족: VIX 공포(27.11>25.0), SOXX 5일선 미회복(128.74<132.94), KR 레짐 락다운(🚨 패닉 폭락장 (당일 마감 기준 코스피200 -5.75% 급락 — 익일 정규장 신규매수 전면 차단)), 005930 5일선 미회복(176,500<183,580), 외국인 0/2거래일"
+    "summary": "4중 장안정 미충족: VIX 공포(27.29>25.0), SOXX 5일선 미회복(128.74<132.94), KR 레짐 락다운(🚨 패닉 폭락장 (당일 마감 기준 코스피200 -5.75% 급락 — 익일 정규장 신규매수 전면 차단)), 005930 5일선 미회복(176,400<183,560), 외국인 0/2거래일"
   },
   "master_plan": {
     "schema_version": "3.1.0",
@@ -4231,7 +4231,7 @@
     "market_stabilization": {
       "symbol": "005930",
       "passed": false,
-      "vix": 27.11,
+      "vix": 27.29,
       "max_vix": 25.0,
       "vix_ok": false,
       "soxx_price": 128.74,
@@ -4239,21 +4239,21 @@
       "soxx_ok": false,
       "kr_regime_ok": false,
       "kr_regime_label": "🚨 패닉 폭락장 (당일 마감 기준 코스피200 -5.75% 급락 — 익일 정규장 신규매수 전면 차단)",
-      "stock_price": 176500.0,
-      "stock_ma5": 183580.0,
+      "stock_price": 176400.0,
+      "stock_ma5": 183560.0,
       "stock_ma5_ok": false,
       "foreign_ok": false,
       "foreign_streak_days": 0,
       "min_foreign_days": 2,
       "foreign_data_ok": true,
       "failed_reasons": [
-        "VIX 공포(27.11>25.0)",
+        "VIX 공포(27.29>25.0)",
         "SOXX 5일선 미회복(128.74<132.94)",
         "KR 레짐 락다운(🚨 패닉 폭락장 (당일 마감 기준 코스피200 -5.75% 급락 — 익일 정규장 신규매수 전면 차단))",
-        "005930 5일선 미회복(176,500<183,580)",
+        "005930 5일선 미회복(176,400<183,560)",
         "외국인 0/2거래일"
       ],
-      "summary": "4중 장안정 미충족: VIX 공포(27.11>25.0), SOXX 5일선 미회복(128.74<132.94), KR 레짐 락다운(🚨 패닉 폭락장 (당일 마감 기준 코스피200 -5.75% 급락 — 익일 정규장 신규매수 전면 차단)), 005930 5일선 미회복(176,500<183,580), 외국인 0/2거래일"
+      "summary": "4중 장안정 미충족: VIX 공포(27.29>25.0), SOXX 5일선 미회복(128.74<132.94), KR 레짐 락다운(🚨 패닉 폭락장 (당일 마감 기준 코스피200 -5.75% 급락 — 익일 정규장 신규매수 전면 차단)), 005930 5일선 미회복(176,400<183,560), 외국인 0/2거래일"
     },
     "manual_only_tickers": [
       "000660",
