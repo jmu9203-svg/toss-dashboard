@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-15 08:07:53",
+  "updated_at": "2026-12-15 08:13:33",
   "account_no": "17601069723",
   "battery": "85% (⚡ NOT_CHARGING)",
-  "tot_rate": -1.52,
-  "mkt_val_krw": 4736850,
+  "tot_rate": -1.29,
+  "mkt_val_krw": 4750850,
   "tot_pchs_krw": 4820800,
-  "pnl_krw": -83950,
+  "pnl_krw": -69950,
   "mkt_val_usd": 977.59,
   "tot_pchs_usd": 981.43,
   "pnl_usd": -3.84,
@@ -26,18 +26,18 @@
     "win_count": 4,
     "loss_count": 10,
     "fx_rate": 1325.5,
-    "updated_at": "2026-12-15 08:07:52"
+    "updated_at": "2026-12-15 08:13:32"
   },
   "krw_cash": 3062082,
   "usd_cash": 1739.56,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-15T08:07:19+09:00"
+      "checked_at": "2026-12-15T08:13:26+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-15T08:07:20+09:00"
+      "checked_at": "2026-12-15T08:13:26+09:00"
     }
   },
   "holding_count": 6,
@@ -119,17 +119,17 @@
       "marketCountry": "KR",
       "currency": "KRW",
       "quantity": 20.0,
-      "lastPrice": 173200.0,
+      "lastPrice": 173900.0,
       "averagePurchasePrice": 178100.0,
-      "profitLossRate": -2.75,
-      "profitLossAmount": -98000.0,
-      "rsi": 38.4,
+      "profitLossRate": -2.35,
+      "profitLossAmount": -84000.0,
+      "rsi": 38.7,
       "investor_summary": "최근(12-14) 순매수: 외인 -6,759,622주, 기관 +2,083,390주 (개인 +4,500,193주) | [5일누적: 외인 -14,394,953주, 기관 -358,954주]",
       "ai_decision": "홀딩 관망",
       "ai_score": 60,
-      "ai_action_tip": "🔒 사용자 수동전용 잠금 종목(-2.75%) — 봇 자동매수·자동매도·손절 완전 제외 (토스 앱 직접 운용)",
-      "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] [🔒 수동전용 잠금 작동] 삼성전자(005930)은(는) 대표님 수동 운용 전용 종목으로 잠금 설정되어 현재 수익률(-2.75%)과 무관하게 봇이 자동 추매·익절·손절 등 일절 개입하지 않습니다.",
-      "checked_at": "2026-12-15 08:07:21",
+      "ai_action_tip": "🔒 사용자 수동전용 잠금 종목(-2.35%) — 봇 자동매수·자동매도·손절 완전 제외 (토스 앱 직접 운용)",
+      "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] [🔒 수동전용 잠금 작동] 삼성전자(005930)은(는) 대표님 수동 운용 전용 종목으로 잠금 설정되어 현재 수익률(-2.35%)과 무관하게 봇이 자동 추매·익절·손절 등 일절 개입하지 않습니다.",
+      "checked_at": "2026-12-15 08:13:28",
       "decision_engine": "QUANT_DECIDES",
       "quant_score": 41,
       "ai_catalyst_score": 2,
@@ -156,22 +156,22 @@
       "auto_sell_protected": true,
       "manual_only_locked": true,
       "quant_factors": {
-        "ma20": 184720.0,
+        "ma20": 184750.0,
         "above_ma20": false,
-        "ma20_gap_pct": -6.2,
-        "ma60": 217341.67,
+        "ma20_gap_pct": -5.9,
+        "ma60": 217351.67,
         "ma20_above_ma60": false,
-        "rsi": 38.4,
+        "rsi": 38.7,
         "breakout_10d": false,
         "breakout_20d": false,
         "engine_status": "돌파 대기",
         "atr_pct": 5.45,
         "hard_stop_pct": -6.5,
         "target_tp_pct": 10.5,
-        "vol_ratio_pct": 1.0,
+        "vol_ratio_pct": 2.0,
         "candle_desc": "음봉 조정",
         "wick_penalty": false,
-        "rs_alpha_pct": -8.4,
+        "rs_alpha_pct": -8.1,
         "flow_short": "외 -676.0만 · 기 +208.3만",
         "quant_score": 41,
         "ai_catalyst_score": 2,
@@ -236,7 +236,7 @@
         "breakout_10d": false,
         "breakout_20d": false,
         "engine_status": "돌파 대기",
-        "atr_pct": 3.4,
+        "atr_pct": 3.43,
         "hard_stop_pct": -6.5,
         "target_tp_pct": 10.5,
         "vol_ratio_pct": 0.0,
@@ -472,14 +472,14 @@
   "portfolio_health": {
     "score": 72,
     "grade": "🟡 보통 (개선 권장)",
-    "semi_ratio": 73.1,
-    "kr_eval": 4736850.0,
+    "semi_ratio": 73.2,
+    "kr_eval": 4750850.0,
     "us_eval": 977.59,
     "growth_eval": 205.19,
     "div_eval": 269.6,
     "park_eval": 502.8,
     "diagnoses": [
-      "⚠️ 국내 계좌 반도체 비중 과다 (73.1%)",
+      "⚠️ 국내 계좌 반도체 비중 과다 (73.2%)",
       "✅ 미국 성장-배당 밸런스 유지 중"
     ],
     "prescriptions": [
@@ -3644,7 +3644,7 @@
       "macro_stress_bonus": 0,
       "macro_stress_tags": [],
       "vix": 24.61,
-      "idx_change": -0.88
+      "idx_change": -0.75
     }
   },
   "recent_orders": [
