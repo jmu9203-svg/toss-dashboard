@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 06:21:14",
+  "updated_at": "2026-12-15 06:26:56",
   "account_no": "17601069723",
   "battery": "85% (⚡ NOT_CHARGING)",
   "tot_rate": -0.84,
@@ -26,18 +26,18 @@
     "win_count": 4,
     "loss_count": 10,
     "fx_rate": 1325.5,
-    "updated_at": "2026-12-15 06:21:13"
+    "updated_at": "2026-12-15 06:26:55"
   },
   "krw_cash": 3062082,
   "usd_cash": 1737.29,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-15T06:20:40+09:00"
+      "checked_at": "2026-12-15T06:26:48+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-15T06:20:41+09:00"
+      "checked_at": "2026-12-15T06:26:48+09:00"
     }
   },
   "holding_count": 6,
@@ -452,7 +452,7 @@
         "atr_pct": 0.04,
         "hard_stop_pct": -4.5,
         "target_tp_pct": 6.0,
-        "vol_ratio_pct": 98.0,
+        "vol_ratio_pct": 99.0,
         "candle_desc": "양봉 유지",
         "wick_penalty": false,
         "rs_alpha_pct": 7.1,
@@ -3647,8 +3647,8 @@
       "cutoff_text": "80점",
       "macro_stress_bonus": 0,
       "macro_stress_tags": [],
-      "vix": 24.72,
-      "idx_change": -0.84
+      "vix": 24.52,
+      "idx_change": -0.89
     }
   },
   "recent_orders": [
@@ -3981,7 +3981,7 @@
   "market_stabilization_gate": {
     "symbol": "005930",
     "passed": false,
-    "vix": 24.79,
+    "vix": 24.52,
     "max_vix": 25.0,
     "vix_ok": true,
     "soxx_price": 129.36,
@@ -4089,7 +4089,7 @@
     "market_stabilization": {
       "symbol": "005930",
       "passed": false,
-      "vix": 24.79,
+      "vix": 24.52,
       "max_vix": 25.0,
       "vix_ok": true,
       "soxx_price": 129.36,
