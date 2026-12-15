@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 17:45:58",
+  "updated_at": "2026-12-15 17:51:50",
   "account_no": "17601069723",
   "battery": "66% (🔋 DISCHARGING)",
   "tot_rate": -1.62,
@@ -26,18 +26,18 @@
     "win_count": 4,
     "loss_count": 11,
     "fx_rate": 1339.1,
-    "updated_at": "2026-12-15 17:45:57"
+    "updated_at": "2026-12-15 17:51:49"
   },
   "krw_cash": 3455489,
   "usd_cash": 1739.56,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-15T17:45:24+09:00"
+      "checked_at": "2026-12-15T17:51:31+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-15T17:45:24+09:00"
+      "checked_at": "2026-12-15T17:51:31+09:00"
     }
   },
   "holding_count": 5,
@@ -198,9 +198,9 @@
       "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
       "ai_decision": "홀딩 관망",
       "ai_score": 77,
-      "ai_action_tip": "퀀트 관제 홀딩 (손절 -4.5% · 목표트레일링 +6.0% · MA20 추세 추적 중)",
-      "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Google:3.5-flash-lite(통과 촉매+2), Groq:gpt-oss-120b(통과 촉매+1))] 방위산업 부문의 탄탄한 수주 잔고와 우호적인 모멘텀이 이어지며 주가가 20일선 위에서 완만한 상승세를 보이고 있습니다. 거래량이 평균 대비 크게 유입되며 매수세가 우위를 점하고 있어 긍정적인 기술적 흐름을 유지하고 있습니다.",
-      "checked_at": "2026-12-15 13:45:33",
+      "ai_action_tip": "퀀트 관제 홀딩 (손절 -5.5% · 목표트레일링 +8.0% · MA20 추세 추적 중)",
+      "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Groq:gpt-oss-120b(통과 촉매+2), Google:3.5-flash-lite(통과 촉매+3))] RTX는 최근 Patriot GEM‑T 대형 계약 수주 소식으로 방산 수주 파이프라인이 강화돼 단기 상승 모멘텀이 기대됩니다. 다만 주가가 약세를 보인다는 의견과 시장 전반의 방산 섹터 변동성을 고려해 상승 여력은 제한적입니다.",
+      "checked_at": "2026-12-15 17:51:34",
       "decision_engine": "QUANT_DECIDES",
       "quant_score": 75,
       "ai_catalyst_score": 2,
@@ -209,18 +209,18 @@
         {
           "provider": "Google",
           "model": "Gemini 3.5",
-          "score": 81,
+          "score": 84,
           "decision": "통과",
           "fatal_risk": false,
-          "catalyst_score": 2
+          "catalyst_score": 3
         },
         {
           "provider": "Groq",
           "model": "Groq 120B",
-          "score": 78,
+          "score": 81,
           "decision": "통과",
           "fatal_risk": false,
-          "catalyst_score": 1
+          "catalyst_score": 2
         }
       ],
       "consensus": "2사 AI 리스크 통과 (촉매 +2점)",
@@ -270,8 +270,8 @@
       "ai_decision": "홀딩 관망",
       "ai_score": 55,
       "ai_action_tip": "보호/수동전용 종목 — 봇 자동 추매·익절·손절 제외",
-      "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Google:3.5-flash-lite(통과 촉매+1), Groq:gpt-oss-120b(통과 촉매+0))] 단기 조정 국면 속에서 배당 연속성 유지와 완만한 매크로 환경은 긍정적이나, 최근 거래량이 동반된 하락세로 단기 수급 부담이 존재합니다. 20일 이내 기술적 반등 여부와 거래량 추이를 모니터링하며 표준 퀀트 기준에 따른 대응이 필요합니다.",
-      "checked_at": "2026-12-15 13:45:38",
+      "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Google:3.5-flash-lite(통과 촉매+1), Groq:gpt-oss-120b(통과 촉매-1))] 최근 15년 연속 배당 기록 연장과 견조한 장기 성과에도 불구하고 일부 등급 하향 리포트와 단기 조정 압력을 받고 있습니다. 다만 치명적 리스크는 부재하며, 20일선 부근에서의 거래량 동반 양봉 흐름을 모니터링하며 방어적 관점을 유지할 시점입니다.",
+      "checked_at": "2026-12-15 17:51:39",
       "decision_engine": "QUANT_DECIDES",
       "quant_score": 52,
       "ai_catalyst_score": 0,
@@ -288,10 +288,10 @@
         {
           "provider": "Groq",
           "model": "Groq 120B",
-          "score": 75,
+          "score": 72,
           "decision": "통과",
           "fatal_risk": false,
-          "catalyst_score": 0
+          "catalyst_score": -1
         }
       ],
       "consensus": "2사 AI 리스크 통과 (촉매 +0점)",
@@ -3531,10 +3531,10 @@
       "is_open": true,
       "is_trading_day": true,
       "is_in_session": false,
-      "is_extended_exit_active": true,
-      "session_phase": "DAY",
-      "session_status": "☀️ 데이마켓 (23h 방어감시)",
-      "session_color": "#fbbf24",
+      "is_extended_exit_active": false,
+      "session_phase": "BLACKOUT",
+      "session_status": "⏸️ 세션 전환·점검",
+      "session_color": "#94a3b8",
       "reason": "평일 정상 개장일",
       "is_half_day": false,
       "daylight_saving": false,
@@ -3904,7 +3904,7 @@
   "market_stabilization_gate": {
     "symbol": "005930",
     "passed": false,
-    "vix": 23.68,
+    "vix": 23.59,
     "max_vix": 25.0,
     "vix_ok": true,
     "soxx_price": 129.36,
@@ -4014,7 +4014,7 @@
     "market_stabilization": {
       "symbol": "005930",
       "passed": false,
-      "vix": 23.68,
+      "vix": 23.59,
       "max_vix": 25.0,
       "vix_ok": true,
       "soxx_price": 129.36,
