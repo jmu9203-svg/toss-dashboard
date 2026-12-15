@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-15 17:34:11",
+  "updated_at": "2026-12-15 17:39:52",
   "account_no": "17601069723",
-  "battery": "67% (🔋 DISCHARGING)",
-  "tot_rate": -1.69,
-  "mkt_val_krw": 4318000,
+  "battery": "66% (🔋 DISCHARGING)",
+  "tot_rate": -1.62,
+  "mkt_val_krw": 4322000,
   "tot_pchs_krw": 4399000,
-  "pnl_krw": -81000,
+  "pnl_krw": -77000,
   "mkt_val_usd": 980.41,
   "tot_pchs_usd": 981.43,
   "pnl_usd": -1.02,
@@ -26,18 +26,18 @@
     "win_count": 4,
     "loss_count": 11,
     "fx_rate": 1340.0,
-    "updated_at": "2026-12-15 17:34:10"
+    "updated_at": "2026-12-15 17:39:51"
   },
   "krw_cash": 3455489,
   "usd_cash": 1739.56,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-15T17:33:36+09:00"
+      "checked_at": "2026-12-15T17:39:46+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-15T17:33:36+09:00"
+      "checked_at": "2026-12-15T17:39:46+09:00"
     }
   },
   "holding_count": 5,
@@ -100,7 +100,7 @@
         "vol_ratio_pct": 106.0,
         "candle_desc": "아래꼬리 양봉 반등(저점 대비 +3.1%)",
         "wick_penalty": false,
-        "rs_alpha_pct": 9.3,
+        "rs_alpha_pct": 8.7,
         "flow_short": "외 -2.7만 · 기 +3.4만",
         "quant_score": 70,
         "ai_catalyst_score": 2,
@@ -119,17 +119,17 @@
       "marketCountry": "KR",
       "currency": "KRW",
       "quantity": 20.0,
-      "lastPrice": 172600.0,
+      "lastPrice": 172800.0,
       "averagePurchasePrice": 178100.0,
-      "profitLossRate": -3.08,
-      "profitLossAmount": -110000.0,
+      "profitLossRate": -2.97,
+      "profitLossAmount": -106000.0,
       "rsi": 38.2,
       "investor_summary": "최근(12-15) 순매수: 외인 -4,596,487주, 기관 +923,334주 (개인 +3,807,327주) | [5일누적: 외인 -17,595,593주, 기관 +733,884주]",
       "ai_decision": "홀딩 관망",
       "ai_score": 60,
-      "ai_action_tip": "🔒 사용자 수동전용 잠금 종목(-3.08%) — 봇 자동매수·자동매도·손절 완전 제외 (토스 앱 직접 운용)",
-      "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] [🔒 수동전용 잠금 작동] 삼성전자(005930)은(는) 대표님 수동 운용 전용 종목으로 잠금 설정되어 현재 수익률(-3.08%)과 무관하게 봇이 자동 추매·익절·손절 등 일절 개입하지 않습니다.",
-      "checked_at": "2026-12-15 17:33:38",
+      "ai_action_tip": "🔒 사용자 수동전용 잠금 종목(-2.97%) — 봇 자동매수·자동매도·손절 완전 제외 (토스 앱 직접 운용)",
+      "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] [🔒 수동전용 잠금 작동] 삼성전자(005930)은(는) 대표님 수동 운용 전용 종목으로 잠금 설정되어 현재 수익률(-2.97%)과 무관하게 봇이 자동 추매·익절·손절 등 일절 개입하지 않습니다.",
+      "checked_at": "2026-12-15 17:39:48",
       "decision_engine": "QUANT_DECIDES",
       "quant_score": 36,
       "ai_catalyst_score": 0,
@@ -156,10 +156,10 @@
       "auto_sell_protected": true,
       "manual_only_locked": true,
       "quant_factors": {
-        "ma20": 184690.0,
+        "ma20": 184700.0,
         "above_ma20": false,
-        "ma20_gap_pct": -6.5,
-        "ma60": 217331.67,
+        "ma20_gap_pct": -6.4,
+        "ma60": 217335.0,
         "ma20_above_ma60": false,
         "rsi": 38.2,
         "breakout_10d": false,
@@ -169,9 +169,9 @@
         "hard_stop_pct": -6.5,
         "target_tp_pct": 10.5,
         "vol_ratio_pct": 100.0,
-        "candle_desc": "윗꼬리 음봉 저항(고점 대비 -2.2%)",
+        "candle_desc": "윗꼬리 음봉 저항(고점 대비 -2.0%)",
         "wick_penalty": true,
-        "rs_alpha_pct": -8.1,
+        "rs_alpha_pct": -8.6,
         "flow_short": "외 -459.6만 · 기 +92.3만",
         "quant_score": 36,
         "ai_catalyst_score": 0,
@@ -242,7 +242,7 @@
         "vol_ratio_pct": 112.0,
         "candle_desc": "양봉 유지",
         "wick_penalty": false,
-        "rs_alpha_pct": 11.6,
+        "rs_alpha_pct": 11.2,
         "flow_short": "미국장 (미제공)",
         "quant_score": 75,
         "ai_catalyst_score": 2,
@@ -313,7 +313,7 @@
         "vol_ratio_pct": 154.0,
         "candle_desc": "양봉 유지",
         "wick_penalty": false,
-        "rs_alpha_pct": -0.2,
+        "rs_alpha_pct": -0.6,
         "flow_short": "미국장 (미제공)",
         "quant_score": 52,
         "ai_catalyst_score": 0,
@@ -384,7 +384,7 @@
         "vol_ratio_pct": 105.0,
         "candle_desc": "양봉 유지",
         "wick_penalty": false,
-        "rs_alpha_pct": 5.4,
+        "rs_alpha_pct": 5.0,
         "flow_short": "미국장 (미제공)",
         "quant_score": 57,
         "ai_catalyst_score": 0,
@@ -401,14 +401,14 @@
   "portfolio_health": {
     "score": 72,
     "grade": "🟡 보통 (개선 권장)",
-    "semi_ratio": 79.9,
-    "kr_eval": 4318000.0,
+    "semi_ratio": 80.0,
+    "kr_eval": 4322000.0,
     "us_eval": 980.41,
     "growth_eval": 206.81,
     "div_eval": 270.8,
     "park_eval": 502.8,
     "diagnoses": [
-      "⚠️ 국내 계좌 반도체 비중 과다 (79.9%)",
+      "⚠️ 국내 계좌 반도체 비중 과다 (80.0%)",
       "✅ 미국 성장-배당 밸런스 유지 중"
     ],
     "prescriptions": [
@@ -3904,7 +3904,7 @@
   "market_stabilization_gate": {
     "symbol": "005930",
     "passed": false,
-    "vix": 23.64,
+    "vix": 23.81,
     "max_vix": 25.0,
     "vix_ok": true,
     "soxx_price": 129.36,
@@ -3912,8 +3912,8 @@
     "soxx_ok": false,
     "kr_regime_ok": false,
     "kr_regime_label": "🚨 패닉 폭락장 (당일 마감 기준 코스피200 -2.69% 급락 — 익일 정규장 신규매수 전면 차단)",
-    "stock_price": 172600.0,
-    "stock_ma5": 179280.0,
+    "stock_price": 172800.0,
+    "stock_ma5": 179320.0,
     "stock_ma5_ok": false,
     "foreign_ok": false,
     "foreign_streak_days": 0,
@@ -3922,10 +3922,10 @@
     "failed_reasons": [
       "SOXX 5일선 미회복(129.36<131.67)",
       "KR 레짐 락다운(🚨 패닉 폭락장 (당일 마감 기준 코스피200 -2.69% 급락 — 익일 정규장 신규매수 전면 차단))",
-      "005930 5일선 미회복(172,600<179,280)",
+      "005930 5일선 미회복(172,800<179,320)",
       "외국인 0/2거래일"
     ],
-    "summary": "4중 장안정 미충족: SOXX 5일선 미회복(129.36<131.67), KR 레짐 락다운(🚨 패닉 폭락장 (당일 마감 기준 코스피200 -2.69% 급락 — 익일 정규장 신규매수 전면 차단)), 005930 5일선 미회복(172,600<179,280), 외국인 0/2거래일"
+    "summary": "4중 장안정 미충족: SOXX 5일선 미회복(129.36<131.67), KR 레짐 락다운(🚨 패닉 폭락장 (당일 마감 기준 코스피200 -2.69% 급락 — 익일 정규장 신규매수 전면 차단)), 005930 5일선 미회복(172,800<179,320), 외국인 0/2거래일"
   },
   "master_plan": {
     "schema_version": "3.1.0",
@@ -4014,7 +4014,7 @@
     "market_stabilization": {
       "symbol": "005930",
       "passed": false,
-      "vix": 23.64,
+      "vix": 23.81,
       "max_vix": 25.0,
       "vix_ok": true,
       "soxx_price": 129.36,
@@ -4022,8 +4022,8 @@
       "soxx_ok": false,
       "kr_regime_ok": false,
       "kr_regime_label": "🚨 패닉 폭락장 (당일 마감 기준 코스피200 -2.69% 급락 — 익일 정규장 신규매수 전면 차단)",
-      "stock_price": 172600.0,
-      "stock_ma5": 179280.0,
+      "stock_price": 172800.0,
+      "stock_ma5": 179320.0,
       "stock_ma5_ok": false,
       "foreign_ok": false,
       "foreign_streak_days": 0,
@@ -4032,10 +4032,10 @@
       "failed_reasons": [
         "SOXX 5일선 미회복(129.36<131.67)",
         "KR 레짐 락다운(🚨 패닉 폭락장 (당일 마감 기준 코스피200 -2.69% 급락 — 익일 정규장 신규매수 전면 차단))",
-        "005930 5일선 미회복(172,600<179,280)",
+        "005930 5일선 미회복(172,800<179,320)",
         "외국인 0/2거래일"
       ],
-      "summary": "4중 장안정 미충족: SOXX 5일선 미회복(129.36<131.67), KR 레짐 락다운(🚨 패닉 폭락장 (당일 마감 기준 코스피200 -2.69% 급락 — 익일 정규장 신규매수 전면 차단)), 005930 5일선 미회복(172,600<179,280), 외국인 0/2거래일"
+      "summary": "4중 장안정 미충족: SOXX 5일선 미회복(129.36<131.67), KR 레짐 락다운(🚨 패닉 폭락장 (당일 마감 기준 코스피200 -2.69% 급락 — 익일 정규장 신규매수 전면 차단)), 005930 5일선 미회복(172,800<179,320), 외국인 0/2거래일"
     },
     "manual_only_tickers": [
       "000660",
