@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-16 07:20:13",
+  "updated_at": "2026-12-16 07:25:56",
   "account_no": "17601069723",
   "battery": "85% (⚡ NOT_CHARGING)",
   "tot_rate": -2.24,
   "mkt_val_krw": 4304000,
   "tot_pchs_krw": 4399000,
   "pnl_krw": -95000,
-  "mkt_val_usd": 967.09,
+  "mkt_val_usd": 967.16,
   "tot_pchs_usd": 981.43,
-  "pnl_usd": -14.34,
+  "pnl_usd": -14.27,
   "fx_rate": 1341.0,
   "realized_pnl": {
     "source": "toss_ledger",
@@ -26,18 +26,18 @@
     "win_count": 4,
     "loss_count": 11,
     "fx_rate": 1341.0,
-    "updated_at": "2026-12-16 07:20:12"
+    "updated_at": "2026-12-16 07:25:55"
   },
   "krw_cash": 3455489,
   "usd_cash": 1739.56,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-16T07:19:37+09:00"
+      "checked_at": "2026-12-16T07:25:50+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-16T07:19:38+09:00"
+      "checked_at": "2026-12-16T07:25:50+09:00"
     }
   },
   "holding_count": 5,
@@ -190,10 +190,10 @@
       "marketCountry": "US",
       "currency": "USD",
       "quantity": 1.0,
-      "lastPrice": 200.0,
+      "lastPrice": 199.91,
       "averagePurchasePrice": 203.9,
-      "profitLossRate": -1.91,
-      "profitLossAmount": -3.9,
+      "profitLossRate": -1.95,
+      "profitLossAmount": -3.99,
       "rsi": 48.7,
       "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
       "ai_decision": "홀딩 관망",
@@ -261,10 +261,10 @@
       "marketCountry": "US",
       "currency": "USD",
       "quantity": 8.0,
-      "lastPrice": 33.03,
+      "lastPrice": 33.05,
       "averagePurchasePrice": 34.3043,
-      "profitLossRate": -3.71,
-      "profitLossAmount": -10.1944,
+      "profitLossRate": -3.65,
+      "profitLossAmount": -10.0344,
       "rsi": 29.6,
       "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
       "ai_decision": "홀딩 관망",
@@ -300,7 +300,7 @@
       "quant_factors": {
         "ma20": 34.87,
         "above_ma20": false,
-        "ma20_gap_pct": -5.3,
+        "ma20_gap_pct": -5.2,
         "ma60": 34.54,
         "ma20_above_ma60": true,
         "rsi": 29.6,
@@ -403,9 +403,9 @@
     "grade": "🟡 보통 (개선 권장)",
     "semi_ratio": 79.9,
     "kr_eval": 4304000.0,
-    "us_eval": 967.09,
-    "growth_eval": 200.0,
-    "div_eval": 264.24,
+    "us_eval": 967.16,
+    "growth_eval": 199.91,
+    "div_eval": 264.4,
     "park_eval": 502.85,
     "diagnoses": [
       "⚠️ 국내 계좌 반도체 비중 과다 (79.9%)",
