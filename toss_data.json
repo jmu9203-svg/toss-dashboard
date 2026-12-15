@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 06:44:27",
+  "updated_at": "2026-12-16 06:50:21",
   "account_no": "17601069723",
   "battery": "85% (⚡ NOT_CHARGING)",
   "tot_rate": -2.24,
@@ -9,7 +9,7 @@
   "mkt_val_usd": 966.96,
   "tot_pchs_usd": 981.43,
   "pnl_usd": -14.47,
-  "fx_rate": 1340.7,
+  "fx_rate": 1341.0,
   "realized_pnl": {
     "source": "toss_ledger",
     "baseline_set": true,
@@ -21,23 +21,23 @@
     "bot_usd": -8.03,
     "total_krw": -2112489,
     "total_usd": -8.03,
-    "total_krw_equiv": -2123255,
+    "total_krw_equiv": -2123257,
     "trade_count": 15,
     "win_count": 4,
     "loss_count": 11,
-    "fx_rate": 1340.7,
-    "updated_at": "2026-12-16 06:44:26"
+    "fx_rate": 1341.0,
+    "updated_at": "2026-12-16 06:50:20"
   },
   "krw_cash": 3455489,
   "usd_cash": 1739.56,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-16T06:43:56+09:00"
+      "checked_at": "2026-12-16T06:50:06+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-16T06:43:56+09:00"
+      "checked_at": "2026-12-16T06:50:06+09:00"
     }
   },
   "holding_count": 5,
@@ -57,8 +57,8 @@
       "ai_decision": "홀딩 관망",
       "ai_score": 72,
       "ai_action_tip": "퀀트 관제 홀딩 (손절 -6.5% · 목표트레일링 +10.5% · MA20 추세 추적 중)",
-      "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Groq:gpt-oss-120b(통과 촉매+2), Google:3.5-flash-lite(통과 촉매+2))] 현대글로비스는 20일 이동평균 위에서 거래되고 RSI가 중립 수준을 유지하며 외국인 순매수가 지속돼 단기 상승 모멘텀이 유지됩니다. KR의 자율주행 로봇 사업 확대와 현대차 그룹 퇴직연금 투자 확대는 성장 촉진 요인으로 작용해 긍정적인 촉매로 평가됩니다.",
-      "checked_at": "2026-12-16 02:45:52",
+      "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Groq:gpt-oss-120b(통과 촉매+2), Google:3.5-flash-lite(통과 촉매+2))] 외국인 순매수와 기관 매도에도 불구하고 20일선 위에서 상승세를 유지하고 있으며, RSI가 과매수 구간에 머물러 단기 상승 모멘텀이 지속될 가능성이 있습니다. 최근 자율주행 로봇 분야 확대와 운송·손보주 대규모 순매수 소식이 긍정적인 촉매로 작용하고 있습니다.",
+      "checked_at": "2026-12-16 06:50:07",
       "decision_engine": "QUANT_DECIDES",
       "quant_score": 70,
       "ai_catalyst_score": 2,
@@ -3566,15 +3566,15 @@
       "buy_allowed": true,
       "short_label": "⚠️ 약세·조정장",
       "base_threshold": 75,
-      "threshold_bonus": 10,
-      "effective_threshold": 85,
-      "cutoff_text": "85점",
+      "threshold_bonus": 8,
+      "effective_threshold": 83,
+      "cutoff_text": "83점",
       "macro_stress_bonus": 3,
       "macro_stress_tags": [
         "VIX 경계(25.4 +3점)"
       ],
       "vix": 25.4,
-      "idx_change": -1.2
+      "idx_change": -1.16
     }
   },
   "recent_orders": [
