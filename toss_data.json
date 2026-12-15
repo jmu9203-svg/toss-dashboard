@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-16 07:43:54",
+  "updated_at": "2026-12-16 07:49:36",
   "account_no": "17601069723",
   "battery": "85% (⚡ NOT_CHARGING)",
   "tot_rate": -2.23,
   "mkt_val_krw": 4304000,
   "tot_pchs_krw": 4399000,
   "pnl_krw": -95000,
-  "mkt_val_usd": 967.43,
+  "mkt_val_usd": 967.51,
   "tot_pchs_usd": 981.43,
-  "pnl_usd": -14.0,
+  "pnl_usd": -13.92,
   "fx_rate": 1341.0,
   "realized_pnl": {
     "source": "toss_ledger",
@@ -26,18 +26,18 @@
     "win_count": 4,
     "loss_count": 11,
     "fx_rate": 1341.0,
-    "updated_at": "2026-12-16 07:43:53"
+    "updated_at": "2026-12-16 07:49:35"
   },
   "krw_cash": 3455489,
-  "usd_cash": 1739.56,
+  "usd_cash": 1741.36,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-16T07:43:23+09:00"
+      "checked_at": "2026-12-16T07:49:29+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-16T07:43:23+09:00"
+      "checked_at": "2026-12-16T07:49:30+09:00"
     }
   },
   "holding_count": 5,
@@ -261,10 +261,10 @@
       "marketCountry": "US",
       "currency": "USD",
       "quantity": 8.0,
-      "lastPrice": 33.06,
+      "lastPrice": 33.07,
       "averagePurchasePrice": 34.3043,
-      "profitLossRate": -3.62,
-      "profitLossAmount": -9.9544,
+      "profitLossRate": -3.59,
+      "profitLossAmount": -9.8744,
       "rsi": 29.6,
       "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
       "ai_decision": "홀딩 관망",
@@ -403,9 +403,9 @@
     "grade": "🟡 보통 (개선 권장)",
     "semi_ratio": 79.9,
     "kr_eval": 4304000.0,
-    "us_eval": 967.43,
+    "us_eval": 967.51,
     "growth_eval": 200.1,
-    "div_eval": 264.48,
+    "div_eval": 264.56,
     "park_eval": 502.85,
     "diagnoses": [
       "⚠️ 국내 계좌 반도체 비중 과다 (79.9%)",
@@ -3498,13 +3498,13 @@
     }
   ],
   "cash_master_plan": {
-    "headline": "원화(3,455,489원): ⏸️ 원화 3,455,489원 현금 대기 (🔒 삼성전자(20주) 수동전용 잠금) · 달러($1,739.56): ⏸️ 달러 $1,739.56 현금 홀딩 (미국 추천주 전원 관망)",
+    "headline": "원화(3,455,489원): ⏸️ 원화 3,455,489원 현금 대기 (🔒 삼성전자(20주) 수동전용 잠금) · 달러($1,741.36): ⏸️ 달러 $1,741.36 현금 홀딩 (미국 추천주 전원 관망)",
     "krw_cash": 3455489,
-    "usd_cash": 1739.56,
+    "usd_cash": 1741.36,
     "krw_verdict": "⏸️ 원화 3,455,489원 현금 대기 (🔒 삼성전자(20주) 수동전용 잠금)",
     "krw_detail": "• 보유 중인 삼성전자(20주)는 🔒 *수동전용 잠금*(봇 자동매매·손절 불간섭) 상태로 유지되며, 현재 기타 우량주 중 Quant-Decides 퀀트·AI 리스크 검증 통과 종목이 없어 원화 예수금 3,455,489원을 안전하게 지키며 대기합니다.",
-    "usd_verdict": "⏸️ 달러 $1,739.56 현금 홀딩 (미국 추천주 전원 관망)",
-    "usd_detail": "• 보유 중인 배당 코어(*SCHD*) 및 파킹 ETF(*SGOV*)는 *홀딩 유지*하세요.\n• 현재 미국 5단계 퀀트 감시 종목이 전원 관망(매수 적기 0건)이므로, 달러 예수금 *$1,739.56*은 성급한 저가 매수 없이 현금 보유하며 Quant-Decides 20일 돌파 타점을 대기하세요."
+    "usd_verdict": "⏸️ 달러 $1,741.36 현금 홀딩 (미국 추천주 전원 관망)",
+    "usd_detail": "• 보유 중인 배당 코어(*SCHD*) 및 파킹 ETF(*SGOV*)는 *홀딩 유지*하세요.\n• 현재 미국 5단계 퀀트 감시 종목이 전원 관망(매수 적기 0건)이므로, 달러 예수금 *$1,741.36*은 성급한 저가 매수 없이 현금 보유하며 Quant-Decides 20일 돌파 타점을 대기하세요."
   },
   "market_calendar": {
     "kr": {
@@ -3566,15 +3566,15 @@
       "buy_allowed": true,
       "short_label": "⚠️ 약세·조정장",
       "base_threshold": 75,
-      "threshold_bonus": 8,
-      "effective_threshold": 83,
-      "cutoff_text": "83점",
+      "threshold_bonus": 10,
+      "effective_threshold": 85,
+      "cutoff_text": "85점",
       "macro_stress_bonus": 3,
       "macro_stress_tags": [
         "VIX 경계(25.4 +3점)"
       ],
       "vix": 25.4,
-      "idx_change": -1.17
+      "idx_change": -1.21
     }
   },
   "recent_orders": [
