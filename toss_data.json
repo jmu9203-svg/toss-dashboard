@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 20:36:55",
+  "updated_at": "2026-12-16 20:42:36",
   "account_no": "17601069723",
   "battery": "59% (🔋 DISCHARGING)",
   "tot_rate": -1.26,
@@ -26,18 +26,18 @@
     "win_count": 4,
     "loss_count": 11,
     "fx_rate": 1354.9,
-    "updated_at": "2026-12-16 20:36:54"
+    "updated_at": "2026-12-16 20:42:35"
   },
   "krw_cash": 3455489,
   "usd_cash": 1741.36,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-16T20:36:19+09:00"
+      "checked_at": "2026-12-16T20:42:30+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-16T20:36:20+09:00"
+      "checked_at": "2026-12-16T20:42:30+09:00"
     }
   },
   "holding_count": 5,
@@ -3904,7 +3904,7 @@
   "market_stabilization_gate": {
     "symbol": "005930",
     "passed": false,
-    "vix": 24.63,
+    "vix": 24.61,
     "max_vix": 25.0,
     "vix_ok": true,
     "soxx_price": 128.4,
@@ -4013,7 +4013,7 @@
     "market_stabilization": {
       "symbol": "005930",
       "passed": false,
-      "vix": 24.63,
+      "vix": 24.61,
       "max_vix": 25.0,
       "vix_ok": true,
       "soxx_price": 128.4,
