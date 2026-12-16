@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 04:18:41",
+  "updated_at": "2026-12-17 04:25:27",
   "account_no": "17601069723",
   "battery": "85% (⚡ NOT_CHARGING)",
   "tot_rate": -1.23,
@@ -9,7 +9,7 @@
   "mkt_val_usd": 768.45,
   "tot_pchs_usd": 777.53,
   "pnl_usd": -9.08,
-  "fx_rate": 1355.7,
+  "fx_rate": 1356.0,
   "realized_pnl": {
     "source": "toss_ledger",
     "baseline_set": true,
@@ -21,23 +21,23 @@
     "bot_usd": -15.32,
     "total_krw": -2112489,
     "total_usd": -15.32,
-    "total_krw_equiv": -2133258,
+    "total_krw_equiv": -2133263,
     "trade_count": 16,
     "win_count": 4,
     "loss_count": 12,
-    "fx_rate": 1355.7,
-    "updated_at": "2026-12-17 04:18:40"
+    "fx_rate": 1356.0,
+    "updated_at": "2026-12-17 04:25:26"
   },
   "krw_cash": 3455489,
   "usd_cash": 1938.0,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-17T04:18:06+09:00"
+      "checked_at": "2026-12-17T04:25:22+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-17T04:18:06+09:00"
+      "checked_at": "2026-12-17T04:25:22+09:00"
     }
   },
   "holding_count": 4,
@@ -3833,11 +3833,11 @@
   "market_stabilization_gate": {
     "symbol": "005930",
     "passed": false,
-    "vix": 23.49,
+    "vix": 23.37,
     "max_vix": 25.0,
     "vix_ok": true,
-    "soxx_price": 136.24,
-    "soxx_ma5": 131.3,
+    "soxx_price": 136.49,
+    "soxx_ma5": 131.35,
     "soxx_ok": true,
     "kr_regime_ok": true,
     "kr_regime_label": "⚠️ 약세·조정장 (직전 거래일 마감 기준 코스피200 +1.02%, 20일선 하회 — 매수 커트라인 +5점 강화) [매크로 보강: 원달러 급등(+2.89% +3점)]",
@@ -3941,11 +3941,11 @@
     "market_stabilization": {
       "symbol": "005930",
       "passed": false,
-      "vix": 23.49,
+      "vix": 23.37,
       "max_vix": 25.0,
       "vix_ok": true,
-      "soxx_price": 136.24,
-      "soxx_ma5": 131.3,
+      "soxx_price": 136.49,
+      "soxx_ma5": 131.35,
       "soxx_ok": true,
       "kr_regime_ok": true,
       "kr_regime_label": "⚠️ 약세·조정장 (직전 거래일 마감 기준 코스피200 +1.02%, 20일선 하회 — 매수 커트라인 +5점 강화) [매크로 보강: 원달러 급등(+2.89% +3점)]",
