@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-16 20:01:21",
+  "updated_at": "2026-12-16 20:07:02",
   "account_no": "17601069723",
-  "battery": "61% (🔋 DISCHARGING)",
+  "battery": "60% (🔋 DISCHARGING)",
   "tot_rate": -1.29,
   "mkt_val_krw": 4346000,
   "tot_pchs_krw": 4399000,
@@ -26,18 +26,18 @@
     "win_count": 4,
     "loss_count": 11,
     "fx_rate": 1356.3,
-    "updated_at": "2026-12-16 20:01:20"
+    "updated_at": "2026-12-16 20:07:01"
   },
   "krw_cash": 3455489,
   "usd_cash": 1741.36,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-16T20:00:42+09:00"
+      "checked_at": "2026-12-16T20:06:56+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-16T20:00:42+09:00"
+      "checked_at": "2026-12-16T20:06:56+09:00"
     }
   },
   "holding_count": 5,
@@ -53,7 +53,7 @@
       "profitLossRate": 1.79,
       "profitLossAmount": 15000.0,
       "rsi": 55.9,
-      "investor_summary": "최근(12-16) 순매수: 외인 +9,619주, 기관 -6,792주 (개인 -2,855주) | [5일누적: 외인 +109,102주, 기관 -70,111주]",
+      "investor_summary": "최근(12-16) 순매수: 외인 +6,740주, 기관 -6,124주 (개인 -2,396주) | [5일누적: 외인 +106,223주, 기관 -69,443주]",
       "ai_decision": "홀딩 관망",
       "ai_score": 75,
       "ai_action_tip": "퀀트 관제 홀딩 (손절 -6.5% · 목표트레일링 +10.5% · MA20 추세 추적 중)",
@@ -101,7 +101,7 @@
         "candle_desc": "음봉 조정",
         "wick_penalty": false,
         "rs_alpha_pct": 6.6,
-        "flow_short": "외 +9.6천 · 기 -6.8천",
+        "flow_short": "외 +6.7천 · 기 -6.1천",
         "quant_score": 75,
         "ai_catalyst_score": 0,
         "ai_fatal_risk": false,
@@ -124,7 +124,7 @@
       "profitLossRate": -1.9,
       "profitLossAmount": -68000.0,
       "rsi": 39.9,
-      "investor_summary": "최근(12-16) 순매수: 외인 -1,244,115주, 기관 +727,014주 (개인 +551,417주) | [5일누적: 외인 -17,817,114주, 기관 +3,376,088주]",
+      "investor_summary": "최근(12-16) 순매수: 외인 -1,034,196주, 기관 +720,468주 (개인 +325,227주) | [5일누적: 외인 -17,607,195주, 기관 +3,369,542주]",
       "ai_decision": "홀딩 관망",
       "ai_score": 60,
       "ai_action_tip": "🔒 사용자 수동전용 잠금 종목(-1.90%) — 봇 자동매수·자동매도·손절 완전 제외 (토스 앱 직접 운용)",
@@ -172,7 +172,7 @@
         "candle_desc": "아래꼬리 양봉 반등(저점 대비 +4.8%)",
         "wick_penalty": false,
         "rs_alpha_pct": -9.7,
-        "flow_short": "외 -124.4만 · 기 +72.7만",
+        "flow_short": "외 -103.4만 · 기 +72.0만",
         "quant_score": 41,
         "ai_catalyst_score": 1,
         "ai_fatal_risk": false,
@@ -3904,7 +3904,7 @@
   "market_stabilization_gate": {
     "symbol": "005930",
     "passed": false,
-    "vix": 24.69,
+    "vix": 24.66,
     "max_vix": 25.0,
     "vix_ok": true,
     "soxx_price": 128.4,
@@ -4013,7 +4013,7 @@
     "market_stabilization": {
       "symbol": "005930",
       "passed": false,
-      "vix": 24.69,
+      "vix": 24.66,
       "max_vix": 25.0,
       "vix_ok": true,
       "soxx_price": 128.4,
