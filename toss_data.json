@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 05:00:44",
+  "updated_at": "2026-12-17 05:07:30",
   "account_no": "17601069723",
   "battery": "85% (⚡ NOT_CHARGING)",
   "tot_rate": -1.24,
@@ -26,18 +26,18 @@
     "win_count": 4,
     "loss_count": 12,
     "fx_rate": 1355.7,
-    "updated_at": "2026-12-17 05:00:43"
+    "updated_at": "2026-12-17 05:07:29"
   },
   "krw_cash": 3455489,
   "usd_cash": 1938.0,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-17T05:00:10+09:00"
+      "checked_at": "2026-12-17T05:07:25+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-17T05:00:10+09:00"
+      "checked_at": "2026-12-17T05:07:25+09:00"
     }
   },
   "holding_count": 4,
@@ -239,7 +239,7 @@
         "atr_pct": 1.36,
         "hard_stop_pct": -4.5,
         "target_tp_pct": 6.0,
-        "vol_ratio_pct": 124.0,
+        "vol_ratio_pct": 120.0,
         "candle_desc": "양봉 유지",
         "wick_penalty": false,
         "rs_alpha_pct": -0.2,
@@ -310,7 +310,7 @@
         "atr_pct": 0.04,
         "hard_stop_pct": -4.5,
         "target_tp_pct": 6.0,
-        "vol_ratio_pct": 89.0,
+        "vol_ratio_pct": 87.0,
         "candle_desc": "양봉 유지",
         "wick_penalty": false,
         "rs_alpha_pct": 5.8,
@@ -3833,11 +3833,11 @@
   "market_stabilization_gate": {
     "symbol": "005930",
     "passed": false,
-    "vix": 23.6,
+    "vix": 23.5,
     "max_vix": 25.0,
     "vix_ok": true,
-    "soxx_price": 136.7,
-    "soxx_ma5": 131.39,
+    "soxx_price": 136.94,
+    "soxx_ma5": 131.44,
     "soxx_ok": true,
     "kr_regime_ok": true,
     "kr_regime_label": "⚠️ 약세·조정장 (직전 거래일 마감 기준 코스피200 +1.02%, 20일선 하회 — 매수 커트라인 +5점 강화) [매크로 보강: 원달러 급등(+2.89% +3점)]",
@@ -3941,11 +3941,11 @@
     "market_stabilization": {
       "symbol": "005930",
       "passed": false,
-      "vix": 23.6,
+      "vix": 23.5,
       "max_vix": 25.0,
       "vix_ok": true,
-      "soxx_price": 136.7,
-      "soxx_ma5": 131.39,
+      "soxx_price": 136.94,
+      "soxx_ma5": 131.44,
       "soxx_ok": true,
       "kr_regime_ok": true,
       "kr_regime_label": "⚠️ 약세·조정장 (직전 거래일 마감 기준 코스피200 +1.02%, 20일선 하회 — 매수 커트라인 +5점 강화) [매크로 보강: 원달러 급등(+2.89% +3점)]",
