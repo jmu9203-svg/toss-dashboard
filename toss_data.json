@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-16 21:36:11",
+  "updated_at": "2026-12-16 21:41:55",
   "account_no": "17601069723",
   "battery": "57% (🔋 DISCHARGING)",
   "tot_rate": -1.29,
   "mkt_val_krw": 4346000,
   "tot_pchs_krw": 4399000,
   "pnl_krw": -53000,
-  "mkt_val_usd": 965.96,
+  "mkt_val_usd": 965.88,
   "tot_pchs_usd": 981.43,
-  "pnl_usd": -15.47,
-  "fx_rate": 1353.5,
+  "pnl_usd": -15.55,
+  "fx_rate": 1353.4,
   "realized_pnl": {
     "source": "toss_ledger",
     "baseline_set": true,
@@ -21,23 +21,23 @@
     "bot_usd": -8.03,
     "total_krw": -2112489,
     "total_usd": -8.03,
-    "total_krw_equiv": -2123358,
+    "total_krw_equiv": -2123357,
     "trade_count": 15,
     "win_count": 4,
     "loss_count": 11,
-    "fx_rate": 1353.5,
-    "updated_at": "2026-12-16 21:36:10"
+    "fx_rate": 1353.4,
+    "updated_at": "2026-12-16 21:41:54"
   },
   "krw_cash": 3455489,
   "usd_cash": 1741.36,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-16T21:35:39+09:00"
+      "checked_at": "2026-12-16T21:41:44+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-16T21:35:39+09:00"
+      "checked_at": "2026-12-16T21:41:44+09:00"
     }
   },
   "holding_count": 5,
@@ -199,8 +199,8 @@
       "ai_decision": "홀딩 관망",
       "ai_score": 57,
       "ai_action_tip": "퀀트 관제 홀딩 (손절 -4.5% · 목표트레일링 +6.0% · MA20 추세 추적 중)",
-      "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Groq:gpt-oss-120b(통과 촉매+0), Google:3.5-flash-lite(통과 촉매+0))] RTX는 현재 20일 이동평균선 아래에 머물며 단기 조정 국면에 있지만 거래량이 평균보다 높고 양봉이 지속돼 매수 압력이 남아 있습니다. 최근 뉴스는 주가가 공정가치에 근접했다는 평가와 시장 위험 논의에 머물러 있어 단기적인 촉매 효과는 제한적입니다.",
-      "checked_at": "2026-12-16 17:38:47",
+      "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Groq:gpt-oss-120b(통과 촉매+0), Google:3.5-flash-lite(통과 촉매+0))] RTX는 현재 20일 이동평균선 아래에서 조정 국면에 있으며 RSI가 중립 수준인 46.6을 보이고, 거래량은 평균보다 다소 증가했습니다. 주요 뉴스는 주가 퍼포먼스와 비교 분석에 머물러 있어 단기적인 촉매 효과는 제한적입니다.",
+      "checked_at": "2026-12-16 21:41:47",
       "decision_engine": "QUANT_DECIDES",
       "quant_score": 57,
       "ai_catalyst_score": 0,
@@ -261,11 +261,11 @@
       "marketCountry": "US",
       "currency": "USD",
       "quantity": 8.0,
-      "lastPrice": 33.09,
+      "lastPrice": 33.08,
       "averagePurchasePrice": 34.3043,
-      "profitLossRate": -3.53,
-      "profitLossAmount": -9.7144,
-      "rsi": 30.4,
+      "profitLossRate": -3.56,
+      "profitLossAmount": -9.7944,
+      "rsi": 30.3,
       "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
       "ai_decision": "홀딩 관망",
       "ai_score": 56,
@@ -298,12 +298,12 @@
       "auto_sell_protected": true,
       "manual_only_locked": false,
       "quant_factors": {
-        "ma20": 34.76,
+        "ma20": 34.75,
         "above_ma20": false,
         "ma20_gap_pct": -4.8,
         "ma60": 34.53,
         "ma20_above_ma60": true,
-        "rsi": 30.4,
+        "rsi": 30.3,
         "breakout_10d": false,
         "breakout_20d": false,
         "engine_status": "돌파 대기",
@@ -403,9 +403,9 @@
     "grade": "🟡 보통 (개선 권장)",
     "semi_ratio": 80.4,
     "kr_eval": 4346000.0,
-    "us_eval": 965.96,
+    "us_eval": 965.88,
     "growth_eval": 198.34,
-    "div_eval": 264.72,
+    "div_eval": 264.64,
     "park_eval": 502.9,
     "diagnoses": [
       "⚠️ 국내 계좌 반도체 비중 과다 (80.4%)",
@@ -3904,7 +3904,7 @@
   "market_stabilization_gate": {
     "symbol": "005930",
     "passed": false,
-    "vix": 24.47,
+    "vix": 24.42,
     "max_vix": 25.0,
     "vix_ok": true,
     "soxx_price": 128.4,
@@ -4013,7 +4013,7 @@
     "market_stabilization": {
       "symbol": "005930",
       "passed": false,
-      "vix": 24.47,
+      "vix": 24.42,
       "max_vix": 25.0,
       "vix_ok": true,
       "soxx_price": 128.4,
