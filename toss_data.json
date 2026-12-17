@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-18 06:50:01",
+  "updated_at": "2026-12-18 06:55:41",
   "account_no": "17601069723",
   "battery": "84% (⚡ NOT_CHARGING)",
   "tot_rate": 1.66,
   "mkt_val_krw": 4486000,
   "tot_pchs_krw": 4399000,
   "pnl_krw": 87000,
-  "mkt_val_usd": 773.03,
+  "mkt_val_usd": 773.06,
   "tot_pchs_usd": 777.53,
-  "pnl_usd": -4.5,
+  "pnl_usd": -4.47,
   "fx_rate": 1341.3,
   "realized_pnl": {
     "source": "toss_ledger",
@@ -26,18 +26,18 @@
     "win_count": 4,
     "loss_count": 12,
     "fx_rate": 1341.3,
-    "updated_at": "2026-12-18 06:50:00"
+    "updated_at": "2026-12-18 06:55:40"
   },
   "krw_cash": 4055489,
   "usd_cash": 1938.0,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-18T06:49:16+09:00"
+      "checked_at": "2026-12-18T06:55:36+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-18T06:49:16+09:00"
+      "checked_at": "2026-12-18T06:55:36+09:00"
     }
   },
   "holding_count": 4,
@@ -190,10 +190,10 @@
       "marketCountry": "US",
       "currency": "USD",
       "quantity": 8.0,
-      "lastPrice": 33.76,
+      "lastPrice": 33.77,
       "averagePurchasePrice": 34.3043,
-      "profitLossRate": -1.58,
-      "profitLossAmount": -4.3544,
+      "profitLossRate": -1.55,
+      "profitLossAmount": -4.2744,
       "rsi": 39.1,
       "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
       "ai_decision": "홀딩 관망",
@@ -261,10 +261,10 @@
       "marketCountry": "US",
       "currency": "USD",
       "quantity": 5.0,
-      "lastPrice": 100.59,
+      "lastPrice": 100.58,
       "averagePurchasePrice": 100.62,
-      "profitLossRate": -0.02,
-      "profitLossAmount": -0.15,
+      "profitLossRate": -0.03,
+      "profitLossAmount": -0.2,
       "rsi": 54.3,
       "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
       "ai_decision": "홀딩 관망",
@@ -332,10 +332,10 @@
     "grade": "🔴 리스크 경고",
     "semi_ratio": 80.7,
     "kr_eval": 4486000.0,
-    "us_eval": 773.03,
+    "us_eval": 773.06,
     "growth_eval": 0.0,
-    "div_eval": 270.08,
-    "park_eval": 502.95,
+    "div_eval": 270.16,
+    "park_eval": 502.9,
     "diagnoses": [
       "⚠️ 국내 계좌 반도체 비중 과다 (80.7%)",
       "⚠️ 미국 빅테크 성장주 0% (배당·채권 100% 편중)"
