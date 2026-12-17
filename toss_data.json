@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-18 06:26:09",
+  "updated_at": "2026-12-18 06:31:49",
   "account_no": "17601069723",
   "battery": "84% (⚡ NOT_CHARGING)",
   "tot_rate": 1.66,
   "mkt_val_krw": 4486000,
   "tot_pchs_krw": 4399000,
   "pnl_krw": 87000,
-  "mkt_val_usd": 773.22,
+  "mkt_val_usd": 773.19,
   "tot_pchs_usd": 777.53,
-  "pnl_usd": -4.31,
-  "fx_rate": 1341.8,
+  "pnl_usd": -4.34,
+  "fx_rate": 1341.3,
   "realized_pnl": {
     "source": "toss_ledger",
     "baseline_set": true,
@@ -21,23 +21,23 @@
     "bot_usd": -15.32,
     "total_krw": -2112489,
     "total_usd": -15.32,
-    "total_krw_equiv": -2133045,
+    "total_krw_equiv": -2133038,
     "trade_count": 16,
     "win_count": 4,
     "loss_count": 12,
-    "fx_rate": 1341.8,
-    "updated_at": "2026-12-18 06:26:08"
+    "fx_rate": 1341.3,
+    "updated_at": "2026-12-18 06:31:48"
   },
   "krw_cash": 4055489,
   "usd_cash": 1938.0,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-18T06:25:29+09:00"
+      "checked_at": "2026-12-18T06:31:44+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-18T06:25:29+09:00"
+      "checked_at": "2026-12-18T06:31:44+09:00"
     }
   },
   "holding_count": 4,
@@ -190,10 +190,10 @@
       "marketCountry": "US",
       "currency": "USD",
       "quantity": 8.0,
-      "lastPrice": 33.79,
+      "lastPrice": 33.78,
       "averagePurchasePrice": 34.3043,
-      "profitLossRate": -1.49,
-      "profitLossAmount": -4.1144,
+      "profitLossRate": -1.52,
+      "profitLossAmount": -4.1944,
       "rsi": 39.1,
       "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
       "ai_decision": "홀딩 관망",
@@ -261,10 +261,10 @@
       "marketCountry": "US",
       "currency": "USD",
       "quantity": 5.0,
-      "lastPrice": 100.58,
+      "lastPrice": 100.59,
       "averagePurchasePrice": 100.62,
-      "profitLossRate": -0.03,
-      "profitLossAmount": -0.2,
+      "profitLossRate": -0.02,
+      "profitLossAmount": -0.15,
       "rsi": 54.3,
       "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
       "ai_decision": "홀딩 관망",
@@ -328,20 +328,21 @@
     }
   ],
   "portfolio_health": {
-    "score": 72,
-    "grade": "🟡 보통 (개선 권장)",
+    "score": 62,
+    "grade": "🔴 리스크 경고",
     "semi_ratio": 80.7,
     "kr_eval": 4486000.0,
-    "us_eval": 773.22,
+    "us_eval": 773.19,
     "growth_eval": 0.0,
-    "div_eval": 270.32,
-    "park_eval": 502.9,
+    "div_eval": 270.24,
+    "park_eval": 502.95,
     "diagnoses": [
       "⚠️ 국내 계좌 반도체 비중 과다 (80.7%)",
-      "✅ 미국 성장-배당 밸런스 유지 중"
+      "⚠️ 미국 빅테크 성장주 0% (배당·채권 100% 편중)"
     ],
     "prescriptions": [
-      "반도체 추가 매수 보류 및 타 업종 분산 검토"
+      "반도체 추가 매수 보류 및 타 업종 분산 검토",
+      "달러 예수금으로 SGOV 파킹과 함께 S&P500(VOO) 또는 엔비디아(NVDA) 소수점 적립으로 성장성 보강 권장"
     ]
   },
   "ai_recommendations": [
@@ -3837,7 +3838,7 @@
   "market_stabilization_gate": {
     "symbol": "005930",
     "passed": false,
-    "vix": 20.36,
+    "vix": 20.38,
     "max_vix": 25.0,
     "vix_ok": true,
     "soxx_price": 148.78,
@@ -3944,7 +3945,7 @@
     "market_stabilization": {
       "symbol": "005930",
       "passed": false,
-      "vix": 20.36,
+      "vix": 20.38,
       "max_vix": 25.0,
       "vix_ok": true,
       "soxx_price": 148.78,
@@ -4011,9 +4012,9 @@
       "auto_execute": false,
       "action": "NOTIFY_MANUAL_CONFIRM",
       "held_qty": 5.0,
-      "benchmark_price": 719.05,
+      "benchmark_price": 719.14,
       "benchmark_high_52w": 781.62,
-      "live_drawdown_pct": -8.01
+      "live_drawdown_pct": -7.99
     },
     "direction2_reentry_plan": {
       "enabled": false,
