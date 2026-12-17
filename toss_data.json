@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 11:40:58",
+  "updated_at": "2026-12-17 11:47:44",
   "account_no": "17601069723",
   "battery": "81% (🔋 DISCHARGING)",
   "tot_rate": 0.55,
@@ -9,7 +9,7 @@
   "mkt_val_usd": 768.58,
   "tot_pchs_usd": 777.53,
   "pnl_usd": -8.95,
-  "fx_rate": 1349.9,
+  "fx_rate": 1347.8,
   "realized_pnl": {
     "source": "toss_ledger",
     "baseline_set": true,
@@ -21,23 +21,23 @@
     "bot_usd": -15.32,
     "total_krw": -2112489,
     "total_usd": -15.32,
-    "total_krw_equiv": -2133169,
+    "total_krw_equiv": -2133137,
     "trade_count": 16,
     "win_count": 4,
     "loss_count": 12,
-    "fx_rate": 1349.9,
-    "updated_at": "2026-12-17 11:40:57"
+    "fx_rate": 1347.8,
+    "updated_at": "2026-12-17 11:47:43"
   },
   "krw_cash": 3455489,
   "usd_cash": 1938.0,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-17T11:40:25+09:00"
+      "checked_at": "2026-12-17T11:47:39+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-17T11:40:25+09:00"
+      "checked_at": "2026-12-17T11:47:39+09:00"
     }
   },
   "holding_count": 4,
@@ -53,7 +53,7 @@
       "profitLossRate": 3.46,
       "profitLossAmount": 29000.0,
       "rsi": 58.6,
-      "investor_summary": "최근(12-17) 순매수: 외인 +851주, 기관 0주 | [5일누적: 외인 +100,306주, 기관 -65,879주]",
+      "investor_summary": "최근(12-17) 순매수: 외인 +793주, 기관 0주 | [5일누적: 외인 +100,248주, 기관 -65,879주]",
       "ai_decision": "홀딩 관망",
       "ai_score": 80,
       "ai_action_tip": "퀀트 관제 홀딩 (손절 -6.5% · 목표트레일링 +10.5% · MA20 추세 추적 중)",
@@ -101,7 +101,7 @@
         "candle_desc": "아래꼬리 양봉 반등(저점 대비 +1.9%)",
         "wick_penalty": false,
         "rs_alpha_pct": 8.0,
-        "flow_short": "외 +851 · 기 0",
+        "flow_short": "외 +793 · 기 0",
         "quant_score": 80,
         "ai_catalyst_score": 0,
         "ai_fatal_risk": false,
@@ -124,7 +124,7 @@
       "profitLossRate": 0.11,
       "profitLossAmount": 4000.0,
       "rsi": 42.7,
-      "investor_summary": "최근(12-17) 순매수: 외인 -1,997,177주, 기관 +780,000주 | [5일누적: 외인 -20,220,461주, 기관 +3,503,604주]",
+      "investor_summary": "최근(12-17) 순매수: 외인 -2,012,914주, 기관 +780,000주 | [5일누적: 외인 -20,236,198주, 기관 +3,503,604주]",
       "ai_decision": "홀딩 관망",
       "ai_score": 60,
       "ai_action_tip": "🔒 사용자 수동전용 잠금 종목(+0.11%) — 봇 자동매수·자동매도·손절 완전 제외 (토스 앱 직접 운용)",
@@ -168,11 +168,11 @@
         "atr_pct": 5.34,
         "hard_stop_pct": -6.5,
         "target_tp_pct": 10.5,
-        "vol_ratio_pct": 143.0,
+        "vol_ratio_pct": 141.0,
         "candle_desc": "윗꼬리 음봉 저항(고점 대비 -1.8%)",
         "wick_penalty": true,
         "rs_alpha_pct": -8.2,
-        "flow_short": "외 -199.7만 · 기 +78.0만",
+        "flow_short": "외 -201.3만 · 기 +78.0만",
         "quant_score": 46,
         "ai_catalyst_score": 2,
         "ai_fatal_risk": false,
@@ -3846,7 +3846,7 @@
     "soxx_ok": true,
     "kr_regime_ok": true,
     "kr_regime_label": "☀️ 정상·강세장 (당일 장중 실시간 코스피200 +2.36%, 20일선 상회 — 표준 매수기준 적용) [매크로 보강: 원달러 급등(+1.66% +3점)]",
-    "stock_price": 178400.0,
+    "stock_price": 178300.0,
     "stock_ma5": 175960.0,
     "stock_ma5_ok": true,
     "foreign_ok": false,
@@ -3953,7 +3953,7 @@
       "soxx_ok": true,
       "kr_regime_ok": true,
       "kr_regime_label": "☀️ 정상·강세장 (당일 장중 실시간 코스피200 +2.36%, 20일선 상회 — 표준 매수기준 적용) [매크로 보강: 원달러 급등(+1.66% +3점)]",
-      "stock_price": 178400.0,
+      "stock_price": 178300.0,
       "stock_ma5": 175960.0,
       "stock_ma5_ok": true,
       "foreign_ok": false,
