@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 07:49:48",
+  "updated_at": "2026-12-18 07:55:28",
   "account_no": "17601069723",
   "battery": "84% (⚡ NOT_CHARGING)",
   "tot_rate": 1.65,
@@ -26,18 +26,18 @@
     "win_count": 4,
     "loss_count": 12,
     "fx_rate": 1341.8,
-    "updated_at": "2026-12-18 07:49:47"
+    "updated_at": "2026-12-18 07:55:27"
   },
   "krw_cash": 4055489,
   "usd_cash": 1938.0,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-18T07:49:13+09:00"
+      "checked_at": "2026-12-18T07:55:22+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-18T07:49:14+09:00"
+      "checked_at": "2026-12-18T07:55:23+09:00"
     }
   },
   "holding_count": 4,
