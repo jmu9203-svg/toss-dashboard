@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-18 06:14:07",
+  "updated_at": "2026-12-18 06:19:51",
   "account_no": "17601069723",
   "battery": "85% (⚡ NOT_CHARGING)",
-  "tot_rate": 1.65,
+  "tot_rate": 1.66,
   "mkt_val_krw": 4486000,
   "tot_pchs_krw": 4399000,
   "pnl_krw": 87000,
-  "mkt_val_usd": 772.98,
+  "mkt_val_usd": 773.11,
   "tot_pchs_usd": 777.53,
-  "pnl_usd": -4.55,
+  "pnl_usd": -4.42,
   "fx_rate": 1341.8,
   "realized_pnl": {
     "source": "toss_ledger",
@@ -26,18 +26,18 @@
     "win_count": 4,
     "loss_count": 12,
     "fx_rate": 1341.8,
-    "updated_at": "2026-12-18 06:14:06"
+    "updated_at": "2026-12-18 06:19:50"
   },
   "krw_cash": 4055489,
   "usd_cash": 1938.0,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-18T06:13:34+09:00"
+      "checked_at": "2026-12-18T06:19:45+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-18T06:13:34+09:00"
+      "checked_at": "2026-12-18T06:19:45+09:00"
     }
   },
   "holding_count": 4,
@@ -190,10 +190,10 @@
       "marketCountry": "US",
       "currency": "USD",
       "quantity": 8.0,
-      "lastPrice": 33.76,
+      "lastPrice": 33.77,
       "averagePurchasePrice": 34.3043,
-      "profitLossRate": -1.58,
-      "profitLossAmount": -4.3544,
+      "profitLossRate": -1.55,
+      "profitLossAmount": -4.2744,
       "rsi": 39.1,
       "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
       "ai_decision": "홀딩 관망",
@@ -261,10 +261,10 @@
       "marketCountry": "US",
       "currency": "USD",
       "quantity": 5.0,
-      "lastPrice": 100.58,
+      "lastPrice": 100.59,
       "averagePurchasePrice": 100.62,
-      "profitLossRate": -0.03,
-      "profitLossAmount": -0.2,
+      "profitLossRate": -0.02,
+      "profitLossAmount": -0.15,
       "rsi": 54.3,
       "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
       "ai_decision": "홀딩 관망",
@@ -332,10 +332,10 @@
     "grade": "🟡 보통 (개선 권장)",
     "semi_ratio": 80.7,
     "kr_eval": 4486000.0,
-    "us_eval": 772.98,
+    "us_eval": 773.11,
     "growth_eval": 0.0,
-    "div_eval": 270.08,
-    "park_eval": 502.9,
+    "div_eval": 270.16,
+    "park_eval": 502.95,
     "diagnoses": [
       "⚠️ 국내 계좌 반도체 비중 과다 (80.7%)",
       "✅ 미국 성장-배당 밸런스 유지 중"
@@ -3837,7 +3837,7 @@
   "market_stabilization_gate": {
     "symbol": "005930",
     "passed": false,
-    "vix": 20.26,
+    "vix": 20.27,
     "max_vix": 25.0,
     "vix_ok": true,
     "soxx_price": 148.78,
@@ -3944,7 +3944,7 @@
     "market_stabilization": {
       "symbol": "005930",
       "passed": false,
-      "vix": 20.26,
+      "vix": 20.27,
       "max_vix": 25.0,
       "vix_ok": true,
       "soxx_price": 148.78,
