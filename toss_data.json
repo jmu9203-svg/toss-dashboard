@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17 16:15:08",
+  "updated_at": "2026-12-17 16:20:51",
   "account_no": "17601069723",
-  "battery": "72% (🔋 DISCHARGING)",
+  "battery": "71% (🔋 DISCHARGING)",
   "tot_rate": 0.62,
   "mkt_val_krw": 4436000,
   "tot_pchs_krw": 4399000,
@@ -9,7 +9,7 @@
   "mkt_val_usd": 768.42,
   "tot_pchs_usd": 777.53,
   "pnl_usd": -9.11,
-  "fx_rate": 1345.4,
+  "fx_rate": 1345.9,
   "realized_pnl": {
     "source": "toss_ledger",
     "baseline_set": true,
@@ -21,23 +21,23 @@
     "bot_usd": -15.32,
     "total_krw": -2112489,
     "total_usd": -15.32,
-    "total_krw_equiv": -2133101,
+    "total_krw_equiv": -2133108,
     "trade_count": 16,
     "win_count": 4,
     "loss_count": 12,
-    "fx_rate": 1345.4,
-    "updated_at": "2026-12-17 16:15:07"
+    "fx_rate": 1345.9,
+    "updated_at": "2026-12-17 16:20:50"
   },
   "krw_cash": 3455489,
   "usd_cash": 1938.0,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-17T16:14:35+09:00"
+      "checked_at": "2026-12-17T16:20:44+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-17T16:14:35+09:00"
+      "checked_at": "2026-12-17T16:20:45+09:00"
     }
   },
   "holding_count": 4,
@@ -156,10 +156,10 @@
       "auto_sell_protected": true,
       "manual_only_locked": true,
       "quant_factors": {
-        "ma20": 182640.0,
+        "ma20": 182645.0,
         "above_ma20": false,
         "ma20_gap_pct": -2.2,
-        "ma60": 214610.0,
+        "ma60": 214611.67,
         "ma20_above_ma60": false,
         "rsi": 42.9,
         "breakout_10d": false,
@@ -168,7 +168,7 @@
         "atr_pct": 5.34,
         "hard_stop_pct": -6.5,
         "target_tp_pct": 10.5,
-        "vol_ratio_pct": 91.0,
+        "vol_ratio_pct": 92.0,
         "candle_desc": "음봉 조정",
         "wick_penalty": false,
         "rs_alpha_pct": -8.6,
@@ -3483,13 +3483,11 @@
       "buy_allowed": true,
       "short_label": "☀️ 강세·정상장",
       "base_threshold": 75,
-      "threshold_bonus": 3,
-      "effective_threshold": 78,
-      "cutoff_text": "78점",
-      "macro_stress_bonus": 3,
-      "macro_stress_tags": [
-        "원달러 급등(+1.58% +3점)"
-      ],
+      "threshold_bonus": 0,
+      "effective_threshold": 75,
+      "cutoff_text": "75점",
+      "macro_stress_bonus": 0,
+      "macro_stress_tags": [],
       "vix": 23.77,
       "idx_change": 2.45
     },
@@ -3845,9 +3843,9 @@
     "soxx_ma5": 131.42,
     "soxx_ok": true,
     "kr_regime_ok": true,
-    "kr_regime_label": "☀️ 정상·강세장 (당일 마감 기준 코스피200 +2.45%, 20일선 상회 — 표준 매수기준 적용) [매크로 보강: 원달러 급등(+1.58% +3점)]",
-    "stock_price": 178700.0,
-    "stock_ma5": 176040.0,
+    "kr_regime_label": "☀️ 정상·강세장 (당일 마감 기준 코스피200 +2.45%, 20일선 상회 — 표준 매수기준 적용)",
+    "stock_price": 178600.0,
+    "stock_ma5": 176020.0,
     "stock_ma5_ok": true,
     "foreign_ok": false,
     "foreign_streak_days": 0,
@@ -3952,9 +3950,9 @@
       "soxx_ma5": 131.42,
       "soxx_ok": true,
       "kr_regime_ok": true,
-      "kr_regime_label": "☀️ 정상·강세장 (당일 마감 기준 코스피200 +2.45%, 20일선 상회 — 표준 매수기준 적용) [매크로 보강: 원달러 급등(+1.58% +3점)]",
-      "stock_price": 178700.0,
-      "stock_ma5": 176040.0,
+      "kr_regime_label": "☀️ 정상·강세장 (당일 마감 기준 코스피200 +2.45%, 20일선 상회 — 표준 매수기준 적용)",
+      "stock_price": 178600.0,
+      "stock_ma5": 176020.0,
       "stock_ma5_ok": true,
       "foreign_ok": false,
       "foreign_streak_days": 0,
