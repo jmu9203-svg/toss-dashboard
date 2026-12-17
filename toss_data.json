@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 05:22:15",
+  "updated_at": "2026-12-18 05:29:07",
   "account_no": "17601069723",
   "battery": "85% (⚡ NOT_CHARGING)",
   "tot_rate": 1.63,
@@ -26,18 +26,18 @@
     "win_count": 4,
     "loss_count": 12,
     "fx_rate": 1341.8,
-    "updated_at": "2026-12-18 05:22:14"
+    "updated_at": "2026-12-18 05:29:06"
   },
   "krw_cash": 4055489,
   "usd_cash": 1938.0,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-18T05:21:41+09:00"
+      "checked_at": "2026-12-18T05:29:01+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-18T05:21:42+09:00"
+      "checked_at": "2026-12-18T05:29:02+09:00"
     }
   },
   "holding_count": 4,
@@ -239,7 +239,7 @@
         "atr_pct": 1.38,
         "hard_stop_pct": -4.5,
         "target_tp_pct": 6.0,
-        "vol_ratio_pct": 94.0,
+        "vol_ratio_pct": 92.0,
         "candle_desc": "양봉 유지",
         "wick_penalty": false,
         "rs_alpha_pct": -0.5,
@@ -310,7 +310,7 @@
         "atr_pct": 0.04,
         "hard_stop_pct": -4.5,
         "target_tp_pct": 6.0,
-        "vol_ratio_pct": 112.0,
+        "vol_ratio_pct": 109.0,
         "candle_desc": "양봉 유지",
         "wick_penalty": false,
         "rs_alpha_pct": 2.5,
@@ -3504,8 +3504,8 @@
       "macro_stress_tags": [
         "US 네마녀의날(+5점)"
       ],
-      "vix": 20.13,
-      "idx_change": 3.18
+      "vix": 20.17,
+      "idx_change": 3.19
     }
   },
   "recent_orders": [
@@ -3841,8 +3841,8 @@
     "vix": 20.18,
     "max_vix": 25.0,
     "vix_ok": true,
-    "soxx_price": 147.66,
-    "soxx_ma5": 135.2,
+    "soxx_price": 147.73,
+    "soxx_ma5": 135.22,
     "soxx_ok": true,
     "kr_regime_ok": true,
     "kr_regime_label": "☀️ 정상·강세장 (직전 거래일 마감 기준 코스피200 +2.45%, 20일선 상회 — 표준 매수기준 적용)",
@@ -3948,8 +3948,8 @@
       "vix": 20.18,
       "max_vix": 25.0,
       "vix_ok": true,
-      "soxx_price": 147.66,
-      "soxx_ma5": 135.2,
+      "soxx_price": 147.73,
+      "soxx_ma5": 135.22,
       "soxx_ok": true,
       "kr_regime_ok": true,
       "kr_regime_label": "☀️ 정상·강세장 (직전 거래일 마감 기준 코스피200 +2.45%, 20일선 상회 — 표준 매수기준 적용)",
@@ -4012,7 +4012,7 @@
       "auto_execute": false,
       "action": "NOTIFY_MANUAL_CONFIRM",
       "held_qty": 5.0,
-      "benchmark_price": 718.44,
+      "benchmark_price": 718.43,
       "benchmark_high_52w": 781.62,
       "live_drawdown_pct": -8.08
     },
