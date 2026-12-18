@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 16:51:19",
+  "updated_at": "2026-12-18 16:56:59",
   "account_no": "17601069723",
   "battery": "67% (🔋 DISCHARGING)",
   "tot_rate": 0.7,
@@ -9,7 +9,7 @@
   "mkt_val_usd": 771.97,
   "tot_pchs_usd": 777.53,
   "pnl_usd": -5.56,
-  "fx_rate": 1344.4,
+  "fx_rate": 1343.8,
   "realized_pnl": {
     "source": "toss_ledger",
     "baseline_set": true,
@@ -21,23 +21,23 @@
     "bot_usd": -15.32,
     "total_krw": -2112489,
     "total_usd": -15.32,
-    "total_krw_equiv": -2133085,
+    "total_krw_equiv": -2133076,
     "trade_count": 16,
     "win_count": 4,
     "loss_count": 12,
-    "fx_rate": 1344.4,
-    "updated_at": "2026-12-18 16:51:18"
+    "fx_rate": 1343.8,
+    "updated_at": "2026-12-18 16:56:58"
   },
   "krw_cash": 4355489,
   "usd_cash": 1938.0,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-18T16:50:44+09:00"
+      "checked_at": "2026-12-18T16:56:53+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-18T16:50:44+09:00"
+      "checked_at": "2026-12-18T16:56:53+09:00"
     }
   },
   "holding_count": 4,
@@ -97,7 +97,7 @@
         "atr_pct": 4.29,
         "hard_stop_pct": -6.5,
         "target_tp_pct": 10.5,
-        "vol_ratio_pct": 199.0,
+        "vol_ratio_pct": 200.0,
         "candle_desc": "아래꼬리 양봉 반등(저점 대비 +3.5%)",
         "wick_penalty": false,
         "rs_alpha_pct": 3.9,
@@ -123,7 +123,7 @@
       "averagePurchasePrice": 178100.0,
       "profitLossRate": -0.33,
       "profitLossAmount": -12000.0,
-      "rsi": 42.6,
+      "rsi": 42.5,
       "investor_summary": "최근(12-18) 순매수: 외인 -452,296주, 기관 -350,101주 (개인 +636,109주) | [5일누적: 외인 -14,394,344주, 기관 +6,115,934주]",
       "ai_decision": "홀딩 관망",
       "ai_score": 60,
@@ -156,12 +156,12 @@
       "auto_sell_protected": true,
       "manual_only_locked": true,
       "quant_factors": {
-        "ma20": 182585.0,
+        "ma20": 182580.0,
         "above_ma20": false,
         "ma20_gap_pct": -2.8,
-        "ma60": 213023.33,
+        "ma60": 213021.67,
         "ma20_above_ma60": false,
-        "rsi": 42.6,
+        "rsi": 42.5,
         "breakout_10d": false,
         "breakout_20d": false,
         "engine_status": "돌파 대기",
@@ -3483,7 +3483,7 @@
       "cutoff_text": "78점",
       "macro_stress_bonus": 3,
       "macro_stress_tags": [
-        "원달러 급등(+1.56% +3점)"
+        "원달러 급등(+1.52% +3점)"
       ],
       "vix": 20.38,
       "idx_change": -0.18
@@ -3842,9 +3842,9 @@
     "soxx_ma5": 135.43,
     "soxx_ok": true,
     "kr_regime_ok": true,
-    "kr_regime_label": "☀️ 정상·강세장 (당일 마감 기준 코스피200 -0.18%, 20일선 상회 — 표준 매수기준 적용) [매크로 보강: 원달러 급등(+1.56% +3점)]",
+    "kr_regime_label": "☀️ 정상·강세장 (당일 마감 기준 코스피200 -0.18%, 20일선 상회 — 표준 매수기준 적용) [매크로 보강: 원달러 급등(+1.52% +3점)]",
     "stock_price": 177400.0,
-    "stock_ma5": 176060.0,
+    "stock_ma5": 176040.0,
     "stock_ma5_ok": true,
     "foreign_ok": false,
     "foreign_streak_days": 0,
@@ -3949,9 +3949,9 @@
       "soxx_ma5": 135.43,
       "soxx_ok": true,
       "kr_regime_ok": true,
-      "kr_regime_label": "☀️ 정상·강세장 (당일 마감 기준 코스피200 -0.18%, 20일선 상회 — 표준 매수기준 적용) [매크로 보강: 원달러 급등(+1.56% +3점)]",
+      "kr_regime_label": "☀️ 정상·강세장 (당일 마감 기준 코스피200 -0.18%, 20일선 상회 — 표준 매수기준 적용) [매크로 보강: 원달러 급등(+1.52% +3점)]",
       "stock_price": 177400.0,
-      "stock_ma5": 176060.0,
+      "stock_ma5": 176040.0,
       "stock_ma5_ok": true,
       "foreign_ok": false,
       "foreign_streak_days": 0,
