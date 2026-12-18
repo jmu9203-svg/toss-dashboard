@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 03:29:10",
+  "updated_at": "2026-12-19 03:35:54",
   "account_no": "17601069723",
   "battery": "85% (⚡ NOT_CHARGING)",
   "tot_rate": 0.85,
@@ -9,7 +9,7 @@
   "mkt_val_usd": 775.1,
   "tot_pchs_usd": 777.53,
   "pnl_usd": -2.43,
-  "fx_rate": 1342.9,
+  "fx_rate": 1345.0,
   "realized_pnl": {
     "source": "toss_ledger",
     "baseline_set": true,
@@ -21,23 +21,23 @@
     "bot_usd": -15.32,
     "total_krw": -2112489,
     "total_usd": -15.32,
-    "total_krw_equiv": -2133062,
+    "total_krw_equiv": -2133094,
     "trade_count": 16,
     "win_count": 4,
     "loss_count": 12,
-    "fx_rate": 1342.9,
-    "updated_at": "2026-12-19 03:29:09"
+    "fx_rate": 1345.0,
+    "updated_at": "2026-12-19 03:35:53"
   },
   "krw_cash": 4355489,
   "usd_cash": 1938.0,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-19T03:28:29+09:00"
+      "checked_at": "2026-12-19T03:35:50+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-19T03:28:29+09:00"
+      "checked_at": "2026-12-19T03:35:50+09:00"
     }
   },
   "holding_count": 4,
@@ -239,7 +239,7 @@
         "atr_pct": 1.46,
         "hard_stop_pct": -4.5,
         "target_tp_pct": 6.0,
-        "vol_ratio_pct": 109.0,
+        "vol_ratio_pct": 110.0,
         "candle_desc": "양봉 유지",
         "wick_penalty": false,
         "rs_alpha_pct": -1.6,
@@ -310,7 +310,7 @@
         "atr_pct": 0.06,
         "hard_stop_pct": -4.5,
         "target_tp_pct": 6.0,
-        "vol_ratio_pct": 140.0,
+        "vol_ratio_pct": 139.0,
         "candle_desc": "양봉 유지",
         "wick_penalty": false,
         "rs_alpha_pct": -1.9,
@@ -3498,8 +3498,8 @@
       "cutoff_text": "75점",
       "macro_stress_bonus": 0,
       "macro_stress_tags": [],
-      "vix": 18.16,
-      "idx_change": 1.26
+      "vix": 18.1,
+      "idx_change": 1.34
     }
   },
   "recent_orders": [
@@ -3832,10 +3832,10 @@
   "market_stabilization_gate": {
     "symbol": "005930",
     "passed": false,
-    "vix": 18.14,
+    "vix": 18.09,
     "max_vix": 25.0,
     "vix_ok": true,
-    "soxx_price": 148.42,
+    "soxx_price": 148.4,
     "soxx_ma5": 138.36,
     "soxx_ok": true,
     "kr_regime_ok": true,
@@ -3939,10 +3939,10 @@
     "market_stabilization": {
       "symbol": "005930",
       "passed": false,
-      "vix": 18.14,
+      "vix": 18.09,
       "max_vix": 25.0,
       "vix_ok": true,
-      "soxx_price": 148.42,
+      "soxx_price": 148.4,
       "soxx_ma5": 138.36,
       "soxx_ok": true,
       "kr_regime_ok": true,
