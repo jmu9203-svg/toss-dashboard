@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-19 09:34:55",
+  "updated_at": "2026-12-19 09:40:38",
   "account_no": "17601069723",
   "battery": "85% (⚡ NOT_CHARGING)",
-  "tot_rate": 0.86,
+  "tot_rate": 0.87,
   "mkt_val_krw": 4440000,
   "tot_pchs_krw": 4399000,
   "pnl_krw": 41000,
-  "mkt_val_usd": 775.66,
+  "mkt_val_usd": 775.82,
   "tot_pchs_usd": 777.53,
-  "pnl_usd": -1.87,
+  "pnl_usd": -1.71,
   "fx_rate": 1345.0,
   "realized_pnl": {
     "source": "toss_ledger",
@@ -26,18 +26,18 @@
     "win_count": 4,
     "loss_count": 12,
     "fx_rate": 1345.0,
-    "updated_at": "2026-12-19 09:34:54"
+    "updated_at": "2026-12-19 09:40:37"
   },
   "krw_cash": 4355489,
   "usd_cash": 1938.0,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-19T09:34:21+09:00"
+      "checked_at": "2026-12-19T09:40:28+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-19T09:34:21+09:00"
+      "checked_at": "2026-12-19T09:40:29+09:00"
     }
   },
   "holding_count": 4,
@@ -190,17 +190,17 @@
       "marketCountry": "US",
       "currency": "USD",
       "quantity": 8.0,
-      "lastPrice": 34.27,
+      "lastPrice": 34.29,
       "averagePurchasePrice": 34.3043,
-      "profitLossRate": -0.09,
-      "profitLossAmount": -0.2744,
+      "profitLossRate": -0.04,
+      "profitLossAmount": -0.1144,
       "rsi": 45.3,
       "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
       "ai_decision": "홀딩 관망",
       "ai_score": 62,
       "ai_action_tip": "보호/수동전용 종목 — 봇 자동 추매·익절·손절 제외",
-      "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Groq:gpt-oss-120b(통과 촉매+0), Google:3.5-flash-lite(통과 촉매+1))] SCHD는 현재 20일 이동평균 아래에서 단기 조정 국면에 있으나 양봉이 지속되고 거래량도 평균 수준을 유지하고 있습니다. 최근 배당 관련 뉴스와 연말 배당기준일 변경 기대감이 있으나, 실질적인 호재나 악재는 확인되지 않아 중립적인 평가입니다.",
-      "checked_at": "2026-12-19 05:35:29",
+      "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Groq:gpt-oss-120b(통과 촉매+0), Google:3.5-flash-lite(통과 촉매+1))] SCHD는 현재 20일 이동평균선 아래에서 단기 조정 국면에 있으나, 양봉이 지속되고 거래량이 평균 수준을 유지해 매수 압력이 크게 약화되지 않았습니다. 배당 중심의 방어형 ETF 특성상 단기 변동성은 제한적이며, 향후 배당 지급 및 주주환원 모멘텀에 긍정적인 기대가 있습니다.",
+      "checked_at": "2026-12-19 09:40:31",
       "decision_engine": "QUANT_DECIDES",
       "quant_score": 62,
       "ai_catalyst_score": 0,
@@ -229,7 +229,7 @@
       "quant_factors": {
         "ma20": 34.71,
         "above_ma20": false,
-        "ma20_gap_pct": -1.3,
+        "ma20_gap_pct": -1.2,
         "ma60": 34.56,
         "ma20_above_ma60": true,
         "rsi": 45.3,
@@ -328,20 +328,21 @@
     }
   ],
   "portfolio_health": {
-    "score": 72,
-    "grade": "🟡 보통 (개선 권장)",
+    "score": 62,
+    "grade": "🔴 리스크 경고",
     "semi_ratio": 80.0,
     "kr_eval": 4440000.0,
-    "us_eval": 775.66,
+    "us_eval": 775.82,
     "growth_eval": 0.0,
-    "div_eval": 274.16,
+    "div_eval": 274.32,
     "park_eval": 501.5,
     "diagnoses": [
       "⚠️ 국내 계좌 반도체 비중 과다 (80.0%)",
-      "✅ 미국 성장-배당 밸런스 유지 중"
+      "⚠️ 미국 빅테크 성장주 0% (배당·채권 100% 편중)"
     ],
     "prescriptions": [
-      "반도체 추가 매수 보류 및 타 업종 분산 검토"
+      "반도체 추가 매수 보류 및 타 업종 분산 검토",
+      "달러 예수금으로 SGOV 파킹과 함께 S&P500(VOO) 또는 엔비디아(NVDA) 소수점 적립으로 성장성 보강 권장"
     ]
   },
   "ai_recommendations": [
@@ -3460,10 +3461,10 @@
       "is_open": true,
       "is_trading_day": true,
       "is_in_session": false,
-      "is_extended_exit_active": true,
-      "session_phase": "AFTER",
-      "session_status": "🌙 애프터마켓 (23h 방어감시)",
-      "session_color": "#a78bfa",
+      "is_extended_exit_active": false,
+      "session_phase": "BLACKOUT",
+      "session_status": "⏸️ 세션 전환·점검",
+      "session_color": "#94a3b8",
       "reason": "평일 정상 개장일",
       "is_half_day": false,
       "daylight_saving": false,
