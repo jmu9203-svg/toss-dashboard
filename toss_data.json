@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-21 16:15:21",
+  "updated_at": "2026-12-21 16:21:04",
   "account_no": "17601069723",
   "battery": "73% (🔋 DISCHARGING)",
-  "tot_rate": 3.77,
-  "mkt_val_krw": 4703200,
+  "tot_rate": 3.8,
+  "mkt_val_krw": 4705200,
   "tot_pchs_krw": 4492000,
-  "pnl_krw": 211200,
-  "mkt_val_usd": 774.41,
+  "pnl_krw": 213200,
+  "mkt_val_usd": 774.33,
   "tot_pchs_usd": 777.53,
-  "pnl_usd": -3.12,
+  "pnl_usd": -3.2,
   "fx_rate": 1333.3,
   "realized_pnl": {
     "source": "toss_ledger",
@@ -26,18 +26,18 @@
     "win_count": 4,
     "loss_count": 12,
     "fx_rate": 1333.3,
-    "updated_at": "2026-12-21 16:15:20"
+    "updated_at": "2026-12-21 16:21:03"
   },
   "krw_cash": 4262509,
   "usd_cash": 1938.0,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-21T16:14:45+09:00"
+      "checked_at": "2026-12-21T16:20:55+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-21T16:14:45+09:00"
+      "checked_at": "2026-12-21T16:20:56+09:00"
     }
   },
   "holding_count": 5,
@@ -48,11 +48,11 @@
       "marketCountry": "KR",
       "currency": "KRW",
       "quantity": 4.0,
-      "lastPrice": 225000.0,
+      "lastPrice": 225500.0,
       "averagePurchasePrice": 209250.0,
-      "profitLossRate": 7.52,
-      "profitLossAmount": 63000.0,
-      "rsi": 64.4,
+      "profitLossRate": 7.76,
+      "profitLossAmount": 65000.0,
+      "rsi": 64.7,
       "investor_summary": "최근(12-21) 순매수: 외인 -17,507주, 기관 +15,041주 (개인 +593주) | [5일누적: 외인 -89,493주, 기관 +166,842주]",
       "ai_decision": "홀딩 관망",
       "ai_score": 77,
@@ -85,12 +85,12 @@
       "auto_sell_protected": false,
       "manual_only_locked": false,
       "quant_factors": {
-        "ma20": 210870.0,
+        "ma20": 210895.0,
         "above_ma20": true,
-        "ma20_gap_pct": 6.7,
-        "ma60": 198458.33,
+        "ma20_gap_pct": 6.9,
+        "ma60": 198466.67,
         "ma20_above_ma60": true,
-        "rsi": 64.4,
+        "rsi": 64.7,
         "breakout_10d": false,
         "breakout_20d": false,
         "engine_status": "돌파 대기",
@@ -98,9 +98,9 @@
         "hard_stop_pct": -6.5,
         "target_tp_pct": 10.5,
         "vol_ratio_pct": 128.0,
-        "candle_desc": "윗꼬리 양봉 저항(고점 대비 -2.2%)",
+        "candle_desc": "윗꼬리 양봉 저항(고점 대비 -2.0%)",
         "wick_penalty": true,
-        "rs_alpha_pct": 7.3,
+        "rs_alpha_pct": 7.5,
         "flow_short": "외 -1.8만 · 기 +1.5만",
         "quant_score": 75,
         "ai_catalyst_score": 2,
@@ -261,11 +261,11 @@
       "marketCountry": "US",
       "currency": "USD",
       "quantity": 8.0,
-      "lastPrice": 34.12,
+      "lastPrice": 34.11,
       "averagePurchasePrice": 34.3043,
-      "profitLossRate": -0.53,
-      "profitLossAmount": -1.4744,
-      "rsi": 44.6,
+      "profitLossRate": -0.56,
+      "profitLossAmount": -1.5544,
+      "rsi": 44.5,
       "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
       "ai_decision": "홀딩 관망",
       "ai_score": 57,
@@ -300,10 +300,10 @@
       "quant_factors": {
         "ma20": 34.72,
         "above_ma20": false,
-        "ma20_gap_pct": -1.7,
+        "ma20_gap_pct": -1.8,
         "ma60": 34.57,
         "ma20_above_ma60": true,
-        "rsi": 44.6,
+        "rsi": 44.5,
         "breakout_10d": false,
         "breakout_20d": false,
         "engine_status": "돌파 대기",
@@ -399,20 +399,21 @@
     }
   ],
   "portfolio_health": {
-    "score": 72,
-    "grade": "🟡 보통 (개선 권장)",
-    "semi_ratio": 78.9,
-    "kr_eval": 4703200.0,
-    "us_eval": 774.41,
+    "score": 62,
+    "grade": "🔴 리스크 경고",
+    "semi_ratio": 78.8,
+    "kr_eval": 4705200.0,
+    "us_eval": 774.33,
     "growth_eval": 0.0,
-    "div_eval": 272.96,
+    "div_eval": 272.88,
     "park_eval": 501.45,
     "diagnoses": [
-      "⚠️ 국내 계좌 반도체 비중 과다 (78.9%)",
-      "✅ 미국 성장-배당 밸런스 유지 중"
+      "⚠️ 국내 계좌 반도체 비중 과다 (78.8%)",
+      "⚠️ 미국 빅테크 성장주 0% (배당·채권 100% 편중)"
     ],
     "prescriptions": [
-      "반도체 추가 매수 보류 및 타 업종 분산 검토"
+      "반도체 추가 매수 보류 및 타 업종 분산 검토",
+      "달러 예수금으로 SGOV 파킹과 함께 S&P500(VOO) 또는 엔비디아(NVDA) 소수점 적립으로 성장성 보강 권장"
     ]
   },
   "ai_recommendations": [
