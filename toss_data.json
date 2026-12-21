@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-21 19:19:19",
+  "updated_at": "2026-12-21 19:25:00",
   "account_no": "17601069723",
   "battery": "66% (🔋 DISCHARGING)",
   "tot_rate": 4.19,
   "mkt_val_krw": 4727200,
   "tot_pchs_krw": 4492000,
   "pnl_krw": 235200,
-  "mkt_val_usd": 773.93,
+  "mkt_val_usd": 774.01,
   "tot_pchs_usd": 777.53,
-  "pnl_usd": -3.6,
+  "pnl_usd": -3.52,
   "fx_rate": 1334.1,
   "realized_pnl": {
     "source": "toss_ledger",
@@ -26,18 +26,18 @@
     "win_count": 4,
     "loss_count": 12,
     "fx_rate": 1334.1,
-    "updated_at": "2026-12-21 19:19:18"
+    "updated_at": "2026-12-21 19:24:59"
   },
   "krw_cash": 4262509,
   "usd_cash": 1938.0,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-21T19:18:42+09:00"
+      "checked_at": "2026-12-21T19:24:53+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-21T19:18:43+09:00"
+      "checked_at": "2026-12-21T19:24:54+09:00"
     }
   },
   "holding_count": 5,
@@ -156,10 +156,10 @@
       "auto_sell_protected": true,
       "manual_only_locked": true,
       "quant_factors": {
-        "ma20": 182885.0,
+        "ma20": 182880.0,
         "above_ma20": true,
         "ma20_gap_pct": 1.9,
-        "ma60": 211508.33,
+        "ma60": 211506.67,
         "ma20_above_ma60": false,
         "rsi": 48.6,
         "breakout_10d": false,
@@ -171,7 +171,7 @@
         "vol_ratio_pct": 111.0,
         "candle_desc": "아래꼬리 양봉 반등(저점 대비 +5.1%)",
         "wick_penalty": false,
-        "rs_alpha_pct": -7.7,
+        "rs_alpha_pct": -7.8,
         "flow_short": "외 -153.7만 · 기 +303.1만",
         "quant_score": 69,
         "ai_catalyst_score": 3,
@@ -261,11 +261,11 @@
       "marketCountry": "US",
       "currency": "USD",
       "quantity": 8.0,
-      "lastPrice": 34.06,
+      "lastPrice": 34.07,
       "averagePurchasePrice": 34.3043,
-      "profitLossRate": -0.71,
-      "profitLossAmount": -1.9544,
-      "rsi": 44.0,
+      "profitLossRate": -0.68,
+      "profitLossAmount": -1.8744,
+      "rsi": 44.1,
       "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
       "ai_decision": "홀딩 관망",
       "ai_score": 57,
@@ -300,10 +300,10 @@
       "quant_factors": {
         "ma20": 34.71,
         "above_ma20": false,
-        "ma20_gap_pct": -1.9,
+        "ma20_gap_pct": -1.8,
         "ma60": 34.57,
         "ma20_above_ma60": true,
-        "rsi": 44.0,
+        "rsi": 44.1,
         "breakout_10d": false,
         "breakout_20d": false,
         "engine_status": "돌파 대기",
@@ -403,9 +403,9 @@
     "grade": "🔴 리스크 경고",
     "semi_ratio": 78.9,
     "kr_eval": 4727200.0,
-    "us_eval": 773.93,
+    "us_eval": 774.01,
     "growth_eval": 0.0,
-    "div_eval": 272.48,
+    "div_eval": 272.56,
     "park_eval": 501.45,
     "diagnoses": [
       "⚠️ 국내 계좌 반도체 비중 과다 (78.9%)",
@@ -3907,7 +3907,7 @@
   "market_stabilization_gate": {
     "symbol": "005930",
     "passed": false,
-    "vix": 17.73,
+    "vix": 17.76,
     "max_vix": 25.0,
     "vix_ok": true,
     "soxx_price": 148.74,
@@ -3915,8 +3915,8 @@
     "soxx_ok": true,
     "kr_regime_ok": true,
     "kr_regime_label": "☀️ 정상·강세장 (당일 마감 기준 코스피200 +2.92%, 20일선 상회 — 표준 매수기준 적용)",
-    "stock_price": 186300.0,
-    "stock_ma5": 178340.0,
+    "stock_price": 186400.0,
+    "stock_ma5": 178360.0,
     "stock_ma5_ok": true,
     "foreign_ok": false,
     "foreign_streak_days": 0,
@@ -4014,7 +4014,7 @@
     "market_stabilization": {
       "symbol": "005930",
       "passed": false,
-      "vix": 17.73,
+      "vix": 17.76,
       "max_vix": 25.0,
       "vix_ok": true,
       "soxx_price": 148.74,
@@ -4022,8 +4022,8 @@
       "soxx_ok": true,
       "kr_regime_ok": true,
       "kr_regime_label": "☀️ 정상·강세장 (당일 마감 기준 코스피200 +2.92%, 20일선 상회 — 표준 매수기준 적용)",
-      "stock_price": 186300.0,
-      "stock_ma5": 178340.0,
+      "stock_price": 186400.0,
+      "stock_ma5": 178360.0,
       "stock_ma5_ok": true,
       "foreign_ok": false,
       "foreign_streak_days": 0,
