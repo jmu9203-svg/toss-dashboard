@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 07:26:29",
+  "updated_at": "2026-12-25 07:32:11",
   "account_no": "17601069723",
   "battery": "67% (🔋 DISCHARGING)",
   "tot_rate": 3.54,
@@ -26,18 +26,18 @@
     "win_count": 4,
     "loss_count": 12,
     "fx_rate": 1334.0,
-    "updated_at": "2026-12-25 07:26:28"
+    "updated_at": "2026-12-25 07:32:10"
   },
   "krw_cash": 2070620,
   "usd_cash": 1670.61,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-25T07:25:55+09:00"
+      "checked_at": "2026-12-25T07:32:03+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-25T07:25:55+09:00"
+      "checked_at": "2026-12-25T07:32:03+09:00"
     }
   },
   "holding_count": 7,
@@ -526,7 +526,7 @@
         "vol_ratio_pct": 27.0,
         "candle_desc": "음봉 조정",
         "wick_penalty": false,
-        "rs_alpha_pct": 8.6,
+        "rs_alpha_pct": 8.7,
         "flow_short": "미국장 (미제공)",
         "quant_score": 80,
         "ai_catalyst_score": 0,
