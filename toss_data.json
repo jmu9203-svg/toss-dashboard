@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 22:37:22",
+  "updated_at": "2026-12-24 22:43:22",
   "account_no": "17601069723",
   "battery": "84% (🔋 DISCHARGING)",
   "tot_rate": 3.51,
@@ -26,18 +26,18 @@
     "win_count": 4,
     "loss_count": 12,
     "fx_rate": 1334.5,
-    "updated_at": "2026-12-24 22:37:21"
+    "updated_at": "2026-12-24 22:43:21"
   },
   "krw_cash": 2070620,
   "usd_cash": 1670.61,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-24T22:36:44+09:00"
+      "checked_at": "2026-12-24T22:42:55+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-24T22:36:44+09:00"
+      "checked_at": "2026-12-24T22:42:56+09:00"
     }
   },
   "holding_count": 7,
@@ -57,8 +57,8 @@
       "ai_decision": "홀딩 관망",
       "ai_score": 77,
       "ai_action_tip": "퀀트 관제 홀딩 (손절 -6.5% · 목표트레일링 +10.5% · MA20 추세 추적 중)",
-      "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Groq:gpt-oss-120b(통과 촉매+2), Google:3.5-flash-lite(통과 촉매+3))] 현대글로비스는 20일 이동평균 위에서 강세를 유지하고 외국인 순매수와 고거래량으로 수급이 견조합니다. 최근 현대차·현대오토에버의 긍정적 뉴스와 CES 기대감이 단기 상승 모멘텀을 제공해 긍정적인 촉매로 작용하고 있습니다.",
-      "checked_at": "2026-12-24 18:38:06",
+      "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Groq:gpt-oss-120b(통과 촉매+2), Google:3.5-flash-lite(통과 촉매+3))] 현대글로비스는 20일선 위에서 강세를 유지하고 외국인 순매수가 확대돼 단기 상승 모멘텀이 견고합니다. 그룹 내 현대차·현대오토에버의 긍정적 뉴스와 CES 기대감이 추가적인 매수 촉진 요인으로 작용하고 있습니다.",
+      "checked_at": "2026-12-24 22:42:57",
       "decision_engine": "QUANT_DECIDES",
       "quant_score": 75,
       "ai_catalyst_score": 2,
@@ -126,22 +126,22 @@
       "rsi": 59.8,
       "investor_summary": "최근(12-24) 순매수: 외인 -12,662주, 기관 +29,118주 (개인 -16,159주) | [5일누적: 외인 +11,708주, 기관 +185,062주]",
       "ai_decision": "홀딩 관망",
-      "ai_score": 81,
+      "ai_score": 80,
       "ai_action_tip": "퀀트 관제 홀딩 (손절 -6.5% · 목표트레일링 +10.5% · MA20 추세 추적 중)",
-      "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +1점)] (Groq:gpt-oss-120b(통과 촉매+0), Google:3.5-flash-lite(통과 촉매+2))] 현재 메리츠금융지주는 20일선 위에서 단기 상승 추세를 유지하고 있으며, 기관 순매수와 양호한 RSI가 매수 심리를 뒷받침합니다. 다만, 외인 순매도와 큰 규모의 악재는 확인되지 않아 특별한 촉매는 없으나 안정적인 흐름을 보이고 있습니다.",
-      "checked_at": "2026-12-24 18:38:12",
+      "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Google:3.5-flash-lite(통과 촉매+1), Groq:gpt-oss-120b(통과 촉매+0))] 단기 상승 추세 속에서 기관 중심의 꾸준한 순매수세가 유입되며 완만한 주가 흐름을 이어가고 있습니다. 연말 주주환원 기대감과 양호한 수급을 바탕으로 현재의 홀딩 및 추세 대응 전략을 유지합니다.",
+      "checked_at": "2026-12-24 22:43:01",
       "decision_engine": "QUANT_DECIDES",
       "quant_score": 80,
-      "ai_catalyst_score": 1,
+      "ai_catalyst_score": 0,
       "ai_fatal_risk": false,
       "ai_models": [
         {
           "provider": "Google",
           "model": "Gemini 3.5",
-          "score": 81,
+          "score": 78,
           "decision": "통과",
           "fatal_risk": false,
-          "catalyst_score": 2
+          "catalyst_score": 1
         },
         {
           "provider": "Groq",
@@ -152,7 +152,7 @@
           "catalyst_score": 0
         }
       ],
-      "consensus": "2사 AI 리스크 통과 (촉매 +1점)",
+      "consensus": "2사 AI 리스크 통과 (촉매 +0점)",
       "auto_sell_protected": false,
       "manual_only_locked": false,
       "quant_factors": {
@@ -174,7 +174,7 @@
         "rs_alpha_pct": -2.6,
         "flow_short": "외 -1.3만 · 기 +2.9만",
         "quant_score": 80,
-        "ai_catalyst_score": 1,
+        "ai_catalyst_score": 0,
         "ai_fatal_risk": false,
         "dart_risk": false,
         "earn_imminent": false,
@@ -268,13 +268,13 @@
       "rsi": 56.1,
       "investor_summary": "최근(12-24) 순매수: 외인 +78,106주, 기관 +2,839주 (개인 -78,483주) | [5일누적: 외인 +344,381주, 기관 +768,061주]",
       "ai_decision": "추매",
-      "ai_score": 80,
-      "ai_action_tip": "퀀트 승자 불타기 조건 충족 (승자 불타기 적격(수익률 +2.79% · 12주))",
-      "ai_reason": "[🔥 퀀트 승자 불타기 조건 충족: 승자 불타기 적격(수익률 +2.79% · 12주)] [🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Google:3.5-flash-lite(통과 촉매+1), Groq:gpt-oss-120b(통과 촉매+0))] 외국인과 기관의 꾸준한 5일 누적 순매수세가 유입되며 단기 상승 추세를 안정적으로 유지하고 있습니다. 다만 해운·물류 업황 전반의 수익성 개선 과제와 실적 기대감 대비 제한적인 주가 변동성을 고려할 때 중립적인 촉매 점수가 타당합니다.",
-      "checked_at": "2026-12-24 18:38:21",
+      "ai_score": 87,
+      "ai_action_tip": "퀀트 승자 불타기 조건 충족 (승자 불타기 적격(수익률 +2.58% · 12주))",
+      "ai_reason": "[🔥 퀀트 승자 불타기 조건 충족: 승자 불타기 적격(수익률 +2.58% · 12주)] [🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +1점)] (Google:3.5-flash-lite(통과 촉매+1), Groq:gpt-oss-120b(통과 촉매+1))] 외국인과 기관의 꾸준한 순매수 유입과 함께 단기 상승 추세를 유지하고 있습니다. 다만 물류 업종 전반의 수익성 숙제 및 연말 장세 속에서 뚜렷한 대형 호재는 부재하여 완만한 흐름을 보이고 있습니다.",
+      "checked_at": "2026-12-24 22:43:11",
       "decision_engine": "QUANT_DECIDES",
-      "quant_score": 80,
-      "ai_catalyst_score": 0,
+      "quant_score": 86,
+      "ai_catalyst_score": 1,
       "ai_fatal_risk": false,
       "ai_models": [
         {
@@ -288,13 +288,13 @@
         {
           "provider": "Groq",
           "model": "Groq 120B",
-          "score": 75,
+          "score": 78,
           "decision": "통과",
           "fatal_risk": false,
-          "catalyst_score": 0
+          "catalyst_score": 1
         }
       ],
-      "consensus": "2사 AI 리스크 통과 (촉매 +0점)",
+      "consensus": "2사 AI 리스크 통과 (촉매 +1점)",
       "auto_sell_protected": false,
       "manual_only_locked": false,
       "quant_factors": {
@@ -315,8 +315,8 @@
         "wick_penalty": false,
         "rs_alpha_pct": -3.4,
         "flow_short": "외 +7.8만 · 기 +2.8천",
-        "quant_score": 80,
-        "ai_catalyst_score": 0,
+        "quant_score": 86,
+        "ai_catalyst_score": 1,
         "ai_fatal_risk": false,
         "dart_risk": false,
         "earn_imminent": false,
@@ -336,7 +336,7 @@
       "averagePurchasePrice": 34.3043,
       "profitLossRate": 0.8,
       "profitLossAmount": 2.2056,
-      "rsi": 50.1,
+      "rsi": 50.0,
       "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
       "ai_decision": "홀딩 관망",
       "ai_score": 62,
@@ -374,7 +374,7 @@
         "ma20_gap_pct": -0.2,
         "ma60": 34.66,
         "ma20_above_ma60": true,
-        "rsi": 50.1,
+        "rsi": 50.0,
         "breakout_10d": false,
         "breakout_20d": false,
         "engine_status": "돌파 대기",
@@ -4044,7 +4044,7 @@
   "market_stabilization_gate": {
     "symbol": "005930",
     "passed": false,
-    "vix": 15.59,
+    "vix": 15.49,
     "max_vix": 25.0,
     "vix_ok": true,
     "soxx_price": 143.13,
@@ -4152,7 +4152,7 @@
     "market_stabilization": {
       "symbol": "005930",
       "passed": false,
-      "vix": 15.59,
+      "vix": 15.49,
       "max_vix": 25.0,
       "vix_ok": true,
       "soxx_price": 143.13,
