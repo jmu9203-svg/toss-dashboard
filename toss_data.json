@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 08:02:10",
+  "updated_at": "2026-12-25 08:07:57",
   "account_no": "17601069723",
   "battery": "65% (🔋 DISCHARGING)",
   "tot_rate": 3.54,
@@ -26,18 +26,18 @@
     "win_count": 4,
     "loss_count": 12,
     "fx_rate": 1334.0,
-    "updated_at": "2026-12-25 08:02:09"
+    "updated_at": "2026-12-25 08:07:56"
   },
   "krw_cash": 2070620,
   "usd_cash": 1670.61,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-25T08:01:32+09:00"
+      "checked_at": "2026-12-25T08:07:45+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-25T08:01:32+09:00"
+      "checked_at": "2026-12-25T08:07:45+09:00"
     }
   },
   "holding_count": 7,
@@ -199,11 +199,11 @@
       "ai_decision": "홀딩 관망",
       "ai_score": 60,
       "ai_action_tip": "🔒 사용자 수동전용 잠금 종목(+3.10%) — 봇 자동매수·자동매도·손절 완전 제외 (토스 앱 직접 운용)",
-      "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] [🔒 수동전용 잠금 작동] 삼성전자(005930)은(는) 대표님 수동 운용 전용 종목으로 잠금 설정되어 현재 수익률(+3.10%)과 무관하게 봇이 자동 추매·익절·손절 등 일절 개입하지 않습니다.",
-      "checked_at": "2026-12-25 04:03:49",
+      "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] [🔒 수동전용 잠금 작동] 삼성전자(005930)은(는) 대표님 수동 운용 전용 종목으로 잠금 설정되어 현재 수익률(+3.10%)과 무관하게 봇이 자동 추매·익절·손절 등 일절 개입하지 않습니다.",
+      "checked_at": "2026-12-25 08:07:47",
       "decision_engine": "QUANT_DECIDES",
       "quant_score": 51,
-      "ai_catalyst_score": 0,
+      "ai_catalyst_score": 2,
       "ai_fatal_risk": false,
       "ai_models": [
         {
@@ -217,13 +217,13 @@
         {
           "provider": "Groq",
           "model": "Groq 120B",
-          "score": 75,
+          "score": 81,
           "decision": "통과",
           "fatal_risk": false,
-          "catalyst_score": 0
+          "catalyst_score": 2
         }
       ],
-      "consensus": "2사 AI 리스크 통과 (촉매 +0점)",
+      "consensus": "2사 AI 리스크 통과 (촉매 +2점)",
       "auto_sell_protected": true,
       "manual_only_locked": true,
       "quant_factors": {
@@ -245,7 +245,7 @@
         "rs_alpha_pct": -3.9,
         "flow_short": "외 -13.5만 · 기 +315.2만",
         "quant_score": 51,
-        "ai_catalyst_score": 0,
+        "ai_catalyst_score": 2,
         "ai_fatal_risk": false,
         "dart_risk": false,
         "earn_imminent": false,
