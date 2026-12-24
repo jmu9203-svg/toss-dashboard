@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-25 03:43:02",
+  "updated_at": "2026-12-25 03:49:50",
   "account_no": "17601069723",
-  "battery": "75% (🔋 DISCHARGING)",
-  "tot_rate": 3.54,
+  "battery": "74% (🔋 DISCHARGING)",
+  "tot_rate": 3.53,
   "mkt_val_krw": 6028600,
   "tot_pchs_krw": 5783700,
   "pnl_krw": 244900,
-  "mkt_val_usd": 1054.37,
+  "mkt_val_usd": 1054.15,
   "tot_pchs_usd": 1046.33,
-  "pnl_usd": 8.04,
+  "pnl_usd": 7.82,
   "fx_rate": 1334.4,
   "realized_pnl": {
     "source": "toss_ledger",
@@ -26,18 +26,18 @@
     "win_count": 4,
     "loss_count": 12,
     "fx_rate": 1334.4,
-    "updated_at": "2026-12-25 03:43:01"
+    "updated_at": "2026-12-25 03:49:49"
   },
   "krw_cash": 2070620,
   "usd_cash": 1670.61,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-25T03:42:29+09:00"
+      "checked_at": "2026-12-25T03:49:41+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-25T03:42:29+09:00"
+      "checked_at": "2026-12-25T03:49:41+09:00"
     }
   },
   "holding_count": 7,
@@ -381,7 +381,7 @@
         "atr_pct": 1.37,
         "hard_stop_pct": -4.5,
         "target_tp_pct": 6.0,
-        "vol_ratio_pct": 87.0,
+        "vol_ratio_pct": 85.0,
         "candle_desc": "양봉 유지",
         "wick_penalty": false,
         "rs_alpha_pct": -4.9,
@@ -452,7 +452,7 @@
         "atr_pct": 0.04,
         "hard_stop_pct": -4.5,
         "target_tp_pct": 6.0,
-        "vol_ratio_pct": 118.0,
+        "vol_ratio_pct": 116.0,
         "candle_desc": "양봉 유지",
         "wick_penalty": false,
         "rs_alpha_pct": -3.9,
@@ -474,10 +474,10 @@
       "marketCountry": "US",
       "currency": "USD",
       "quantity": 1.0,
-      "lastPrice": 273.88,
+      "lastPrice": 273.66,
       "averagePurchasePrice": 268.796,
-      "profitLossRate": 1.89,
-      "profitLossAmount": 5.084,
+      "profitLossRate": 1.8,
+      "profitLossAmount": 4.864,
       "rsi": 63.8,
       "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
       "ai_decision": "홀딩 관망",
@@ -513,7 +513,7 @@
       "quant_factors": {
         "ma20": 259.69,
         "above_ma20": true,
-        "ma20_gap_pct": 5.5,
+        "ma20_gap_pct": 5.4,
         "ma60": 257.35,
         "ma20_above_ma60": true,
         "rsi": 63.8,
@@ -523,7 +523,7 @@
         "atr_pct": 2.39,
         "hard_stop_pct": -5.5,
         "target_tp_pct": 8.0,
-        "vol_ratio_pct": 47.0,
+        "vol_ratio_pct": 46.0,
         "candle_desc": "음봉 조정",
         "wick_penalty": false,
         "rs_alpha_pct": 8.6,
@@ -545,8 +545,8 @@
     "grade": "🟡 보통 (개선 권장)",
     "semi_ratio": 76.2,
     "kr_eval": 6028600.0,
-    "us_eval": 1054.37,
-    "growth_eval": 273.88,
+    "us_eval": 1054.15,
+    "growth_eval": 273.66,
     "div_eval": 278.64,
     "park_eval": 501.85,
     "diagnoses": [
@@ -3711,7 +3711,7 @@
       "macro_stress_bonus": 0,
       "macro_stress_tags": [],
       "vix": 14.82,
-      "idx_change": 0.63
+      "idx_change": 0.69
     }
   },
   "recent_orders": [
