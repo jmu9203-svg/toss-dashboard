@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 21:13:22",
+  "updated_at": "2026-12-24 21:19:06",
   "account_no": "17601069723",
   "battery": "58% (🔋 DISCHARGING)",
   "tot_rate": 3.52,
@@ -26,18 +26,18 @@
     "win_count": 4,
     "loss_count": 12,
     "fx_rate": 1334.9,
-    "updated_at": "2026-12-24 21:13:21"
+    "updated_at": "2026-12-24 21:19:05"
   },
   "krw_cash": 2070620,
   "usd_cash": 1670.61,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-24T21:12:44+09:00"
+      "checked_at": "2026-12-24T21:18:58+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-24T21:12:44+09:00"
+      "checked_at": "2026-12-24T21:18:58+09:00"
     }
   },
   "holding_count": 7,
@@ -332,11 +332,11 @@
       "marketCountry": "US",
       "currency": "USD",
       "quantity": 8.0,
-      "lastPrice": 34.59,
+      "lastPrice": 34.6,
       "averagePurchasePrice": 34.3043,
-      "profitLossRate": 0.83,
-      "profitLossAmount": 2.2856,
-      "rsi": 50.2,
+      "profitLossRate": 0.86,
+      "profitLossAmount": 2.3656,
+      "rsi": 50.3,
       "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
       "ai_decision": "홀딩 관망",
       "ai_score": 62,
@@ -374,7 +374,7 @@
         "ma20_gap_pct": -0.2,
         "ma60": 34.66,
         "ma20_above_ma60": true,
-        "rsi": 50.2,
+        "rsi": 50.3,
         "breakout_10d": false,
         "breakout_20d": false,
         "engine_status": "돌파 대기",
@@ -474,10 +474,10 @@
       "marketCountry": "US",
       "currency": "USD",
       "quantity": 1.0,
-      "lastPrice": 274.68,
+      "lastPrice": 274.6,
       "averagePurchasePrice": 268.796,
-      "profitLossRate": 2.18,
-      "profitLossAmount": 5.884,
+      "profitLossRate": 2.15,
+      "profitLossAmount": 5.804,
       "rsi": 64.0,
       "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
       "ai_decision": "홀딩 관망",
@@ -513,7 +513,7 @@
       "quant_factors": {
         "ma20": 259.71,
         "above_ma20": true,
-        "ma20_gap_pct": 5.8,
+        "ma20_gap_pct": 5.7,
         "ma60": 257.36,
         "ma20_above_ma60": true,
         "rsi": 64.0,
@@ -546,8 +546,8 @@
     "semi_ratio": 76.2,
     "kr_eval": 6028600.0,
     "us_eval": 1053.2,
-    "growth_eval": 274.68,
-    "div_eval": 276.72,
+    "growth_eval": 274.6,
+    "div_eval": 276.8,
     "park_eval": 501.8,
     "diagnoses": [
       "⚠️ 국내 계좌 반도체 비중 과다 (76.2%)",
