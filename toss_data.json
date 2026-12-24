@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-25 04:11:10",
+  "updated_at": "2026-12-25 04:17:57",
   "account_no": "17601069723",
-  "battery": "74% (🔋 DISCHARGING)",
+  "battery": "73% (🔋 DISCHARGING)",
   "tot_rate": 3.54,
   "mkt_val_krw": 6028600,
   "tot_pchs_krw": 5783700,
   "pnl_krw": 244900,
-  "mkt_val_usd": 1054.46,
+  "mkt_val_usd": 1054.49,
   "tot_pchs_usd": 1046.33,
-  "pnl_usd": 8.13,
+  "pnl_usd": 8.16,
   "fx_rate": 1334.4,
   "realized_pnl": {
     "source": "toss_ledger",
@@ -26,18 +26,18 @@
     "win_count": 4,
     "loss_count": 12,
     "fx_rate": 1334.4,
-    "updated_at": "2026-12-25 04:11:08"
+    "updated_at": "2026-12-25 04:17:56"
   },
   "krw_cash": 2070620,
   "usd_cash": 1670.61,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-25T04:10:39+09:00"
+      "checked_at": "2026-12-25T04:17:48+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-25T04:10:39+09:00"
+      "checked_at": "2026-12-25T04:17:48+09:00"
     }
   },
   "holding_count": 7,
@@ -381,7 +381,7 @@
         "atr_pct": 1.37,
         "hard_stop_pct": -4.5,
         "target_tp_pct": 6.0,
-        "vol_ratio_pct": 80.0,
+        "vol_ratio_pct": 78.0,
         "candle_desc": "양봉 유지",
         "wick_penalty": false,
         "rs_alpha_pct": -4.9,
@@ -452,7 +452,7 @@
         "atr_pct": 0.04,
         "hard_stop_pct": -4.5,
         "target_tp_pct": 6.0,
-        "vol_ratio_pct": 108.0,
+        "vol_ratio_pct": 106.0,
         "candle_desc": "양봉 유지",
         "wick_penalty": false,
         "rs_alpha_pct": -3.9,
@@ -474,10 +474,10 @@
       "marketCountry": "US",
       "currency": "USD",
       "quantity": 1.0,
-      "lastPrice": 273.89,
+      "lastPrice": 273.92,
       "averagePurchasePrice": 268.796,
-      "profitLossRate": 1.89,
-      "profitLossAmount": 5.094,
+      "profitLossRate": 1.9,
+      "profitLossAmount": 5.124,
       "rsi": 63.8,
       "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
       "ai_decision": "홀딩 관망",
@@ -523,7 +523,7 @@
         "atr_pct": 2.39,
         "hard_stop_pct": -5.5,
         "target_tp_pct": 8.0,
-        "vol_ratio_pct": 43.0,
+        "vol_ratio_pct": 42.0,
         "candle_desc": "음봉 조정",
         "wick_penalty": false,
         "rs_alpha_pct": 8.6,
@@ -545,8 +545,8 @@
     "grade": "🟡 보통 (개선 권장)",
     "semi_ratio": 76.2,
     "kr_eval": 6028600.0,
-    "us_eval": 1054.46,
-    "growth_eval": 273.89,
+    "us_eval": 1054.49,
+    "growth_eval": 273.92,
     "div_eval": 278.72,
     "park_eval": 501.85,
     "diagnoses": [
@@ -3711,7 +3711,7 @@
       "macro_stress_bonus": 0,
       "macro_stress_tags": [],
       "vix": 14.82,
-      "idx_change": 0.73
+      "idx_change": 0.76
     }
   },
   "recent_orders": [
