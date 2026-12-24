@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-25 03:57:06",
+  "updated_at": "2026-12-25 04:03:59",
   "account_no": "17601069723",
   "battery": "74% (🔋 DISCHARGING)",
   "tot_rate": 3.54,
   "mkt_val_krw": 6028600,
   "tot_pchs_krw": 5783700,
   "pnl_krw": 244900,
-  "mkt_val_usd": 1054.23,
+  "mkt_val_usd": 1054.37,
   "tot_pchs_usd": 1046.33,
-  "pnl_usd": 7.9,
+  "pnl_usd": 8.04,
   "fx_rate": 1334.4,
   "realized_pnl": {
     "source": "toss_ledger",
@@ -26,18 +26,18 @@
     "win_count": 4,
     "loss_count": 12,
     "fx_rate": 1334.4,
-    "updated_at": "2026-12-25 03:57:05"
+    "updated_at": "2026-12-25 04:03:58"
   },
   "krw_cash": 2070620,
   "usd_cash": 1670.61,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-25T03:56:33+09:00"
+      "checked_at": "2026-12-25T04:03:46+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-25T03:56:33+09:00"
+      "checked_at": "2026-12-25T04:03:46+09:00"
     }
   },
   "holding_count": 7,
@@ -199,31 +199,31 @@
       "ai_decision": "홀딩 관망",
       "ai_score": 60,
       "ai_action_tip": "🔒 사용자 수동전용 잠금 종목(+3.10%) — 봇 자동매수·자동매도·손절 완전 제외 (토스 앱 직접 운용)",
-      "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] [🔒 수동전용 잠금 작동] 삼성전자(005930)은(는) 대표님 수동 운용 전용 종목으로 잠금 설정되어 현재 수익률(+3.10%)과 무관하게 봇이 자동 추매·익절·손절 등 일절 개입하지 않습니다.",
-      "checked_at": "2026-12-25 00:03:06",
+      "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] [🔒 수동전용 잠금 작동] 삼성전자(005930)은(는) 대표님 수동 운용 전용 종목으로 잠금 설정되어 현재 수익률(+3.10%)과 무관하게 봇이 자동 추매·익절·손절 등 일절 개입하지 않습니다.",
+      "checked_at": "2026-12-25 04:03:49",
       "decision_engine": "QUANT_DECIDES",
       "quant_score": 51,
-      "ai_catalyst_score": 2,
+      "ai_catalyst_score": 0,
       "ai_fatal_risk": false,
       "ai_models": [
         {
           "provider": "Google",
           "model": "Gemini 3.5",
-          "score": 84,
-          "decision": "통과",
-          "fatal_risk": false,
-          "catalyst_score": 3
-        },
-        {
-          "provider": "Groq",
-          "model": "Groq 120B",
           "score": 78,
           "decision": "통과",
           "fatal_risk": false,
           "catalyst_score": 1
+        },
+        {
+          "provider": "Groq",
+          "model": "Groq 120B",
+          "score": 75,
+          "decision": "통과",
+          "fatal_risk": false,
+          "catalyst_score": 0
         }
       ],
-      "consensus": "2사 AI 리스크 통과 (촉매 +2점)",
+      "consensus": "2사 AI 리스크 통과 (촉매 +0점)",
       "auto_sell_protected": true,
       "manual_only_locked": true,
       "quant_factors": {
@@ -245,7 +245,7 @@
         "rs_alpha_pct": -3.9,
         "flow_short": "외 -13.5만 · 기 +315.2만",
         "quant_score": 51,
-        "ai_catalyst_score": 2,
+        "ai_catalyst_score": 0,
         "ai_fatal_risk": false,
         "dart_risk": false,
         "earn_imminent": false,
@@ -381,7 +381,7 @@
         "atr_pct": 1.37,
         "hard_stop_pct": -4.5,
         "target_tp_pct": 6.0,
-        "vol_ratio_pct": 84.0,
+        "vol_ratio_pct": 82.0,
         "candle_desc": "양봉 유지",
         "wick_penalty": false,
         "rs_alpha_pct": -4.9,
@@ -452,7 +452,7 @@
         "atr_pct": 0.04,
         "hard_stop_pct": -4.5,
         "target_tp_pct": 6.0,
-        "vol_ratio_pct": 113.0,
+        "vol_ratio_pct": 111.0,
         "candle_desc": "양봉 유지",
         "wick_penalty": false,
         "rs_alpha_pct": -3.9,
@@ -474,10 +474,10 @@
       "marketCountry": "US",
       "currency": "USD",
       "quantity": 1.0,
-      "lastPrice": 273.66,
+      "lastPrice": 273.8,
       "averagePurchasePrice": 268.796,
-      "profitLossRate": 1.8,
-      "profitLossAmount": 4.864,
+      "profitLossRate": 1.86,
+      "profitLossAmount": 5.004,
       "rsi": 63.8,
       "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
       "ai_decision": "홀딩 관망",
@@ -523,7 +523,7 @@
         "atr_pct": 2.39,
         "hard_stop_pct": -5.5,
         "target_tp_pct": 8.0,
-        "vol_ratio_pct": 45.0,
+        "vol_ratio_pct": 44.0,
         "candle_desc": "음봉 조정",
         "wick_penalty": false,
         "rs_alpha_pct": 8.6,
@@ -545,8 +545,8 @@
     "grade": "🟡 보통 (개선 권장)",
     "semi_ratio": 76.2,
     "kr_eval": 6028600.0,
-    "us_eval": 1054.23,
-    "growth_eval": 273.66,
+    "us_eval": 1054.37,
+    "growth_eval": 273.8,
     "div_eval": 278.72,
     "park_eval": 501.85,
     "diagnoses": [
@@ -3711,7 +3711,7 @@
       "macro_stress_bonus": 0,
       "macro_stress_tags": [],
       "vix": 14.82,
-      "idx_change": 0.69
+      "idx_change": 0.73
     }
   },
   "recent_orders": [
