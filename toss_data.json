@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-25 06:38:54",
+  "updated_at": "2026-12-25 06:44:34",
   "account_no": "17601069723",
   "battery": "69% (🔋 DISCHARGING)",
   "tot_rate": 3.54,
   "mkt_val_krw": 6028600,
   "tot_pchs_krw": 5783700,
   "pnl_krw": 244900,
-  "mkt_val_usd": 1054.54,
+  "mkt_val_usd": 1054.63,
   "tot_pchs_usd": 1046.33,
-  "pnl_usd": 8.21,
+  "pnl_usd": 8.3,
   "fx_rate": 1334.5,
   "realized_pnl": {
     "source": "toss_ledger",
@@ -26,18 +26,18 @@
     "win_count": 4,
     "loss_count": 12,
     "fx_rate": 1334.5,
-    "updated_at": "2026-12-25 06:38:54"
+    "updated_at": "2026-12-25 06:44:34"
   },
   "krw_cash": 2070620,
   "usd_cash": 1670.61,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-25T06:38:21+09:00"
+      "checked_at": "2026-12-25T06:44:26+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-25T06:38:21+09:00"
+      "checked_at": "2026-12-25T06:44:26+09:00"
     }
   },
   "holding_count": 7,
@@ -474,10 +474,10 @@
       "marketCountry": "US",
       "currency": "USD",
       "quantity": 1.0,
-      "lastPrice": 273.73,
+      "lastPrice": 273.82,
       "averagePurchasePrice": 268.796,
-      "profitLossRate": 1.83,
-      "profitLossAmount": 4.934,
+      "profitLossRate": 1.86,
+      "profitLossAmount": 5.024,
       "rsi": 63.8,
       "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
       "ai_decision": "홀딩 관망",
@@ -545,8 +545,8 @@
     "grade": "🟡 보통 (개선 권장)",
     "semi_ratio": 76.2,
     "kr_eval": 6028600.0,
-    "us_eval": 1054.54,
-    "growth_eval": 273.73,
+    "us_eval": 1054.63,
+    "growth_eval": 273.82,
     "div_eval": 278.96,
     "park_eval": 501.85,
     "diagnoses": [
