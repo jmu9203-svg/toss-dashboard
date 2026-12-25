@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-25 23:54:17",
+  "updated_at": "2026-12-26 00:01:05",
   "account_no": "17601069723",
-  "battery": "32% (🔋 DISCHARGING)",
+  "battery": "31% (🔋 DISCHARGING)",
   "tot_rate": 3.54,
   "mkt_val_krw": 6028600,
   "tot_pchs_krw": 5783700,
@@ -26,18 +26,18 @@
     "win_count": 4,
     "loss_count": 12,
     "fx_rate": 1339.5,
-    "updated_at": "2026-12-25 23:54:16"
+    "updated_at": "2026-12-26 00:01:04"
   },
   "krw_cash": 2070620,
   "usd_cash": 1080.61,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-25T23:53:39+09:00"
+      "checked_at": "2026-12-26T00:00:56+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-25T23:53:39+09:00"
+      "checked_at": "2026-12-26T00:00:57+09:00"
     }
   },
   "holding_count": 7,
@@ -381,7 +381,7 @@
         "atr_pct": 1.37,
         "hard_stop_pct": -4.5,
         "target_tp_pct": 6.0,
-        "vol_ratio_pct": 690.0,
+        "vol_ratio_pct": 512.0,
         "candle_desc": "양봉 유지",
         "wick_penalty": false,
         "rs_alpha_pct": -5.0,
@@ -452,7 +452,7 @@
         "atr_pct": 0.04,
         "hard_stop_pct": -4.5,
         "target_tp_pct": 6.0,
-        "vol_ratio_pct": 907.0,
+        "vol_ratio_pct": 673.0,
         "candle_desc": "양봉 유지",
         "wick_penalty": false,
         "rs_alpha_pct": -3.9,
@@ -523,7 +523,7 @@
         "atr_pct": 2.39,
         "hard_stop_pct": -5.5,
         "target_tp_pct": 8.0,
-        "vol_ratio_pct": 428.0,
+        "vol_ratio_pct": 317.0,
         "candle_desc": "음봉 조정",
         "wick_penalty": false,
         "rs_alpha_pct": 8.6,
@@ -3656,15 +3656,15 @@
     "kr": {
       "success": true,
       "market": "KR",
-      "date": "2026-12-25",
-      "is_open": true,
-      "is_trading_day": true,
+      "date": "2026-12-26",
+      "is_open": false,
+      "is_trading_day": false,
       "is_in_session": false,
       "is_extended_exit_active": false,
       "session_phase": "CLOSED",
-      "session_status": "🌙 장 마감 (15:30 종료)",
-      "session_color": "#94a3b8",
-      "reason": "평일 정상 개장일",
+      "session_status": "🔴 휴장 (주말 휴장)",
+      "session_color": "#f87171",
+      "reason": "주말 휴장",
       "is_half_day": false,
       "daylight_saving": false,
       "open_time": "09:00",
@@ -4173,7 +4173,7 @@
       "usable_krw": 1070620,
       "reserved_krw": 0,
       "surplus_krw": 1070620,
-      "daily_remaining_krw": 734475,
+      "daily_remaining_krw": 1500000,
       "single_order_max_krw": 500000,
       "effective_single_budget_krw": 500000
     },
