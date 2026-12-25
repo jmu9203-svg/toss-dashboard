@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 09:01:30",
+  "updated_at": "2026-12-25 09:07:13",
   "account_no": "17601069723",
   "battery": "63% (🔋 DISCHARGING)",
   "tot_rate": 3.54,
@@ -26,18 +26,18 @@
     "win_count": 4,
     "loss_count": 12,
     "fx_rate": 1334.0,
-    "updated_at": "2026-12-25 09:01:29"
+    "updated_at": "2026-12-25 09:07:12"
   },
   "krw_cash": 2070620,
   "usd_cash": 1670.61,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-25T09:00:52+09:00"
+      "checked_at": "2026-12-25T09:07:04+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-25T09:00:52+09:00"
+      "checked_at": "2026-12-25T09:07:04+09:00"
     }
   },
   "holding_count": 7,
@@ -4051,7 +4051,7 @@
     "soxx_ma5": 144.35,
     "soxx_ok": false,
     "kr_regime_ok": true,
-    "kr_regime_label": "☀️ 정상·강세장 (직전 거래일 마감 기준 코스피200 +0.88%, 20일선 상회 — 표준 매수기준 적용)",
+    "kr_regime_label": "☀️ 정상·강세장 (당일 장중 실시간 코스피200 +0.88%, 20일선 상회 — 표준 매수기준 적용)",
     "stock_price": 183900.0,
     "stock_ma5": 181560.0,
     "stock_ma5_ok": true,
@@ -4159,7 +4159,7 @@
       "soxx_ma5": 144.35,
       "soxx_ok": false,
       "kr_regime_ok": true,
-      "kr_regime_label": "☀️ 정상·강세장 (직전 거래일 마감 기준 코스피200 +0.88%, 20일선 상회 — 표준 매수기준 적용)",
+      "kr_regime_label": "☀️ 정상·강세장 (당일 장중 실시간 코스피200 +0.88%, 20일선 상회 — 표준 매수기준 적용)",
       "stock_price": 183900.0,
       "stock_ma5": 181560.0,
       "stock_ma5_ok": true,
