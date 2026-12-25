@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 00:08:22",
+  "updated_at": "2026-12-26 00:15:12",
   "account_no": "17601069723",
   "battery": "31% (🔋 DISCHARGING)",
   "tot_rate": 3.54,
@@ -26,18 +26,18 @@
     "win_count": 4,
     "loss_count": 12,
     "fx_rate": 1339.5,
-    "updated_at": "2026-12-26 00:08:21"
+    "updated_at": "2026-12-26 00:15:11"
   },
   "krw_cash": 2070620,
-  "usd_cash": 1080.61,
+  "usd_cash": 862.27,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-26T00:07:47+09:00"
+      "checked_at": "2026-12-26T00:15:04+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-26T00:07:47+09:00"
+      "checked_at": "2026-12-26T00:15:04+09:00"
     }
   },
   "holding_count": 7,
@@ -381,7 +381,7 @@
         "atr_pct": 1.37,
         "hard_stop_pct": -4.5,
         "target_tp_pct": 6.0,
-        "vol_ratio_pct": 429.0,
+        "vol_ratio_pct": 353.0,
         "candle_desc": "양봉 유지",
         "wick_penalty": false,
         "rs_alpha_pct": -5.0,
@@ -452,7 +452,7 @@
         "atr_pct": 0.04,
         "hard_stop_pct": -4.5,
         "target_tp_pct": 6.0,
-        "vol_ratio_pct": 564.0,
+        "vol_ratio_pct": 464.0,
         "candle_desc": "양봉 유지",
         "wick_penalty": false,
         "rs_alpha_pct": -3.9,
@@ -523,7 +523,7 @@
         "atr_pct": 2.39,
         "hard_stop_pct": -5.5,
         "target_tp_pct": 8.0,
-        "vol_ratio_pct": 266.0,
+        "vol_ratio_pct": 218.0,
         "candle_desc": "음봉 조정",
         "wick_penalty": false,
         "rs_alpha_pct": 8.6,
@@ -3644,13 +3644,13 @@
     }
   ],
   "cash_master_plan": {
-    "headline": "원화(2,070,620원): 🎯 보유주 'HMM' 13주(310,050원) 분할 추매 추천 · 달러($1,080.61): 🎯 RTX $1,080.61 소수점 분할 적립",
+    "headline": "원화(2,070,620원): 🎯 보유주 'HMM' 13주(310,050원) 분할 추매 추천 · 달러($862.27): 🎯 RTX $862.27 소수점 분할 적립",
     "krw_cash": 2070620,
-    "usd_cash": 1080.61,
+    "usd_cash": 862.27,
     "krw_verdict": "🎯 보유주 'HMM' 13주(310,050원) 분할 추매 추천",
     "krw_detail": "• 원화 예수금 *2,070,620원* 중 *약 310,050원(13주)*을 활용해 안정적 상승 추세/눌림목 타점(RSI 56.1)인 *'HMM'*에 *수익권(+2.58%) 추세추종 불타기(비중확대)*를 추천합니다.\n• 1회 분할 매수 후 잔여 예수금 *1,760,570원*은 추가 눌림목 대응으로 안전하게 현금을 온존하세요.",
-    "usd_verdict": "🎯 RTX $1,080.61 소수점 분할 적립",
-    "usd_detail": "• 보유 중인 배당 코어(*SCHD*) 및 파킹 ETF(*SGOV*)는 *홀딩 유지*하세요.\n• 달러 예수금 *$1,080.61*은 5단계 퀀트 추천 우량주 *'RTX'*에 $50~$100씩 소수점 분할 매수하세요."
+    "usd_verdict": "🎯 RTX $862.27 소수점 분할 적립",
+    "usd_detail": "• 보유 중인 배당 코어(*SCHD*) 및 파킹 ETF(*SGOV*)는 *홀딩 유지*하세요.\n• 달러 예수금 *$862.27*은 5단계 퀀트 추천 우량주 *'RTX'*에 $50~$100씩 소수점 분할 매수하세요."
   },
   "market_calendar": {
     "kr": {
@@ -3719,6 +3719,18 @@
     }
   },
   "recent_orders": [
+    {
+      "order_id": "PYG1lvOwtvPR-Vx-qSlC1KFZGHxuBEpNgBLIjIwYZldRhv7Py7uKgonGrsxJ9v2G",
+      "symbol": "RTX",
+      "name": "RTX",
+      "side": "BUY",
+      "status": "PENDING",
+      "order_qty": "1",
+      "filled_qty": "0",
+      "price": null,
+      "avg_filled_price": 0,
+      "created_at": "2026-12-26T00:10:11.952+09:00"
+    },
     {
       "order_id": "rUMvGd_7MDX2GkVRL-MVNvg2rdVaTa1ie2KmBr0t-OaKQc2QsOP_AGR1fuFQB7dI",
       "symbol": "GE",
@@ -4164,8 +4176,8 @@
       "watchlist_buy_unlocked": true
     },
     "daily_stats": {
-      "date": "2026-12-25",
-      "today_bought_krw": 765525
+      "date": "2026-12-26",
+      "today_bought_krw": 283144
     },
     "surplus_budget": {
       "krw_cash": 2070620,
@@ -4173,7 +4185,7 @@
       "usable_krw": 1070620,
       "reserved_krw": 0,
       "surplus_krw": 1070620,
-      "daily_remaining_krw": 1500000,
+      "daily_remaining_krw": 1216856,
       "single_order_max_krw": 500000,
       "effective_single_budget_krw": 500000
     },
