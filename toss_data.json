@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-25 21:39:38",
+  "updated_at": "2026-12-25 21:45:43",
   "account_no": "17601069723",
-  "battery": "37% (🔋 DISCHARGING)",
+  "battery": "36% (🔋 DISCHARGING)",
   "tot_rate": 3.54,
   "mkt_val_krw": 6028600,
   "tot_pchs_krw": 5783700,
@@ -9,7 +9,7 @@
   "mkt_val_usd": 1054.62,
   "tot_pchs_usd": 1046.33,
   "pnl_usd": 8.29,
-  "fx_rate": 1337.0,
+  "fx_rate": 1338.0,
   "realized_pnl": {
     "source": "toss_ledger",
     "baseline_set": true,
@@ -21,23 +21,23 @@
     "bot_usd": -15.32,
     "total_krw": -2112489,
     "total_usd": -15.32,
-    "total_krw_equiv": -2132972,
+    "total_krw_equiv": -2132987,
     "trade_count": 16,
     "win_count": 4,
     "loss_count": 12,
-    "fx_rate": 1337.0,
-    "updated_at": "2026-12-25 21:39:37"
+    "fx_rate": 1338.0,
+    "updated_at": "2026-12-25 21:45:42"
   },
   "krw_cash": 2070620,
   "usd_cash": 1670.61,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-25T21:39:01+09:00"
+      "checked_at": "2026-12-25T21:45:13+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-25T21:39:01+09:00"
+      "checked_at": "2026-12-25T21:45:13+09:00"
     }
   },
   "holding_count": 7,
@@ -341,8 +341,8 @@
       "ai_decision": "홀딩 관망",
       "ai_score": 75,
       "ai_action_tip": "보호/수동전용 종목 — 봇 자동 추매·익절·손절 제외",
-      "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Groq:gpt-oss-120b(통과 촉매+0), Google:3.5-flash-lite(통과 촉매+0))] SCHD는 현재 20일 이동평균 위에서 상승세를 유지하고 있으며, RSI는 중립 수준인 52.9로 과매수·과매도 구간에 있지 않습니다. 최근 배당 소폭 인상과 관련된 긍정적 뉴스가 있으나, 전반적인 시장 조정 압력과 ETF에 대한 평가 하향으로 큰 촉매 효과는 제한적입니다.",
-      "checked_at": "2026-12-25 17:42:06",
+      "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Groq:gpt-oss-120b(통과 촉매+0), Google:3.5-flash-lite(통과 촉매+0))] SCHD는 현재 20일 이동평균 위에서 거래되며 RSI가 중립 수준인 52.9를 유지하고 있어 단기 상승 추세가 지속되고 있습니다. 최근 배당 ETF에 대한 긍정적 평가와 수익률 2.98%가 투자 매력도를 높이고 있으나, 큰 호재나 악재는 확인되지 않아 점수는 0으로 평가됩니다.",
+      "checked_at": "2026-12-25 21:45:18",
       "decision_engine": "QUANT_DECIDES",
       "quant_score": 80,
       "ai_catalyst_score": 0,
@@ -413,7 +413,7 @@
       "ai_score": 68,
       "ai_action_tip": "월초 배당락 직후 국채 이자 재누적 구간 — 기존 파킹 포지션은 든든히 홀딩 유지하되 유휴 달러 예수금 파킹 시에만 활용하세요.",
       "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] SGOV의 14일 RSI(39.2)는 주가 하락이나 기술적 과매도 신호가 아니라, 매월 초 배당락(-$0.32)으로 월배당금이 지급된 직후 다시 초단기 미국채 이자가 하루 $0.01~$0.02씩 계단식으로 누적되기 시작하는 정상적인 금리 사이클입니다. 연 4~5% 달러 월배당 이자를 안정적으로 수령하면서 향후 빅테크·배당주 조정 시 투입할 대기 자금(Dry Powder)으로서 든든하게 홀딩 관망합니다.",
-      "checked_at": "2026-12-25 17:42:11",
+      "checked_at": "2026-12-25 21:45:23",
       "decision_engine": "QUANT_DECIDES",
       "quant_score": 46,
       "ai_catalyst_score": 0,
@@ -483,8 +483,8 @@
       "ai_decision": "홀딩 관망",
       "ai_score": 80,
       "ai_action_tip": "퀀트 관제 홀딩 (손절 -5.5% · 목표트레일링 +8.0% · MA20 추세 추적 중)",
-      "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Google:3.5-flash-lite(통과 촉매+1), Groq:gpt-oss-120b(통과 촉매-1))] 에이전틱 쇼핑과 AI 지출에 대한 기대감이 지속되는 가운데, 단기 기술주 경계세 속에서 음봉 조정을 보이고 있습니다. 20일선을 상회하며 단기 상승 추세를 유지하고 있어 표준 수급 및 기술적 기준에 따른 홀딩 전략이 유효합니다.",
-      "checked_at": "2026-12-25 17:42:20",
+      "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Google:3.5-flash-lite(통과 촉매+1), Groq:gpt-oss-120b(통과 촉매-1))] 아마존은 20일선 위에서 단기 상승세를 유지하고 있으나, 최근 기술주 경계세와 주가 조당 압력이 혼재되어 있습니다. CEO 관련 소송 노이즈가 있으나 실적이나 기업 존립에 영향을 줄 치명적 리스크는 없어 표준적인 추세 추종 전략을 유지합니다.",
+      "checked_at": "2026-12-25 21:45:32",
       "decision_engine": "QUANT_DECIDES",
       "quant_score": 80,
       "ai_catalyst_score": 0,
