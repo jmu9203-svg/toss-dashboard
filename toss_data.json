@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 17:48:37",
+  "updated_at": "2026-12-25 17:54:19",
   "account_no": "17601069723",
   "battery": "45% (🔋 DISCHARGING)",
   "tot_rate": 3.54,
@@ -26,18 +26,18 @@
     "win_count": 4,
     "loss_count": 12,
     "fx_rate": 1337.0,
-    "updated_at": "2026-12-25 17:48:36"
+    "updated_at": "2026-12-25 17:54:18"
   },
   "krw_cash": 2070620,
   "usd_cash": 1670.61,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-25T17:48:01+09:00"
+      "checked_at": "2026-12-25T17:54:11+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-25T17:48:01+09:00"
+      "checked_at": "2026-12-25T17:54:11+09:00"
     }
   },
   "holding_count": 7,
@@ -3673,10 +3673,10 @@
       "is_open": true,
       "is_trading_day": true,
       "is_in_session": false,
-      "is_extended_exit_active": true,
-      "session_phase": "DAY",
-      "session_status": "☀️ 데이마켓 (23h 방어감시)",
-      "session_color": "#fbbf24",
+      "is_extended_exit_active": false,
+      "session_phase": "BLACKOUT",
+      "session_status": "⏸️ 세션 전환·점검",
+      "session_color": "#94a3b8",
       "reason": "평일 정상 개장일",
       "is_half_day": false,
       "daylight_saving": false,
