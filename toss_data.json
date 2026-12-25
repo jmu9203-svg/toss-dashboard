@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 00:36:38",
+  "updated_at": "2026-12-26 00:43:25",
   "account_no": "17601069723",
   "battery": "30% (🔋 DISCHARGING)",
   "tot_rate": 3.54,
@@ -26,18 +26,18 @@
     "win_count": 4,
     "loss_count": 12,
     "fx_rate": 1339.5,
-    "updated_at": "2026-12-26 00:36:37"
+    "updated_at": "2026-12-26 00:43:24"
   },
   "krw_cash": 2070620,
   "usd_cash": 862.27,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-26T00:36:01+09:00"
+      "checked_at": "2026-12-26T00:43:17+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-26T00:36:02+09:00"
+      "checked_at": "2026-12-26T00:43:17+09:00"
     }
   },
   "holding_count": 7,
@@ -381,7 +381,7 @@
         "atr_pct": 1.37,
         "hard_stop_pct": -4.5,
         "target_tp_pct": 6.0,
-        "vol_ratio_pct": 250.0,
+        "vol_ratio_pct": 235.0,
         "candle_desc": "양봉 유지",
         "wick_penalty": false,
         "rs_alpha_pct": -5.0,
@@ -452,7 +452,7 @@
         "atr_pct": 0.04,
         "hard_stop_pct": -4.5,
         "target_tp_pct": 6.0,
-        "vol_ratio_pct": 329.0,
+        "vol_ratio_pct": 309.0,
         "candle_desc": "양봉 유지",
         "wick_penalty": false,
         "rs_alpha_pct": -3.9,
@@ -523,7 +523,7 @@
         "atr_pct": 2.39,
         "hard_stop_pct": -5.5,
         "target_tp_pct": 8.0,
-        "vol_ratio_pct": 155.0,
+        "vol_ratio_pct": 146.0,
         "candle_desc": "음봉 조정",
         "wick_penalty": false,
         "rs_alpha_pct": 8.6,
