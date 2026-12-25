@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-25 23:27:02",
+  "updated_at": "2026-12-25 23:32:44",
   "account_no": "17601069723",
-  "battery": "33% (🔋 DISCHARGING)",
+  "battery": "32% (🔋 DISCHARGING)",
   "tot_rate": 3.54,
   "mkt_val_krw": 6028600,
   "tot_pchs_krw": 5783700,
@@ -26,18 +26,18 @@
     "win_count": 4,
     "loss_count": 12,
     "fx_rate": 1339.5,
-    "updated_at": "2026-12-25 23:27:01"
+    "updated_at": "2026-12-25 23:32:43"
   },
   "krw_cash": 2070620,
   "usd_cash": 1670.61,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-25T23:26:23+09:00"
+      "checked_at": "2026-12-25T23:32:37+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-25T23:26:23+09:00"
+      "checked_at": "2026-12-25T23:32:37+09:00"
     }
   },
   "holding_count": 7,
@@ -381,7 +381,7 @@
         "atr_pct": 1.37,
         "hard_stop_pct": -4.5,
         "target_tp_pct": 6.0,
-        "vol_ratio_pct": 53.0,
+        "vol_ratio_pct": 882.0,
         "candle_desc": "양봉 유지",
         "wick_penalty": false,
         "rs_alpha_pct": -5.0,
@@ -452,7 +452,7 @@
         "atr_pct": 0.04,
         "hard_stop_pct": -4.5,
         "target_tp_pct": 6.0,
-        "vol_ratio_pct": 70.0,
+        "vol_ratio_pct": 1159.0,
         "candle_desc": "양봉 유지",
         "wick_penalty": false,
         "rs_alpha_pct": -3.9,
@@ -523,7 +523,7 @@
         "atr_pct": 2.39,
         "hard_stop_pct": -5.5,
         "target_tp_pct": 8.0,
-        "vol_ratio_pct": 33.0,
+        "vol_ratio_pct": 546.0,
         "candle_desc": "음봉 조정",
         "wick_penalty": false,
         "rs_alpha_pct": 8.6,
@@ -3672,11 +3672,11 @@
       "date": "2026-12-25",
       "is_open": true,
       "is_trading_day": true,
-      "is_in_session": false,
-      "is_extended_exit_active": true,
-      "session_phase": "PRE",
-      "session_status": "🌆 프리마켓 (23h 방어감시)",
-      "session_color": "#38bdf8",
+      "is_in_session": true,
+      "is_extended_exit_active": false,
+      "session_phase": "REGULAR",
+      "session_status": "🟢 정규장 거래중",
+      "session_color": "#34d399",
       "reason": "평일 정상 개장일",
       "is_half_day": false,
       "daylight_saving": false,
