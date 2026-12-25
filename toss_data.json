@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 13:39:12",
+  "updated_at": "2026-12-25 13:44:55",
   "account_no": "17601069723",
   "battery": "54% (🔋 DISCHARGING)",
   "tot_rate": 3.54,
@@ -9,7 +9,7 @@
   "mkt_val_usd": 1054.62,
   "tot_pchs_usd": 1046.33,
   "pnl_usd": 8.29,
-  "fx_rate": 1334.7,
+  "fx_rate": 1334.8,
   "realized_pnl": {
     "source": "toss_ledger",
     "baseline_set": true,
@@ -21,23 +21,23 @@
     "bot_usd": -15.32,
     "total_krw": -2112489,
     "total_usd": -15.32,
-    "total_krw_equiv": -2132937,
+    "total_krw_equiv": -2132938,
     "trade_count": 16,
     "win_count": 4,
     "loss_count": 12,
-    "fx_rate": 1334.7,
-    "updated_at": "2026-12-25 13:39:11"
+    "fx_rate": 1334.8,
+    "updated_at": "2026-12-25 13:44:54"
   },
   "krw_cash": 2070620,
   "usd_cash": 1670.61,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-25T13:38:19+09:00"
+      "checked_at": "2026-12-25T13:44:47+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-25T13:38:19+09:00"
+      "checked_at": "2026-12-25T13:44:48+09:00"
     }
   },
   "holding_count": 7,
@@ -97,7 +97,7 @@
         "atr_pct": 4.09,
         "hard_stop_pct": -6.5,
         "target_tp_pct": 10.5,
-        "vol_ratio_pct": 293.0,
+        "vol_ratio_pct": 287.0,
         "candle_desc": "아래꼬리 양봉 반등(저점 대비 +2.0%)",
         "wick_penalty": false,
         "rs_alpha_pct": 7.8,
@@ -168,7 +168,7 @@
         "atr_pct": 3.61,
         "hard_stop_pct": -6.5,
         "target_tp_pct": 10.5,
-        "vol_ratio_pct": 82.0,
+        "vol_ratio_pct": 80.0,
         "candle_desc": "윗꼬리 음봉 저항(고점 대비 -2.3%)",
         "wick_penalty": true,
         "rs_alpha_pct": -2.6,
@@ -239,7 +239,7 @@
         "atr_pct": 4.34,
         "hard_stop_pct": -6.5,
         "target_tp_pct": 10.5,
-        "vol_ratio_pct": 126.0,
+        "vol_ratio_pct": 124.0,
         "candle_desc": "음봉 조정",
         "wick_penalty": false,
         "rs_alpha_pct": -3.9,
@@ -310,7 +310,7 @@
         "atr_pct": 4.11,
         "hard_stop_pct": -6.5,
         "target_tp_pct": 10.5,
-        "vol_ratio_pct": 60.0,
+        "vol_ratio_pct": 59.0,
         "candle_desc": "양봉 유지",
         "wick_penalty": false,
         "rs_alpha_pct": -3.4,
