@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-29 06:25:53",
+  "updated_at": "2026-12-29 06:31:35",
   "account_no": "17601069723",
   "battery": "39% (🔋 DISCHARGING)",
   "tot_rate": 0.54,
   "mkt_val_krw": 4973000,
   "tot_pchs_krw": 4946700,
   "pnl_krw": 26300,
-  "mkt_val_usd": 1055.51,
+  "mkt_val_usd": 1055.61,
   "tot_pchs_usd": 1046.33,
-  "pnl_usd": 9.18,
+  "pnl_usd": 9.28,
   "fx_rate": 1339.5,
   "realized_pnl": {
     "source": "toss_ledger",
@@ -26,18 +26,18 @@
     "win_count": 5,
     "loss_count": 12,
     "fx_rate": 1339.5,
-    "updated_at": "2026-12-29 06:25:52"
+    "updated_at": "2026-12-29 06:31:34"
   },
   "krw_cash": 3539156,
   "usd_cash": 1670.61,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-29T06:25:19+09:00"
+      "checked_at": "2026-12-29T06:31:28+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-29T06:25:19+09:00"
+      "checked_at": "2026-12-29T06:31:29+09:00"
     }
   },
   "holding_count": 6,
@@ -403,10 +403,10 @@
       "marketCountry": "US",
       "currency": "USD",
       "quantity": 1.0,
-      "lastPrice": 273.9,
+      "lastPrice": 274.0,
       "averagePurchasePrice": 268.796,
-      "profitLossRate": 1.89,
-      "profitLossAmount": 5.104,
+      "profitLossRate": 1.93,
+      "profitLossAmount": 5.204,
       "rsi": 63.5,
       "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
       "ai_decision": "홀딩 관망",
@@ -474,8 +474,8 @@
     "grade": "🟡 보통 (개선 권장)",
     "semi_ratio": 90.0,
     "kr_eval": 4973000.0,
-    "us_eval": 1055.51,
-    "growth_eval": 273.9,
+    "us_eval": 1055.61,
+    "growth_eval": 274.0,
     "div_eval": 279.76,
     "park_eval": 501.85,
     "diagnoses": [
@@ -3979,7 +3979,7 @@
   "market_stabilization_gate": {
     "symbol": "005930",
     "passed": false,
-    "vix": 15.45,
+    "vix": 15.43,
     "max_vix": 25.0,
     "vix_ok": true,
     "soxx_price": 142.61,
@@ -4088,7 +4088,7 @@
     "market_stabilization": {
       "symbol": "005930",
       "passed": false,
-      "vix": 15.45,
+      "vix": 15.43,
       "max_vix": 25.0,
       "vix_ok": true,
       "soxx_price": 142.61,
@@ -4157,9 +4157,9 @@
       "auto_execute": false,
       "action": "NOTIFY_MANUAL_CONFIRM",
       "held_qty": 5.0,
-      "benchmark_price": 738.64,
+      "benchmark_price": 738.58,
       "benchmark_high_52w": 781.62,
-      "live_drawdown_pct": -5.5
+      "live_drawdown_pct": -5.51
     },
     "direction2_reentry_plan": {
       "enabled": false,
