@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-28 19:38:46",
+  "updated_at": "2026-12-28 19:44:29",
   "account_no": "17601069723",
   "battery": "64% (🔋 DISCHARGING)",
-  "tot_rate": 0.28,
-  "mkt_val_krw": 4960300,
+  "tot_rate": 0.32,
+  "mkt_val_krw": 4962800,
   "tot_pchs_krw": 4946700,
-  "pnl_krw": 13600,
-  "mkt_val_usd": 1052.77,
+  "pnl_krw": 16100,
+  "mkt_val_usd": 1052.88,
   "tot_pchs_usd": 1046.33,
-  "pnl_usd": 6.44,
+  "pnl_usd": 6.55,
   "fx_rate": 1340.0,
   "realized_pnl": {
     "source": "toss_ledger",
@@ -26,18 +26,18 @@
     "win_count": 5,
     "loss_count": 12,
     "fx_rate": 1340.0,
-    "updated_at": "2026-12-28 19:38:45"
+    "updated_at": "2026-12-28 19:44:28"
   },
   "krw_cash": 3539156,
   "usd_cash": 1670.61,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-28T19:38:13+09:00"
+      "checked_at": "2026-12-28T19:44:22+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-28T19:38:13+09:00"
+      "checked_at": "2026-12-28T19:44:22+09:00"
     }
   },
   "holding_count": 6,
@@ -119,17 +119,17 @@
       "marketCountry": "KR",
       "currency": "KRW",
       "quantity": 25.0,
-      "lastPrice": 178600.0,
+      "lastPrice": 178700.0,
       "averagePurchasePrice": 178260.0,
-      "profitLossRate": 0.19,
-      "profitLossAmount": 8500.0,
+      "profitLossRate": 0.24,
+      "profitLossAmount": 11000.0,
       "rsi": 44.7,
       "investor_summary": "최근(12-28) 순매수: 외인 +769,879주, 기관 +3,230,526주 (개인 -3,922,562주) | [5일누적: 외인 -2,349,641주, 기관 +11,615,409주]",
       "ai_decision": "홀딩 관망",
       "ai_score": 60,
-      "ai_action_tip": "🔒 사용자 수동전용 잠금 종목(+0.19%) — 봇 자동매수·자동매도·손절 완전 제외 (토스 앱 직접 운용)",
-      "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] [🔒 수동전용 잠금 작동] 삼성전자(005930)은(는) 대표님 수동 운용 전용 종목으로 잠금 설정되어 현재 수익률(+0.19%)과 무관하게 봇이 자동 추매·익절·손절 등 일절 개입하지 않습니다.",
-      "checked_at": "2026-12-28 19:38:15",
+      "ai_action_tip": "🔒 사용자 수동전용 잠금 종목(+0.24%) — 봇 자동매수·자동매도·손절 완전 제외 (토스 앱 직접 운용)",
+      "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] [🔒 수동전용 잠금 작동] 삼성전자(005930)은(는) 대표님 수동 운용 전용 종목으로 잠금 설정되어 현재 수익률(+0.24%)과 무관하게 봇이 자동 추매·익절·손절 등 일절 개입하지 않습니다.",
+      "checked_at": "2026-12-28 19:44:25",
       "decision_engine": "QUANT_DECIDES",
       "quant_score": 46,
       "ai_catalyst_score": 2,
@@ -261,11 +261,11 @@
       "marketCountry": "US",
       "currency": "USD",
       "quantity": 8.0,
-      "lastPrice": 34.92,
+      "lastPrice": 34.93,
       "averagePurchasePrice": 34.3043,
-      "profitLossRate": 1.79,
-      "profitLossAmount": 4.9256,
-      "rsi": 54.1,
+      "profitLossRate": 1.82,
+      "profitLossAmount": 5.0056,
+      "rsi": 54.2,
       "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
       "ai_decision": "홀딩 관망",
       "ai_score": 69,
@@ -303,7 +303,7 @@
         "ma20_gap_pct": 0.8,
         "ma60": 34.7,
         "ma20_above_ma60": false,
-        "rsi": 54.1,
+        "rsi": 54.2,
         "breakout_10d": true,
         "breakout_20d": false,
         "engine_status": "돌파 대기",
@@ -403,10 +403,10 @@
       "marketCountry": "US",
       "currency": "USD",
       "quantity": 1.0,
-      "lastPrice": 271.56,
+      "lastPrice": 271.59,
       "averagePurchasePrice": 268.796,
-      "profitLossRate": 1.02,
-      "profitLossAmount": 2.764,
+      "profitLossRate": 1.03,
+      "profitLossAmount": 2.794,
       "rsi": 60.5,
       "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
       "ai_decision": "홀딩 관망",
@@ -473,10 +473,10 @@
     "score": 65,
     "grade": "🟡 보통 (개선 권장)",
     "semi_ratio": 90.0,
-    "kr_eval": 4960300.0,
-    "us_eval": 1052.77,
-    "growth_eval": 271.56,
-    "div_eval": 279.36,
+    "kr_eval": 4962800.0,
+    "us_eval": 1052.88,
+    "growth_eval": 271.59,
+    "div_eval": 279.44,
     "park_eval": 501.85,
     "diagnoses": [
       "🚨 국내 계좌 반도체 극단 편중 (90.0%)",
@@ -3987,7 +3987,7 @@
   "market_stabilization_gate": {
     "symbol": "005930",
     "passed": false,
-    "vix": 17.08,
+    "vix": 17.13,
     "max_vix": 25.0,
     "vix_ok": true,
     "soxx_price": 141.76,
@@ -3995,7 +3995,7 @@
     "soxx_ok": false,
     "kr_regime_ok": true,
     "kr_regime_label": "⚠️ 약세·조정장 (당일 마감 기준 코스피200 -2.29% 하락 — 매수 커트라인 +7점 강화) [매크로 보강: VIX 공포(17.1/+15.2% +5점)]",
-    "stock_price": 178500.0,
+    "stock_price": 178600.0,
     "stock_ma5": 181720.0,
     "stock_ma5_ok": false,
     "foreign_ok": false,
@@ -4004,10 +4004,10 @@
     "foreign_data_ok": true,
     "failed_reasons": [
       "SOXX 5일선 미회복(141.76<144.35)",
-      "005930 5일선 미회복(178,500<181,720)",
+      "005930 5일선 미회복(178,600<181,720)",
       "외국인 1/2거래일"
     ],
-    "summary": "4중 장안정 미충족: SOXX 5일선 미회복(141.76<144.35), 005930 5일선 미회복(178,500<181,720), 외국인 1/2거래일"
+    "summary": "4중 장안정 미충족: SOXX 5일선 미회복(141.76<144.35), 005930 5일선 미회복(178,600<181,720), 외국인 1/2거래일"
   },
   "master_plan": {
     "schema_version": "3.1.0",
@@ -4096,7 +4096,7 @@
     "market_stabilization": {
       "symbol": "005930",
       "passed": false,
-      "vix": 17.08,
+      "vix": 17.13,
       "max_vix": 25.0,
       "vix_ok": true,
       "soxx_price": 141.76,
@@ -4104,7 +4104,7 @@
       "soxx_ok": false,
       "kr_regime_ok": true,
       "kr_regime_label": "⚠️ 약세·조정장 (당일 마감 기준 코스피200 -2.29% 하락 — 매수 커트라인 +7점 강화) [매크로 보강: VIX 공포(17.1/+15.2% +5점)]",
-      "stock_price": 178500.0,
+      "stock_price": 178600.0,
       "stock_ma5": 181720.0,
       "stock_ma5_ok": false,
       "foreign_ok": false,
@@ -4113,10 +4113,10 @@
       "foreign_data_ok": true,
       "failed_reasons": [
         "SOXX 5일선 미회복(141.76<144.35)",
-        "005930 5일선 미회복(178,500<181,720)",
+        "005930 5일선 미회복(178,600<181,720)",
         "외국인 1/2거래일"
       ],
-      "summary": "4중 장안정 미충족: SOXX 5일선 미회복(141.76<144.35), 005930 5일선 미회복(178,500<181,720), 외국인 1/2거래일"
+      "summary": "4중 장안정 미충족: SOXX 5일선 미회복(141.76<144.35), 005930 5일선 미회복(178,600<181,720), 외국인 1/2거래일"
     },
     "manual_only_tickers": [
       "000660",
