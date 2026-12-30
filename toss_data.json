@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-30 20:15:53",
+  "updated_at": "2026-12-30 20:21:36",
   "account_no": "17601069723",
   "battery": "85% (⚡ NOT_CHARGING)",
   "tot_rate": -0.08,
   "mkt_val_krw": 6651000,
   "tot_pchs_krw": 6663600,
   "pnl_krw": -12600,
-  "mkt_val_usd": 1055.8,
+  "mkt_val_usd": 1055.85,
   "tot_pchs_usd": 1046.33,
-  "pnl_usd": 9.47,
-  "fx_rate": 1333.5,
+  "pnl_usd": 9.52,
+  "fx_rate": 1331.9,
   "realized_pnl": {
     "source": "toss_ledger",
     "baseline_set": true,
@@ -21,23 +21,23 @@
     "bot_usd": -15.32,
     "total_krw": -2033417,
     "total_usd": -15.32,
-    "total_krw_equiv": -2053846,
+    "total_krw_equiv": -2053822,
     "trade_count": 17,
     "win_count": 5,
     "loss_count": 12,
-    "fx_rate": 1333.5,
-    "updated_at": "2026-12-30 20:15:52"
+    "fx_rate": 1331.9,
+    "updated_at": "2026-12-30 20:21:35"
   },
   "krw_cash": 1822015,
   "usd_cash": 1670.61,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-30T20:15:17+09:00"
+      "checked_at": "2026-12-30T20:21:28+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-30T20:15:17+09:00"
+      "checked_at": "2026-12-30T20:21:28+09:00"
     }
   },
   "holding_count": 8,
@@ -545,10 +545,10 @@
       "marketCountry": "US",
       "currency": "USD",
       "quantity": 1.0,
-      "lastPrice": 274.07,
+      "lastPrice": 274.12,
       "averagePurchasePrice": 268.796,
-      "profitLossRate": 1.96,
-      "profitLossAmount": 5.274,
+      "profitLossRate": 1.98,
+      "profitLossAmount": 5.324,
       "rsi": 63.5,
       "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
       "ai_decision": "홀딩 관망",
@@ -595,7 +595,7 @@
         "hard_stop_pct": -5.5,
         "target_tp_pct": 8.0,
         "vol_ratio_pct": 47.0,
-        "candle_desc": "음봉 조정",
+        "candle_desc": "양봉 유지",
         "wick_penalty": false,
         "rs_alpha_pct": 4.3,
         "flow_short": "미국장 (미제공)",
@@ -616,8 +616,8 @@
     "grade": "🟡 보통 (개선 권장)",
     "semi_ratio": 71.7,
     "kr_eval": 6651000.0,
-    "us_eval": 1055.8,
-    "growth_eval": 274.07,
+    "us_eval": 1055.85,
+    "growth_eval": 274.12,
     "div_eval": 279.68,
     "park_eval": 502.05,
     "diagnoses": [
@@ -4137,7 +4137,7 @@
   "market_stabilization_gate": {
     "symbol": "005930",
     "passed": false,
-    "vix": 15.7,
+    "vix": 15.71,
     "max_vix": 25.0,
     "vix_ok": true,
     "soxx_price": 139.97,
@@ -4262,7 +4262,7 @@
     "market_stabilization": {
       "symbol": "005930",
       "passed": false,
-      "vix": 15.7,
+      "vix": 15.71,
       "max_vix": 25.0,
       "vix_ok": true,
       "soxx_price": 139.97,
