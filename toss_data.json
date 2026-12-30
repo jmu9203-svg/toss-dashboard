@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-30 17:41:18",
+  "updated_at": "2026-12-30 17:47:15",
   "account_no": "17601069723",
   "battery": "83% (🔋 DISCHARGING)",
   "tot_rate": -0.25,
   "mkt_val_krw": 6637300,
   "tot_pchs_krw": 6663600,
   "pnl_krw": -26300,
-  "mkt_val_usd": 1055.78,
+  "mkt_val_usd": 1055.7,
   "tot_pchs_usd": 1046.33,
-  "pnl_usd": 9.45,
+  "pnl_usd": 9.37,
   "fx_rate": 1330.8,
   "realized_pnl": {
     "source": "toss_ledger",
@@ -26,18 +26,18 @@
     "win_count": 5,
     "loss_count": 12,
     "fx_rate": 1330.8,
-    "updated_at": "2026-12-30 17:41:17"
+    "updated_at": "2026-12-30 17:47:14"
   },
   "krw_cash": 1822015,
   "usd_cash": 1670.61,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-30T17:40:42+09:00"
+      "checked_at": "2026-12-30T17:46:53+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-30T17:40:43+09:00"
+      "checked_at": "2026-12-30T17:46:54+09:00"
     }
   },
   "holding_count": 8,
@@ -194,7 +194,7 @@
       "averagePurchasePrice": 178055.555555,
       "profitLossRate": -1.04,
       "profitLossAmount": -50100.0,
-      "rsi": 43.4,
+      "rsi": 43.3,
       "investor_summary": "최근(12-30) 순매수: 외인 -1,555,434주, 기관 -2,440,406주 (개인 +3,877,994주) | [5일누적: 외인 -3,184,497주, 기관 +5,613,331주]",
       "ai_decision": "홀딩 관망",
       "ai_score": 60,
@@ -227,12 +227,12 @@
       "auto_sell_protected": true,
       "manual_only_locked": true,
       "quant_factors": {
-        "ma20": 182525.0,
+        "ma20": 182520.0,
         "above_ma20": false,
         "ma20_gap_pct": -3.5,
-        "ma60": 201980.0,
+        "ma60": 201978.33,
         "ma20_above_ma60": false,
-        "rsi": 43.4,
+        "rsi": 43.3,
         "breakout_10d": false,
         "breakout_20d": false,
         "engine_status": "돌파 대기",
@@ -410,13 +410,13 @@
       "rsi": 54.9,
       "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
       "ai_decision": "홀딩 관망",
-      "ai_score": 70,
+      "ai_score": 71,
       "ai_action_tip": "보호/수동전용 종목 — 봇 자동 추매·익절·손절 제외",
-      "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +1점)] (Groq:gpt-oss-120b(통과 촉매+0), Google:3.5-flash-lite(통과 촉매+2))] SCHD는 현재 20일 이동평균 위에서 거래되며 RSI가 중립 수준인 54.7을 유지하고 있어 단기 상승 추세가 지속되고 있습니다. 최근 주요 뉴스는 ETF 성과와 배당 관련 긍정적 평가가 주를 이루지만, 실질적인 펀더멘털 변화는 없어 현재로서는 큰 촉매가 없습니다.",
-      "checked_at": "2026-12-30 13:40:53",
+      "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Groq:gpt-oss-120b(통과 촉매+1), Google:3.5-flash-lite(통과 촉매+2))] SCHD는 20일 이동평균 위에서 양봉을 유지하며 RSI가 중립 수준인 54.9를 기록, 최근 5거래일 동안 상승세를 보이고 있습니다. 최근 긍정적인 언론 보도와 배당 중심 ETF 특성으로 단기적인 매수 관심이 증가할 가능성이 있습니다.",
+      "checked_at": "2026-12-30 17:46:59",
       "decision_engine": "QUANT_DECIDES",
       "quant_score": 69,
-      "ai_catalyst_score": 1,
+      "ai_catalyst_score": 2,
       "ai_fatal_risk": false,
       "ai_models": [
         {
@@ -430,13 +430,13 @@
         {
           "provider": "Groq",
           "model": "Groq 120B",
-          "score": 75,
+          "score": 78,
           "decision": "통과",
           "fatal_risk": false,
-          "catalyst_score": 0
+          "catalyst_score": 1
         }
       ],
-      "consensus": "2사 AI 리스크 통과 (촉매 +1점)",
+      "consensus": "2사 AI 리스크 통과 (촉매 +2점)",
       "auto_sell_protected": true,
       "manual_only_locked": false,
       "quant_factors": {
@@ -458,7 +458,7 @@
         "rs_alpha_pct": -1.1,
         "flow_short": "미국장 (미제공)",
         "quant_score": 69,
-        "ai_catalyst_score": 1,
+        "ai_catalyst_score": 2,
         "ai_fatal_risk": false,
         "dart_risk": false,
         "earn_imminent": false,
@@ -545,29 +545,29 @@
       "marketCountry": "US",
       "currency": "USD",
       "quantity": 1.0,
-      "lastPrice": 273.86,
+      "lastPrice": 273.78,
       "averagePurchasePrice": 268.796,
-      "profitLossRate": 1.88,
-      "profitLossAmount": 5.064,
-      "rsi": 63.2,
+      "profitLossRate": 1.85,
+      "profitLossAmount": 4.984,
+      "rsi": 63.1,
       "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
       "ai_decision": "홀딩 관망",
-      "ai_score": 82,
+      "ai_score": 80,
       "ai_action_tip": "퀀트 관제 홀딩 (손절 -5.5% · 목표트레일링 +8.0% · MA20 추세 추적 중)",
-      "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Groq:gpt-oss-120b(통과 촉매+0), Google:3.5-flash-lite(통과 촉매+3))] 아마존은 현재 20일선 위에서 단기 상승 추세를 유지하고 있으나 거래량이 저조하고 음봉 조정으로 단기 압력이 존재합니다. AWS의 Nvidia 임대료 인상과 AI 관련 논란이 단기 변동성을 높일 수 있으나, 실질적인 실적 발표 일정이 없어 즉각적인 촉매는 제한적입니다.",
-      "checked_at": "2026-12-30 13:41:02",
+      "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Groq:gpt-oss-120b(통과 촉매+0), Google:3.5-flash-lite(통과 촉매+1))] 아마존은 현재 20일 이동평균 위에서 단기 상승 추세를 유지하고 있으나 거래량이 평균 대비 낮아 조정 국면으로 보입니다. AI 투자 확대와 부채 순위 상승 등 긍정적 요인이 있으나 실질적인 실적 발표나 신규 호재가 없어 단기적인 촉매 효과는 제한적입니다.",
+      "checked_at": "2026-12-30 17:47:05",
       "decision_engine": "QUANT_DECIDES",
       "quant_score": 80,
-      "ai_catalyst_score": 2,
+      "ai_catalyst_score": 0,
       "ai_fatal_risk": false,
       "ai_models": [
         {
           "provider": "Google",
           "model": "Gemini 3.5",
-          "score": 84,
+          "score": 78,
           "decision": "통과",
           "fatal_risk": false,
-          "catalyst_score": 3
+          "catalyst_score": 1
         },
         {
           "provider": "Groq",
@@ -578,20 +578,20 @@
           "catalyst_score": 0
         }
       ],
-      "consensus": "2사 AI 리스크 통과 (촉매 +2점)",
+      "consensus": "2사 AI 리스크 통과 (촉매 +0점)",
       "auto_sell_protected": false,
       "manual_only_locked": false,
       "quant_factors": {
-        "ma20": 262.02,
+        "ma20": 262.01,
         "above_ma20": true,
         "ma20_gap_pct": 4.5,
         "ma60": 258.53,
         "ma20_above_ma60": true,
-        "rsi": 63.2,
+        "rsi": 63.1,
         "breakout_10d": false,
         "breakout_20d": false,
         "engine_status": "돌파 대기",
-        "atr_pct": 2.08,
+        "atr_pct": 2.09,
         "hard_stop_pct": -5.5,
         "target_tp_pct": 8.0,
         "vol_ratio_pct": 47.0,
@@ -600,7 +600,7 @@
         "rs_alpha_pct": 4.2,
         "flow_short": "미국장 (미제공)",
         "quant_score": 80,
-        "ai_catalyst_score": 2,
+        "ai_catalyst_score": 0,
         "ai_fatal_risk": false,
         "dart_risk": false,
         "earn_imminent": false,
@@ -616,8 +616,8 @@
     "grade": "🟡 보통 (개선 권장)",
     "semi_ratio": 71.7,
     "kr_eval": 6637300.0,
-    "us_eval": 1055.78,
-    "growth_eval": 273.86,
+    "us_eval": 1055.7,
+    "growth_eval": 273.78,
     "div_eval": 279.92,
     "park_eval": 502.0,
     "diagnoses": [
@@ -3785,7 +3785,7 @@
       "cutoff_text": "82점",
       "macro_stress_bonus": 0,
       "macro_stress_tags": [],
-      "vix": 15.82,
+      "vix": 15.83,
       "idx_change": -1.72
     },
     "us": {
@@ -4133,7 +4133,7 @@
   "market_stabilization_gate": {
     "symbol": "005930",
     "passed": false,
-    "vix": 15.82,
+    "vix": 15.83,
     "max_vix": 25.0,
     "vix_ok": true,
     "soxx_price": 139.97,
@@ -4142,7 +4142,7 @@
     "kr_regime_ok": true,
     "kr_regime_label": "⚠️ 약세·조정장 (당일 마감 기준 코스피200 -1.72% 하락 — 매수 커트라인 +7점 강화)",
     "stock_price": 176200.0,
-    "stock_ma5": 180380.0,
+    "stock_ma5": 180360.0,
     "stock_ma5_ok": false,
     "foreign_ok": false,
     "foreign_streak_days": 0,
@@ -4150,10 +4150,10 @@
     "foreign_data_ok": true,
     "failed_reasons": [
       "SOXX 5일선 미회복(139.97<141.62)",
-      "005930 5일선 미회복(176,200<180,380)",
+      "005930 5일선 미회복(176,200<180,360)",
       "외국인 0/2거래일"
     ],
-    "summary": "4중 장안정 미충족: SOXX 5일선 미회복(139.97<141.62), 005930 5일선 미회복(176,200<180,380), 외국인 0/2거래일"
+    "summary": "4중 장안정 미충족: SOXX 5일선 미회복(139.97<141.62), 005930 5일선 미회복(176,200<180,360), 외국인 0/2거래일"
   },
   "master_plan": {
     "schema_version": "3.1.0",
@@ -4258,7 +4258,7 @@
     "market_stabilization": {
       "symbol": "005930",
       "passed": false,
-      "vix": 15.82,
+      "vix": 15.83,
       "max_vix": 25.0,
       "vix_ok": true,
       "soxx_price": 139.97,
@@ -4267,7 +4267,7 @@
       "kr_regime_ok": true,
       "kr_regime_label": "⚠️ 약세·조정장 (당일 마감 기준 코스피200 -1.72% 하락 — 매수 커트라인 +7점 강화)",
       "stock_price": 176200.0,
-      "stock_ma5": 180380.0,
+      "stock_ma5": 180360.0,
       "stock_ma5_ok": false,
       "foreign_ok": false,
       "foreign_streak_days": 0,
@@ -4275,10 +4275,10 @@
       "foreign_data_ok": true,
       "failed_reasons": [
         "SOXX 5일선 미회복(139.97<141.62)",
-        "005930 5일선 미회복(176,200<180,380)",
+        "005930 5일선 미회복(176,200<180,360)",
         "외국인 0/2거래일"
       ],
-      "summary": "4중 장안정 미충족: SOXX 5일선 미회복(139.97<141.62), 005930 5일선 미회복(176,200<180,380), 외국인 0/2거래일"
+      "summary": "4중 장안정 미충족: SOXX 5일선 미회복(139.97<141.62), 005930 5일선 미회복(176,200<180,360), 외국인 0/2거래일"
     },
     "manual_only_tickers": [
       "000660",
