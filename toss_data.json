@@ -1,14 +1,14 @@
 {
-  "updated_at": "2027-01-01 08:20:16",
+  "updated_at": "2027-01-01 08:26:04",
   "account_no": "17601069723",
   "battery": "85% (⚡ NOT_CHARGING)",
   "tot_rate": -0.21,
   "mkt_val_krw": 6651000,
   "tot_pchs_krw": 6663600,
   "pnl_krw": -12600,
-  "mkt_val_usd": 1257.61,
+  "mkt_val_usd": 1257.49,
   "tot_pchs_usd": 1258.64,
-  "pnl_usd": -1.03,
+  "pnl_usd": -1.15,
   "fx_rate": 1333.0,
   "realized_pnl": {
     "source": "toss_ledger",
@@ -26,18 +26,18 @@
     "win_count": 5,
     "loss_count": 12,
     "fx_rate": 1333.0,
-    "updated_at": "2027-01-01 08:20:15"
+    "updated_at": "2027-01-01 08:26:03"
   },
   "krw_cash": 2525386,
   "usd_cash": 1458.86,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2027-01-01T08:19:42+09:00"
+      "checked_at": "2027-01-01T08:25:51+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2027-01-01T08:19:42+09:00"
+      "checked_at": "2027-01-01T08:25:51+09:00"
     }
   },
   "holding_count": 9,
@@ -192,7 +192,7 @@
       "ai_score": 60,
       "ai_action_tip": "🔒 사용자 수동전용 잠금 종목(-0.87%) — 봇 자동매수·자동매도·손절 완전 제외 (토스 앱 직접 운용)",
       "ai_reason": "[🔒 수동전용 잠금 작동] 삼성전자(005930)은(는) 대표님 수동 운용 전용 종목으로 잠금 설정되어 현재 수익률(-0.87%)과 무관하게 봇이 자동 추매·익절·손절 등 일절 개입하지 않습니다.",
-      "checked_at": "2027-01-01 04:21:23",
+      "checked_at": "2027-01-01 08:25:54",
       "decision_engine": "QUANT_DECIDES",
       "quant_score": 36,
       "ai_catalyst_score": 0,
@@ -517,10 +517,10 @@
       "marketCountry": "US",
       "currency": "USD",
       "quantity": 1.0,
-      "lastPrice": 269.84,
+      "lastPrice": 269.82,
       "averagePurchasePrice": 268.796,
       "profitLossRate": 0.38,
-      "profitLossAmount": 1.044,
+      "profitLossAmount": 1.024,
       "rsi": 57.8,
       "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
       "ai_decision": "홀딩 관망",
@@ -584,10 +584,10 @@
       "marketCountry": "US",
       "currency": "USD",
       "quantity": 1.0,
-      "lastPrice": 209.1,
+      "lastPrice": 209.0,
       "averagePurchasePrice": 212.3089,
-      "profitLossRate": -1.51,
-      "profitLossAmount": -3.2089,
+      "profitLossRate": -1.55,
+      "profitLossAmount": -3.3089,
       "rsi": 67.5,
       "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
       "ai_decision": "홀딩 관망",
@@ -619,7 +619,7 @@
       "quant_factors": {
         "ma20": 193.7,
         "above_ma20": true,
-        "ma20_gap_pct": 8.0,
+        "ma20_gap_pct": 7.9,
         "ma60": 184.8,
         "ma20_above_ma60": true,
         "rsi": 67.5,
@@ -651,8 +651,8 @@
     "grade": "🟡 보통 (개선 권장)",
     "semi_ratio": 71.7,
     "kr_eval": 6651000.0,
-    "us_eval": 1257.61,
-    "growth_eval": 478.94,
+    "us_eval": 1257.49,
+    "growth_eval": 478.82,
     "div_eval": 276.32,
     "park_eval": 502.35,
     "diagnoses": [
@@ -3559,7 +3559,7 @@
       "macro_stress_bonus": 0,
       "macro_stress_tags": [],
       "vix": 17.69,
-      "idx_change": -0.93
+      "idx_change": -0.92
     }
   },
   "recent_orders": [
