@@ -1,14 +1,14 @@
 {
-  "updated_at": "2027-01-01 04:28:45",
+  "updated_at": "2027-01-01 04:35:39",
   "account_no": "17601069723",
   "battery": "85% (⚡ NOT_CHARGING)",
-  "tot_rate": -0.23,
+  "tot_rate": -0.24,
   "mkt_val_krw": 6651000,
   "tot_pchs_krw": 6663600,
   "pnl_krw": -12600,
-  "mkt_val_usd": 1256.33,
+  "mkt_val_usd": 1256.17,
   "tot_pchs_usd": 1258.64,
-  "pnl_usd": -2.31,
+  "pnl_usd": -2.47,
   "fx_rate": 1331.1,
   "realized_pnl": {
     "source": "toss_ledger",
@@ -26,18 +26,18 @@
     "win_count": 5,
     "loss_count": 12,
     "fx_rate": 1331.1,
-    "updated_at": "2027-01-01 04:28:44"
+    "updated_at": "2027-01-01 04:35:38"
   },
   "krw_cash": 2525386,
   "usd_cash": 1458.86,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2027-01-01T04:28:12+09:00"
+      "checked_at": "2027-01-01T04:35:28+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2027-01-01T04:28:13+09:00"
+      "checked_at": "2027-01-01T04:35:29+09:00"
     }
   },
   "holding_count": 9,
@@ -428,7 +428,7 @@
         "atr_pct": 1.11,
         "hard_stop_pct": -4.5,
         "target_tp_pct": 6.0,
-        "vol_ratio_pct": 62.0,
+        "vol_ratio_pct": 64.0,
         "candle_desc": "음봉 조정",
         "wick_penalty": false,
         "rs_alpha_pct": -1.1,
@@ -495,7 +495,7 @@
         "atr_pct": 0.04,
         "hard_stop_pct": -4.5,
         "target_tp_pct": 6.0,
-        "vol_ratio_pct": 88.0,
+        "vol_ratio_pct": 89.0,
         "candle_desc": "양봉 유지",
         "wick_penalty": false,
         "rs_alpha_pct": 2.2,
@@ -517,11 +517,11 @@
       "marketCountry": "US",
       "currency": "USD",
       "quantity": 1.0,
-      "lastPrice": 269.21,
+      "lastPrice": 269.17,
       "averagePurchasePrice": 268.796,
-      "profitLossRate": 0.15,
-      "profitLossAmount": 0.414,
-      "rsi": 56.8,
+      "profitLossRate": 0.13,
+      "profitLossAmount": 0.374,
+      "rsi": 56.9,
       "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
       "ai_decision": "홀딩 관망",
       "ai_score": 55,
@@ -552,17 +552,17 @@
       "quant_factors": {
         "ma20": 262.25,
         "above_ma20": true,
-        "ma20_gap_pct": 2.7,
+        "ma20_gap_pct": 2.6,
         "ma60": 258.71,
         "ma20_above_ma60": true,
-        "rsi": 56.8,
+        "rsi": 56.9,
         "breakout_10d": false,
         "breakout_20d": false,
         "engine_status": "돌파 대기",
         "atr_pct": 2.06,
         "hard_stop_pct": -5.5,
         "target_tp_pct": 8.0,
-        "vol_ratio_pct": 26.0,
+        "vol_ratio_pct": 27.0,
         "candle_desc": "음봉 조정",
         "wick_penalty": false,
         "rs_alpha_pct": 4.7,
@@ -584,11 +584,11 @@
       "marketCountry": "US",
       "currency": "USD",
       "quantity": 1.0,
-      "lastPrice": 209.19,
+      "lastPrice": 209.07,
       "averagePurchasePrice": 212.3089,
-      "profitLossRate": -1.46,
-      "profitLossAmount": -3.1189,
-      "rsi": 66.0,
+      "profitLossRate": -1.52,
+      "profitLossAmount": -3.2389,
+      "rsi": 65.9,
       "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
       "ai_decision": "홀딩 관망",
       "ai_score": 55,
@@ -622,7 +622,7 @@
         "ma20_gap_pct": 8.0,
         "ma60": 184.78,
         "ma20_above_ma60": true,
-        "rsi": 66.0,
+        "rsi": 65.9,
         "breakout_10d": false,
         "breakout_20d": false,
         "engine_status": "돌파 대기",
@@ -651,8 +651,8 @@
     "grade": "🟡 보통 (개선 권장)",
     "semi_ratio": 71.7,
     "kr_eval": 6651000.0,
-    "us_eval": 1256.33,
-    "growth_eval": 478.4,
+    "us_eval": 1256.17,
+    "growth_eval": 478.24,
     "div_eval": 275.68,
     "park_eval": 502.25,
     "diagnoses": [
@@ -3544,7 +3544,7 @@
       "cutoff_text": "82점",
       "macro_stress_bonus": 0,
       "macro_stress_tags": [],
-      "vix": 18.5,
+      "vix": 18.43,
       "idx_change": -1.72
     },
     "us": {
@@ -3558,8 +3558,8 @@
       "cutoff_text": "75점",
       "macro_stress_bonus": 0,
       "macro_stress_tags": [],
-      "vix": 18.43,
-      "idx_change": -1.13
+      "vix": 18.42,
+      "idx_change": -1.16
     }
   },
   "recent_orders": [
@@ -3892,10 +3892,10 @@
   "market_stabilization_gate": {
     "symbol": "005930",
     "passed": false,
-    "vix": 18.44,
+    "vix": 18.42,
     "max_vix": 25.0,
     "vix_ok": true,
-    "soxx_price": 134.7,
+    "soxx_price": 134.69,
     "soxx_ma5": 139.37,
     "soxx_ok": false,
     "kr_regime_ok": true,
@@ -3908,11 +3908,11 @@
     "min_foreign_days": 2,
     "foreign_data_ok": true,
     "failed_reasons": [
-      "SOXX 5일선 미회복(134.70<139.37)",
+      "SOXX 5일선 미회복(134.69<139.37)",
       "005930 5일선 미회복(176,500<180,440)",
       "외국인 0/2거래일"
     ],
-    "summary": "4중 장안정 미충족: SOXX 5일선 미회복(134.70<139.37), 005930 5일선 미회복(176,500<180,440), 외국인 0/2거래일"
+    "summary": "4중 장안정 미충족: SOXX 5일선 미회복(134.69<139.37), 005930 5일선 미회복(176,500<180,440), 외국인 0/2거래일"
   },
   "master_plan": {
     "schema_version": "3.1.0",
@@ -4025,10 +4025,10 @@
     "market_stabilization": {
       "symbol": "005930",
       "passed": false,
-      "vix": 18.44,
+      "vix": 18.42,
       "max_vix": 25.0,
       "vix_ok": true,
-      "soxx_price": 134.7,
+      "soxx_price": 134.69,
       "soxx_ma5": 139.37,
       "soxx_ok": false,
       "kr_regime_ok": true,
@@ -4041,11 +4041,11 @@
       "min_foreign_days": 2,
       "foreign_data_ok": true,
       "failed_reasons": [
-        "SOXX 5일선 미회복(134.70<139.37)",
+        "SOXX 5일선 미회복(134.69<139.37)",
         "005930 5일선 미회복(176,500<180,440)",
         "외국인 0/2거래일"
       ],
-      "summary": "4중 장안정 미충족: SOXX 5일선 미회복(134.70<139.37), 005930 5일선 미회복(176,500<180,440), 외국인 0/2거래일"
+      "summary": "4중 장안정 미충족: SOXX 5일선 미회복(134.69<139.37), 005930 5일선 미회복(176,500<180,440), 외국인 0/2거래일"
     },
     "manual_only_tickers": [
       "000660",
@@ -4094,9 +4094,9 @@
       "auto_execute": false,
       "action": "NOTIFY_MANUAL_CONFIRM",
       "held_qty": 5.0,
-      "benchmark_price": 721.25,
+      "benchmark_price": 721.12,
       "benchmark_high_52w": 781.62,
-      "live_drawdown_pct": -7.72
+      "live_drawdown_pct": -7.74
     },
     "direction2_reentry_plan": {
       "enabled": false,
