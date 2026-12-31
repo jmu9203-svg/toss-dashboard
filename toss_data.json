@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-31 10:53:33",
+  "updated_at": "2026-12-31 10:59:37",
   "account_no": "17601069723",
   "battery": "84% (⚡ NOT_CHARGING)",
   "tot_rate": -0.09,
   "mkt_val_krw": 6651000,
   "tot_pchs_krw": 6663600,
   "pnl_krw": -12600,
-  "mkt_val_usd": 1265.11,
+  "mkt_val_usd": 1265.08,
   "tot_pchs_usd": 1258.64,
-  "pnl_usd": 6.47,
-  "fx_rate": 1332.7,
+  "pnl_usd": 6.44,
+  "fx_rate": 1333.8,
   "realized_pnl": {
     "source": "toss_ledger",
     "baseline_set": true,
@@ -21,23 +21,23 @@
     "bot_usd": -15.32,
     "total_krw": -2033417,
     "total_usd": -15.32,
-    "total_krw_equiv": -2053834,
+    "total_krw_equiv": -2053851,
     "trade_count": 17,
     "win_count": 5,
     "loss_count": 12,
-    "fx_rate": 1332.7,
-    "updated_at": "2026-12-31 10:53:32"
+    "fx_rate": 1333.8,
+    "updated_at": "2026-12-31 10:59:36"
   },
   "krw_cash": 1825536,
   "usd_cash": 1458.09,
   "buying_power_status": {
     "krw": {
       "ok": true,
-      "checked_at": "2026-12-31T10:52:55+09:00"
+      "checked_at": "2026-12-31T10:59:09+09:00"
     },
     "usd": {
       "ok": true,
-      "checked_at": "2026-12-31T10:52:55+09:00"
+      "checked_at": "2026-12-31T10:59:09+09:00"
     }
   },
   "holding_count": 9,
@@ -55,22 +55,22 @@
       "rsi": 56.3,
       "investor_summary": "최근(12-30) 순매수: 외인 +11,356주, 기관 -55,820주 (개인 +42,417주) | [5일누적: 외인 +141,561주, 기관 -13,406주]",
       "ai_decision": "홀딩 관망",
-      "ai_score": 77,
+      "ai_score": 76,
       "ai_action_tip": "퀀트 관제 홀딩 (손절 -6.5% · 목표트레일링 +10.5% · MA20 추세 추적 중)",
-      "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Groq:gpt-oss-120b(통과 촉매+1), Google:3.5-flash-lite(통과 촉매+2))] 단기 상승추세와 외인 순매수 흐름이 지속되고 있어 긍정적인 매수 분위기가 형성되고 있습니다. 다만 기관 순매도와 거래량 감소가 단기 변동성을 높일 수 있어 주의가 필요합니다.",
-      "checked_at": "2026-12-31 06:54:54",
+      "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +1점)] (Groq:gpt-oss-120b(통과 촉매+1), Google:3.5-flash-lite(통과 촉매+1))] 단기 상승추세와 외인 순매수 흐름이 지속되고 있어 매수 모멘텀이 유지됩니다. 다만 기관 매도와 고가 저항이 존재해 추가 상승은 신중히 관찰해야 합니다.",
+      "checked_at": "2026-12-31 10:59:11",
       "decision_engine": "QUANT_DECIDES",
       "quant_score": 75,
-      "ai_catalyst_score": 2,
+      "ai_catalyst_score": 1,
       "ai_fatal_risk": false,
       "ai_models": [
         {
           "provider": "Google",
           "model": "Gemini 3.5",
-          "score": 81,
+          "score": 78,
           "decision": "통과",
           "fatal_risk": false,
-          "catalyst_score": 2
+          "catalyst_score": 1
         },
         {
           "provider": "Groq",
@@ -81,7 +81,7 @@
           "catalyst_score": 1
         }
       ],
-      "consensus": "2사 AI 리스크 통과 (촉매 +2점)",
+      "consensus": "2사 AI 리스크 통과 (촉매 +1점)",
       "auto_sell_protected": false,
       "manual_only_locked": false,
       "quant_factors": {
@@ -103,7 +103,7 @@
         "rs_alpha_pct": -2.2,
         "flow_short": "외 +1.1만 · 기 -5.6만",
         "quant_score": 75,
-        "ai_catalyst_score": 2,
+        "ai_catalyst_score": 1,
         "ai_fatal_risk": false,
         "dart_risk": false,
         "earn_imminent": false,
@@ -128,8 +128,8 @@
       "ai_decision": "홀딩 관망",
       "ai_score": 77,
       "ai_action_tip": "퀀트 관제 홀딩 (손절 -6.5% · 목표트레일링 +10.5% · MA20 추세 추적 중)",
-      "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Google:3.5-flash-lite(통과 촉매+3), Groq:gpt-oss-120b(통과 촉매+2))] 기관 중심의 안정적인 수급 유입과 함께 주주환원 및 리테일 실적 개선 모멘텀이 긍정적으로 작용하고 있습니다. 단기 상승 추세 속에서 20일선을 상회하며 완만한 우상향 흐름을 지속하고 있습니다.",
-      "checked_at": "2026-12-31 06:55:00",
+      "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Google:3.5-flash-lite(통과 촉매+3), Groq:gpt-oss-120b(통과 촉매+1))] 기관의 지속적인 순매수 유입과 주주환원 정책에 대한 긍정적 평가가 주가 상승세를 뒷받침하고 있습니다. 단기 20일선 위에서 완만한 상승 추세를 유지하며 양호한 흐름을 지속하고 있습니다.",
+      "checked_at": "2026-12-31 10:59:15",
       "decision_engine": "QUANT_DECIDES",
       "quant_score": 75,
       "ai_catalyst_score": 2,
@@ -146,10 +146,10 @@
         {
           "provider": "Groq",
           "model": "Groq 120B",
-          "score": 81,
+          "score": 78,
           "decision": "통과",
           "fatal_risk": false,
-          "catalyst_score": 2
+          "catalyst_score": 1
         }
       ],
       "consensus": "2사 AI 리스크 통과 (촉매 +2점)",
@@ -268,13 +268,13 @@
       "rsi": 65.3,
       "investor_summary": "최근(12-30) 순매수: 외인 +54,335주, 기관 +233,291주 (개인 -299,211주) | [5일누적: 외인 +418,819주, 기관 +550,814주]",
       "ai_decision": "홀딩 관망",
-      "ai_score": 82,
+      "ai_score": 83,
       "ai_action_tip": "퀀트 관제 홀딩 (손절 -6.5% · 목표트레일링 +10.5% · MA20 추세 추적 중)",
-      "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +1점)] (Google:3.5-flash-lite(통과 촉매+2), Groq:gpt-oss-120b(통과 촉매+0))] 외인과 기관의 지속적인 동반 순매수세와 CDMO 특별법 시행 등 우호적인 업종 환경에 힘입어 단기 상승 추세를 유지하고 있습니다. 20일 이동평균선을 상회하며 거래량도 탄탄해 기술적·수급적 흐름이 안정적입니다.",
-      "checked_at": "2026-12-31 06:55:08",
+      "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Groq:gpt-oss-120b(통과 촉매+1), Google:3.5-flash-lite(통과 촉매+2))] 셀트리온은 현재 20일 이동평균 위에서 거래되며 RSI가 과매수 구간에 가까워 단기 상승 모멘텀이 유지되고 있습니다. 외인·기관 순매수가 꾸준히 이어지고 있어 단기적인 수급 호조가 기대됩니다.",
+      "checked_at": "2026-12-31 10:59:24",
       "decision_engine": "QUANT_DECIDES",
       "quant_score": 81,
-      "ai_catalyst_score": 1,
+      "ai_catalyst_score": 2,
       "ai_fatal_risk": false,
       "ai_models": [
         {
@@ -288,13 +288,13 @@
         {
           "provider": "Groq",
           "model": "Groq 120B",
-          "score": 75,
+          "score": 78,
           "decision": "통과",
           "fatal_risk": false,
-          "catalyst_score": 0
+          "catalyst_score": 1
         }
       ],
-      "consensus": "2사 AI 리스크 통과 (촉매 +1점)",
+      "consensus": "2사 AI 리스크 통과 (촉매 +2점)",
       "auto_sell_protected": false,
       "manual_only_locked": false,
       "quant_factors": {
@@ -316,7 +316,7 @@
         "rs_alpha_pct": 7.7,
         "flow_short": "외 +5.4만 · 기 +23.3만",
         "quant_score": 81,
-        "ai_catalyst_score": 1,
+        "ai_catalyst_score": 2,
         "ai_fatal_risk": false,
         "dart_risk": false,
         "earn_imminent": false,
@@ -545,11 +545,11 @@
       "marketCountry": "US",
       "currency": "USD",
       "quantity": 1.0,
-      "lastPrice": 271.22,
+      "lastPrice": 271.19,
       "averagePurchasePrice": 268.796,
-      "profitLossRate": 0.9,
-      "profitLossAmount": 2.424,
-      "rsi": 59.6,
+      "profitLossRate": 0.89,
+      "profitLossAmount": 2.394,
+      "rsi": 59.5,
       "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
       "ai_decision": "홀딩 관망",
       "ai_score": 80,
@@ -587,7 +587,7 @@
         "ma20_gap_pct": 3.4,
         "ma60": 258.74,
         "ma20_above_ma60": true,
-        "rsi": 59.6,
+        "rsi": 59.5,
         "breakout_10d": false,
         "breakout_20d": false,
         "engine_status": "돌파 대기",
@@ -653,7 +653,7 @@
       "auto_sell_protected": false,
       "manual_only_locked": false,
       "quant_factors": {
-        "ma20": 193.88,
+        "ma20": 193.89,
         "above_ma20": true,
         "ma20_gap_pct": 10.4,
         "ma60": 184.86,
@@ -687,8 +687,8 @@
     "grade": "🟡 보통 (개선 권장)",
     "semi_ratio": 71.7,
     "kr_eval": 6651000.0,
-    "us_eval": 1265.11,
-    "growth_eval": 485.23,
+    "us_eval": 1265.08,
+    "growth_eval": 485.2,
     "div_eval": 277.68,
     "park_eval": 502.2,
     "diagnoses": [
